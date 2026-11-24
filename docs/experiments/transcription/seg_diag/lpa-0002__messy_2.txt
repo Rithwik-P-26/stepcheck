@@ -1,0 +1,4 @@
+lpa-0002__messy#2  truth '6x+16=10'
+ top: ground-truth-box crop -> '6x + 16 = 10'
+ bottom: segmenter crop -> '6k + 16 = 10'
+ ink_kept 0.806 h_cover 1.0 v_cover 1.0

@@ -1,0 +1,55 @@
+{
+  "status": "verified_correct",
+  "steps": [
+    {
+      "index": 0,
+      "raw": "3x-5=10",
+      "latex": "3x-5=10",
+      "status": "given",
+      "relation": null,
+      "method": "",
+      "detail": "",
+      "parse_ok": true,
+      "bbox": null,
+      "confidence": null,
+      "low_confidence": false
+    },
+    {
+      "index": 1,
+      "raw": "3x=15",
+      "latex": "3x=15",
+      "status": "ok",
+      "relation": "equivalent",
+      "method": "solution_set",
+      "detail": "Follows from step 1 (same solution).",
+      "parse_ok": true,
+      "bbox": null,
+      "confidence": null,
+      "low_confidence": false
+    },
+    {
+      "index": 2,
+      "raw": "x=5",
+      "latex": "x=5",
+      "status": "ok",
+      "relation": "equivalent",
+      "method": "solution_set",
+      "detail": "Follows from step 2 (same solution).",
+      "parse_ok": true,
+      "bbox": null,
+      "confidence": null,
+      "low_confidence": false
+    }
+  ],
+  "first_error_index": null,
+  "diagnosis": null,
+  "hint": null,
+  "problem_text": "3x-5=10",
+  "warnings": [],
+  "error": null,
+  "image": null,
+  "models": [],
+  "timings_ms": {
+    "verify": 22.0
+  }
+}

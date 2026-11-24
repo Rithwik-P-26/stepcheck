@@ -1,0 +1,85 @@
+{
+  "suite": "verifier",
+  "split": "test",
+  "command": "uv run python -m evals.harness run --suite verifier --split test --data-dir evals/data/heldout2 --out evals/results/v2/verifier__test__heldout2.jsonl",
+  "dry_run": false,
+  "seed": 0,
+  "limit": null,
+  "limit_order": null,
+  "repeats": 1,
+  "model_override": null,
+  "think": false,
+  "want_hint": false,
+  "mode": "lines",
+  "images": null,
+  "failures_set": null,
+  "case_timeout_s": null,
+  "impl": {
+    "pipeline": "real",
+    "providers": "ollama text=gemma4:12b vision=gemma4:12b"
+  },
+  "settings": {
+    "text_model": "gemma4:12b",
+    "vision_model": "gemma4:12b",
+    "llm_timeout_s": 90.0,
+    "llm_retries": 1,
+    "step_check_timeout_s": 2.0,
+    "max_image_side": 1600
+  },
+  "data_dir": "evals/data/heldout2",
+  "data_hashes": {
+    "cases.jsonl": "1b5b4466d9ee",
+    "images_manifest.jsonl": "adea2fc3e0a0",
+    "failures_manifest.jsonl": null,
+    "real/labels.jsonl": null,
+    "real/failures_manifest.jsonl": null,
+    "stats.json": "e4edcb46e411",
+    "image_files": "8c16086ecf79"
+  },
+  "harness_version": "620bc13f287c",
+  "python": "3.13.14",
+  "platform": "Darwin arm64",
+  "tuning_flags_on_heldout": false,
+  "sessions": [
+    {
+      "started": "2026-11-23T11:43:34+00:00",
+      "argv": "uv run python -m evals.harness run --suite verifier --split test --data-dir evals/data/heldout2 --out evals/results/v2/verifier__test__heldout2.jsonl",
+      "items": 240,
+      "model_checked": "",
+      "done": 240,
+      "skipped_existing": 0,
+      "outcomes": {
+        "outcome=true_negative": 105,
+        "outcome=exact": 135
+      },
+      "finished": "2026-11-23T11:43:36+00:00"
+    }
+  ],
+  "results_version": "v2",
+  "data_tag": "heldout2",
+  "selection": {
+    "limit_order": "all",
+    "limit": null,
+    "n_items": 240,
+    "keys_sha256_12": "adbd9ed73826",
+    "n_with_mistake": 135,
+    "n_correct": 105,
+    "by_category": {
+      "arithmetic": 16,
+      "combine_like_terms": 16,
+      "expand": 16,
+      "exponent_rules": 16,
+      "factoring": 16,
+      "linear_both_sides": 16,
+      "linear_fractions": 16,
+      "linear_inequality": 16,
+      "linear_one_step": 16,
+      "linear_parentheses": 16,
+      "linear_two_step": 16,
+      "quadratic_factoring": 16,
+      "quadratic_formula": 16,
+      "radicals": 16,
+      "rational_expressions": 16
+    }
+  }
+}

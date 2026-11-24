@@ -1,0 +1,4 @@
+exr-0003__messy#2  truth '\\frac{x^{-3}y^4}{x^4y^{-4}}'
+ top: ground-truth-box crop -> '\\frac{x^{-3}y^{4}}{x^{4}y^{-4}}'
+ bottom: segmenter crop -> '\\frac{x^{-3}y^4}{x^4y^{-9}}'
+ ink_kept 0.888 h_cover 1.0 v_cover 1.0

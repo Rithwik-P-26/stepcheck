@@ -1,0 +1,64 @@
+{
+  "suite": "llm_only_cot",
+  "split": "test",
+  "command": "uv run python -m evals.harness run --suite llm_only_cot --split test --out evals/results/llm_only_cot__test.jsonl",
+  "dry_run": false,
+  "seed": 0,
+  "limit": null,
+  "repeats": 1,
+  "model_override": null,
+  "think": false,
+  "want_hint": false,
+  "mode": "lines",
+  "images": null,
+  "failures_set": null,
+  "case_timeout_s": null,
+  "impl": {
+    "providers": "ollama text=gemma4:12b vision=gemma4:12b"
+  },
+  "settings": {
+    "text_model": "gemma4:12b",
+    "vision_model": "gemma4:12b",
+    "llm_timeout_s": 90.0,
+    "llm_retries": 1,
+    "step_check_timeout_s": 2.0,
+    "max_image_side": 1600
+  },
+  "data_dir": "evals/data",
+  "data_hashes": {
+    "cases.jsonl": "b867742c7ac5",
+    "images_manifest.jsonl": "3fcd72452bcc",
+    "failures_manifest.jsonl": "818d84440dd8",
+    "real/labels.jsonl": "e672eed9d746",
+    "real/failures_manifest.jsonl": "d534c07c7ab7"
+  },
+  "harness_version": "43979cecec61",
+  "python": "3.13.14",
+  "platform": "Darwin arm64",
+  "tuning_flags_on_heldout": false,
+  "sessions": [
+    {
+      "started": "2026-11-22T16:04:39+00:00",
+      "argv": "uv run python -m evals.harness run --suite llm_only_cot --split test --out evals/results/llm_only_cot__test.jsonl",
+      "items": 240,
+      "model_checked": "gemma4:12b",
+      "done": 240,
+      "skipped_existing": 0,
+      "outcomes": {
+        "outcome=true_negative": 104,
+        "outcome=exact": 81,
+        "outcome=missed": 49,
+        "outcome=false_alarm": 1,
+        "outcome=late": 5
+      },
+      "finished": "2026-11-22T17:18:18+00:00"
+    }
+  ],
+  "prompt_templates": {
+    "system": "You are a careful, precise math teacher. You check a student's worked solution one line at a time and you never guess: you verify each line against the line before it.",
+    "direct": "A student solved a math problem step by step. Each line should be mathematically equivalent to the line before it: an expression must keep the same value for every value of the variables; an equation or inequality must keep exactly the same solution set (losing or gaining solutions is a mistake, and so is flipping or failing to flip an inequality sign). Step 0 is the problem as given and is never wrong. A line such as `x=2 \\text{{ or }} x=-3` lists all solutions.\n\nSteps:\n{steps}\n\nFind the FIRST step (index 1 or higher) that does not follow correctly from the step before it. Judge mathematical correctness only: ignore notation, style, skipped intermediate work, and whether the solution is finished. A step that combines several valid moves is correct. If every step is correct, the answer is null.\n\nReply with JSON only, no other text: {{\"first_error_index\": <integer or null>}}",
+    "cot": "A student solved a math problem step by step. Each line should be mathematically equivalent to the line before it: an expression must keep the same value for every value of the variables; an equation or inequality must keep exactly the same solution set (losing or gaining solutions is a mistake, and so is flipping or failing to flip an inequality sign). Step 0 is the problem as given and is never wrong. A line such as `x=2 \\text{{ or }} x=-3` lists all solutions.\n\nSteps:\n{steps}\n\nFind the FIRST step (index 1 or higher) that does not follow correctly from the step before it. Judge mathematical correctness only: ignore notation, style, skipped intermediate work, and whether the solution is finished. A step that combines several valid moves is correct. If every step is correct, the answer is null.\n\nFirst check every step against the step before it, briefly (one short line per step, e.g. \"1: subtracted 3 from both sides, ok\"). Then give the answer. Reply with JSON only: {{\"reasoning\": \"<your brief line-by-line check>\", \"first_error_index\": <integer or null>}}",
+    "retry_suffix": "\n\nYour previous reply could not be read. Reply again with ONLY the JSON object described above."
+  },
+  "llm_only_retry_policy": "provider re-asks once on malformed JSON; harness re-asks once on a valid-JSON answer with an out-of-range index"
+}

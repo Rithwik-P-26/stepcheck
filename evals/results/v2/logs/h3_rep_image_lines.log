@@ -1,0 +1,32 @@
+suite=image_lines split=test items=30 out=evals/results/v2/image_lines__test__heldout2__limit10__x3.jsonl impl={'pipeline': 'real', 'providers': 'ollama text=gemma4:12b vision=gemma4:12b'}
+[ 1/30] image_lines ari-0008__clean#r0  outcome=false_alarm   21.23s
+[ 2/30] image_lines exp-0015__notebook#r0  outcome=exact   35.95s
+[ 3/30] image_lines lfr-0012__photo#r0  outcome=true_negative   31.20s
+[ 4/30] image_lines lbs-0018__messy#r0  outcome=exact   47.64s
+[ 5/30] image_lines fac-0014__notebook#r0  outcome=true_negative   16.22s
+[ 6/30] image_lines ls1-0017__clean#r0  outcome=exact   29.39s
+[ 7/30] image_lines rat-0013__messy#r0  outcome=abstain   19.46s
+[ 8/30] image_lines ineq-0018__photo#r0  outcome=abstain   34.88s
+[ 9/30] image_lines rad-0010__notebook#r0  outcome=abstain   25.56s
+[10/30] image_lines clt-0023__clean#r0  outcome=exact   37.46s
+[11/30] image_lines ari-0008__clean#r1  outcome=false_alarm   25.64s
+[12/30] image_lines exp-0015__notebook#r1  outcome=exact   40.91s
+[13/30] image_lines lfr-0012__photo#r1  outcome=true_negative   30.56s
+[14/30] image_lines lbs-0018__messy#r1  outcome=exact   44.80s
+[15/30] image_lines fac-0014__notebook#r1  outcome=true_negative   14.25s
+[16/30] image_lines ls1-0017__clean#r1  outcome=exact   26.17s
+[17/30] image_lines rat-0013__messy#r1  outcome=abstain   18.41s
+[18/30] image_lines ineq-0018__photo#r1  outcome=abstain   32.88s
+[19/30] image_lines rad-0010__notebook#r1  outcome=abstain   24.83s
+[20/30] image_lines clt-0023__clean#r1  outcome=exact   36.33s
+[21/30] image_lines ari-0008__clean#r2  outcome=false_alarm   24.87s
+[22/30] image_lines exp-0015__notebook#r2  outcome=exact   41.14s
+[23/30] image_lines lfr-0012__photo#r2  outcome=true_negative   30.44s
+[24/30] image_lines lbs-0018__messy#r2  outcome=exact   46.34s
+[25/30] image_lines fac-0014__notebook#r2  outcome=true_negative   16.32s
+[26/30] image_lines ls1-0017__clean#r2  outcome=exact   29.85s
+[27/30] image_lines rat-0013__messy#r2  outcome=abstain   20.41s
+[28/30] image_lines ineq-0018__photo#r2  outcome=abstain   35.23s
+[29/30] image_lines rad-0010__notebook#r2  outcome=abstain   26.39s
+[30/30] image_lines clt-0023__clean#r2  outcome=exact   38.12s
+done: 30 new rows, 0 already present -> evals/results/v2/image_lines__test__heldout2__limit10__x3.jsonl

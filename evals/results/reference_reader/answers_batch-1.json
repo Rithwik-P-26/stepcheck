@@ -1,0 +1,104 @@
+{
+  "img-9e74865a.jpg": {
+    "lines": [
+      {"text": "15)", "is_math": false},
+      {"text": "-2x-5x-4x^{2}+2-4-4x^{2}", "is_math": true},
+      {"text": "-2x-5x-4x^{2}+4x^{2}+2-4", "is_math": true},
+      {"text": "-7x-2", "is_math": true}
+    ],
+    "first_wrong": 2
+  },
+  "img-12a12e5e.jpg": {
+    "lines": [
+      {"text": "Ex 24b)", "is_math": false},
+      {"text": "2(x-9)=-12", "is_math": true},
+      {"text": "2x-18=-12", "is_math": true},
+      {"text": "2x=-12+18", "is_math": true},
+      {"text": "2x=-4", "is_math": true},
+      {"text": "x=-2", "is_math": true}
+    ],
+    "first_wrong": 4
+  },
+  "img-59a1020c.jpg": {
+    "lines": [
+      {"text": "solve for x:", "is_math": false},
+      {"text": "8x+8=-5x+112", "is_math": true},
+      {"text": "8x+5x=112-8", "is_math": true},
+      {"text": "13x=104", "is_math": true},
+      {"text": "\\frac{13x}{13}=104", "is_math": true},
+      {"text": "x=104", "is_math": true}
+    ],
+    "first_wrong": 4
+  },
+  "img-593d6578.jpg": {
+    "lines": [
+      {"text": "HW, #21", "is_math": false},
+      {"text": "3x(x-3)-4(2x+1)", "is_math": true},
+      {"text": "3x^{2}-9x-4(2x+1)", "is_math": true},
+      {"text": "3x^{2}-9x-8x-4", "is_math": true},
+      {"text": "3x^{2}-17x", "is_math": true}
+    ],
+    "first_wrong": 4
+  },
+  "img-962e2a95.jpg": {
+    "lines": [
+      {"text": "Name: Maya K. Date: 12/24", "is_math": false},
+      {"text": "4x-6=-4x-38", "is_math": true},
+      {"text": "4x+4x=-38+6", "is_math": true},
+      {"text": "8x=-32", "is_math": true},
+      {"text": "\\frac{8x}{8}=-32", "is_math": true},
+      {"text": "x=-32", "is_math": true}
+    ],
+    "first_wrong": 4
+  },
+  "img-8822dd83.jpg": {
+    "lines": [
+      {"text": "18)", "is_math": false},
+      {"text": "Factor completely", "is_math": false},
+      {"text": "2x^{2}-2x-40", "is_math": true},
+      {"text": "2(x^{2}-x-20)", "is_math": true},
+      {"text": "2(x+5)(x-4)", "is_math": true}
+    ],
+    "first_wrong": 4
+  },
+  "img-636153f5.jpg": {
+    "lines": [
+      {"text": "Name: Sam Date: 3/15", "is_math": false},
+      {"text": "-8x+4x+6-1+2x", "is_math": true},
+      {"text": "(-8x+4x+2x)+(6-1)", "is_math": true},
+      {"text": "-2x+5", "is_math": true},
+      {"text": "3x", "is_math": true}
+    ],
+    "first_wrong": 4
+  },
+  "img-ba24efd6.jpg": {
+    "lines": [
+      {"text": "3x-3>x-17", "is_math": true},
+      {"text": "3x-3-x>-17", "is_math": true},
+      {"text": "2x-3>-17", "is_math": true},
+      {"text": "2x>-17+3", "is_math": true},
+      {"text": "2x>-14", "is_math": true},
+      {"text": "x>-7", "is_math": true}
+    ],
+    "first_wrong": null
+  },
+  "img-d7f696a9.jpg": {
+    "lines": [
+      {"text": "2x^{2}+6x-20=0", "is_math": true},
+      {"text": "x=\\frac{-6\\pm\\sqrt{6^{2}-4(2)(-20)}}{2(2)}", "is_math": true},
+      {"text": "x=\\frac{-6\\pm\\sqrt{12+160}}{4}", "is_math": true},
+      {"text": "x=\\frac{-6\\pm\\sqrt{172}}{4}", "is_math": true},
+      {"text": "x=\\frac{-6\\pm2\\sqrt{43}}{4}", "is_math": true},
+      {"text": "x=\\frac{-3\\pm\\sqrt{43}}{2}", "is_math": true}
+    ],
+    "first_wrong": 2
+  },
+  "img-eea405b3.jpg": {
+    "lines": [
+      {"text": "(-2x^{4})^{2}\\cdot x^{6}", "is_math": true},
+      {"text": "-4x^{8}\\cdot x^{6}", "is_math": true},
+      {"text": "-4x^{14}", "is_math": true}
+    ],
+    "first_wrong": 1
+  }
+}

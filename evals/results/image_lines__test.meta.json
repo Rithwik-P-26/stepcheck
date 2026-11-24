@@ -1,0 +1,60 @@
+{
+  "suite": "image_lines",
+  "split": "test",
+  "command": "uv run python -m evals.harness run --suite image_lines --split test --out evals/results/image_lines__test.jsonl",
+  "dry_run": false,
+  "seed": 0,
+  "limit": null,
+  "repeats": 1,
+  "model_override": null,
+  "think": false,
+  "want_hint": false,
+  "mode": "lines",
+  "images": null,
+  "failures_set": null,
+  "case_timeout_s": null,
+  "impl": {
+    "pipeline": "real",
+    "providers": "ollama text=gemma4:12b vision=gemma4:12b"
+  },
+  "settings": {
+    "text_model": "gemma4:12b",
+    "vision_model": "gemma4:12b",
+    "llm_timeout_s": 90.0,
+    "llm_retries": 1,
+    "step_check_timeout_s": 2.0,
+    "max_image_side": 1600
+  },
+  "data_dir": "evals/data",
+  "data_hashes": {
+    "cases.jsonl": "b867742c7ac5",
+    "images_manifest.jsonl": "3fcd72452bcc",
+    "failures_manifest.jsonl": "818d84440dd8",
+    "real/labels.jsonl": "e672eed9d746",
+    "real/failures_manifest.jsonl": "d534c07c7ab7"
+  },
+  "harness_version": "43979cecec61",
+  "python": "3.13.14",
+  "platform": "Darwin arm64",
+  "tuning_flags_on_heldout": false,
+  "sessions": [
+    {
+      "started": "2026-11-22T13:53:03+00:00",
+      "argv": "uv run python -m evals.harness run --suite image_lines --split test --out evals/results/image_lines__test.jsonl",
+      "items": 90,
+      "model_checked": "gemma4:12b",
+      "done": 90,
+      "skipped_existing": 0,
+      "outcomes": {
+        "outcome=abstain": 6,
+        "outcome=true_negative": 36,
+        "outcome=late": 1,
+        "outcome=early": 9,
+        "outcome=exact": 30,
+        "outcome=false_alarm": 7,
+        "outcome=missed": 1
+      },
+      "finished": "2026-11-22T14:36:04+00:00"
+    }
+  ]
+}

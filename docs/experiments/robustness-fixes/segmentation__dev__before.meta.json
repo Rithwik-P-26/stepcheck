@@ -1,0 +1,63 @@
+{
+  "suite": "segmentation",
+  "split": "dev",
+  "command": "uv run python -m evals.harness run --suite segmentation --split dev --images all --out docs/experiments/robustness-fixes/segmentation__dev__before.jsonl",
+  "dry_run": false,
+  "seed": 0,
+  "limit": null,
+  "repeats": 1,
+  "model_override": null,
+  "think": false,
+  "want_hint": false,
+  "mode": "lines",
+  "images": "all",
+  "failures_set": null,
+  "case_timeout_s": null,
+  "impl": {
+    "vision": "real"
+  },
+  "settings": {
+    "text_model": "gemma4:12b",
+    "vision_model": "gemma4:12b",
+    "llm_timeout_s": 90.0,
+    "llm_retries": 1,
+    "step_check_timeout_s": 2.0,
+    "max_image_side": 1600
+  },
+  "data_dir": "evals/data",
+  "data_hashes": {
+    "cases.jsonl": "b867742c7ac5",
+    "images_manifest.jsonl": "3fcd72452bcc",
+    "failures_manifest.jsonl": "818d84440dd8",
+    "real/labels.jsonl": "e672eed9d746",
+    "real/failures_manifest.jsonl": "d534c07c7ab7"
+  },
+  "harness_version": "46468d5089f7",
+  "python": "3.13.14",
+  "platform": "Darwin arm64",
+  "tuning_flags_on_heldout": false,
+  "sessions": [
+    {
+      "started": "2026-11-23T08:31:49+00:00",
+      "argv": "uv run python -m evals.harness run --suite segmentation --split dev --images all --out docs/experiments/robustness-fixes/segmentation__dev__before.jsonl",
+      "items": 75,
+      "model_checked": "",
+      "done": 75,
+      "skipped_existing": 0,
+      "outcomes": {
+        "mean_iou=0.90": 24,
+        "mean_iou=0.91": 18,
+        "mean_iou=0.88": 7,
+        "mean_iou=0.89": 15,
+        "mean_iou=0.92": 1,
+        "mean_iou=0.84": 2,
+        "mean_iou=0.86": 2,
+        "mean_iou=0.85": 3,
+        "mean_iou=0.87": 1,
+        "mean_iou=0.83": 1,
+        "mean_iou=0.79": 1
+      },
+      "finished": "2026-11-23T08:31:58+00:00"
+    }
+  ]
+}

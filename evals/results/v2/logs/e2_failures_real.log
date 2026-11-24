@@ -1,0 +1,18 @@
+suite=failures split=n/a items=13 out=evals/results/v2/failures__real-failures.jsonl impl={'pipeline': 'real', 'providers': 'ollama text=gemma4:12b vision=gemma4:12b'}
+WARNING stepcheck.providers.ollama: ollama gemma4:12b: reply was not valid JSON for the schema; asking once more
+suite=failures split=n/a items=13 out=evals/results/v2/failures__real-failures.jsonl impl={'pipeline': 'real', 'providers': 'ollama text=gemma4:12b vision=gemma4:12b'}
+WARNING stepcheck.providers.ollama: ollama gemma4:12b: reply was not valid JSON for the schema; asking once more
+[ 1/13] failures real-fail-01  outcome=pass   33.41s
+[ 2/13] failures real-fail-02  outcome=wrong_code    9.26s
+[ 3/13] failures real-fail-03  outcome=pass    0.03s
+[ 4/13] failures real-fail-04  outcome=pass   35.34s
+[ 5/13] failures real-fail-05  outcome=pass   32.28s
+[ 6/13] failures real-fail-06  outcome=pass   20.99s
+[ 7/13] failures real-fail-07  outcome=pass    3.23s
+[ 8/13] failures real-fail-08  outcome=pass   34.11s
+[ 9/13] failures real-fail-09  outcome=wrong_code    7.38s
+[10/13] failures real-fail-10  outcome=pass   64.40s
+[11/13] failures real-fail-11  outcome=wrong_code   10.43s
+[12/13] failures real-fail-12  outcome=wrong_code   26.50s
+[13/13] failures real-fail-13  outcome=pass   30.06s
+done: 13 new rows, 0 already present -> evals/results/v2/failures__real-failures.jsonl

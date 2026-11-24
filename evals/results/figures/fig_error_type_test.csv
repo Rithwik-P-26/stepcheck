@@ -1,0 +1,67 @@
+row,config,value,n
+arithmetic_error,verifier [sympy],1.0000,11
+arithmetic_error,llm_only_direct [gemma4:12b],0.1818,11
+arithmetic_error,llm_only_cot [gemma4:12b],0.7273,11
+arithmetic_error,llm_only_cot [gemma4:12b +think],,0
+arithmetic_error,image_lines [gemma4:12b],0.5000,4
+arithmetic_error,image_full [gemma4:12b],0.7500,4
+combine_like_terms,verifier [sympy],1.0000,13
+combine_like_terms,llm_only_direct [gemma4:12b],0.6923,13
+combine_like_terms,llm_only_cot [gemma4:12b],0.8462,13
+combine_like_terms,llm_only_cot [gemma4:12b +think],,0
+combine_like_terms,image_lines [gemma4:12b],0.3333,3
+combine_like_terms,image_full [gemma4:12b],0.3333,3
+distribution_error,verifier [sympy],1.0000,15
+distribution_error,llm_only_direct [gemma4:12b],0.5333,15
+distribution_error,llm_only_cot [gemma4:12b],0.6000,15
+distribution_error,llm_only_cot [gemma4:12b +think],,0
+distribution_error,image_lines [gemma4:12b],1.0000,5
+distribution_error,image_full [gemma4:12b],1.0000,5
+dropped_term,verifier [sympy],1.0000,9
+dropped_term,llm_only_direct [gemma4:12b],0.4444,9
+dropped_term,llm_only_cot [gemma4:12b],0.3333,9
+dropped_term,llm_only_cot [gemma4:12b +think],,0
+dropped_term,image_lines [gemma4:12b],0.6667,3
+dropped_term,image_full [gemma4:12b],1.0000,3
+exponent_rule,verifier [sympy],1.0000,12
+exponent_rule,llm_only_direct [gemma4:12b],0.6667,12
+exponent_rule,llm_only_cot [gemma4:12b],0.9167,12
+exponent_rule,llm_only_cot [gemma4:12b +think],,0
+exponent_rule,image_lines [gemma4:12b],0.5000,4
+exponent_rule,image_full [gemma4:12b],0.7500,4
+factoring_error,verifier [sympy],1.0000,14
+factoring_error,llm_only_direct [gemma4:12b],0.5714,14
+factoring_error,llm_only_cot [gemma4:12b],0.7143,14
+factoring_error,llm_only_cot [gemma4:12b +think],,0
+factoring_error,image_lines [gemma4:12b],1.0000,4
+factoring_error,image_full [gemma4:12b],1.0000,4
+fraction_error,verifier [sympy],1.0000,16
+fraction_error,llm_only_direct [gemma4:12b],0.4375,16
+fraction_error,llm_only_cot [gemma4:12b],0.6250,16
+fraction_error,llm_only_cot [gemma4:12b +think],,0
+fraction_error,image_lines [gemma4:12b],0.7500,4
+fraction_error,image_full [gemma4:12b],1.0000,4
+inequality_direction,verifier [sympy],1.0000,8
+inequality_direction,llm_only_direct [gemma4:12b],0.1250,8
+inequality_direction,llm_only_cot [gemma4:12b],0.5000,8
+inequality_direction,llm_only_cot [gemma4:12b +think],,0
+inequality_direction,image_lines [gemma4:12b],1.0000,3
+inequality_direction,image_full [gemma4:12b],1.0000,3
+one_side_only,verifier [sympy],1.0000,11
+one_side_only,llm_only_direct [gemma4:12b],0.0909,11
+one_side_only,llm_only_cot [gemma4:12b],0.1818,11
+one_side_only,llm_only_cot [gemma4:12b +think],,0
+one_side_only,image_lines [gemma4:12b],0.2000,5
+one_side_only,image_full [gemma4:12b],0.8000,5
+root_error,verifier [sympy],1.0000,12
+root_error,llm_only_direct [gemma4:12b],0.6667,12
+root_error,llm_only_cot [gemma4:12b],0.8333,12
+root_error,llm_only_cot [gemma4:12b +think],,0
+root_error,image_lines [gemma4:12b],0.6000,5
+root_error,image_full [gemma4:12b],0.8000,5
+sign_error,verifier [sympy],1.0000,14
+sign_error,llm_only_direct [gemma4:12b],0.2143,14
+sign_error,llm_only_cot [gemma4:12b],0.2143,14
+sign_error,llm_only_cot [gemma4:12b +think],,0
+sign_error,image_lines [gemma4:12b],0.8000,5
+sign_error,image_full [gemma4:12b],0.8000,5

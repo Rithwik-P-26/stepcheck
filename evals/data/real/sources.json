@@ -1,0 +1,1062 @@
+[
+ {
+  "source_id": "commons-01",
+  "path": "images/real-001.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Mathematics 20180813.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Mathematics_20180813.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Mathematics_20180813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Santeri Viinamäki",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "original_size": [
+   4144,
+   2824
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Mathematics_20180813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4144,
+   2824
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1600,
+   1090
+  ],
+  "kept_bytes": 294724,
+  "sha256": "2611f1f3170243ffbd8d6f0813c37eec4000a4e278e1eae1cd65da5eba40c742",
+  "adaptations": [
+   "downscaled to 1600x1090 px",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": true
+ },
+ {
+  "source_id": "commons-02",
+  "path": "images/real-002.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Theory math IMG 20220509 121508.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Theory_math_IMG_20220509_121508.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   3120
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   3120
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   580,
+   230
+  ],
+  "kept_bytes": 35389,
+  "sha256": "f98b4339675b90294f206d66335d03636e28d45212fdf0d9b07eef7263f70933",
+  "adaptations": [
+   "cropped to the region (2060,330)-(2640,560) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-02",
+  "path": "images/real-003.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Theory math IMG 20220509 121508.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Theory_math_IMG_20220509_121508.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   3120
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   3120
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   770,
+   515
+  ],
+  "kept_bytes": 104437,
+  "sha256": "428e79112036731423781d3efb8e1af000db29603a646b5047d68a6f1623c412",
+  "adaptations": [
+   "cropped to the region (2060,560)-(2830,1075) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-02",
+  "path": "images/real-004.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Theory math IMG 20220509 121508.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Theory_math_IMG_20220509_121508.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   3120
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   3120
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   630,
+   780
+  ],
+  "kept_bytes": 118919,
+  "sha256": "55d4b5731d23e82ead65da0c2c687a6676c6bf4913c7fb684308fc0f5c7cbd43",
+  "adaptations": [
+   "cropped to the region (1990,1070)-(2620,1850) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-02",
+  "path": "images/real-005.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Theory math IMG 20220509 121508.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Theory_math_IMG_20220509_121508.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   3120
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   3120
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   460,
+   640
+  ],
+  "kept_bytes": 85227,
+  "sha256": "6d76127490ce35fd9c0b6c1757cea59f4d7f9e514e0cb507fcb386bb5b6d7e0e",
+  "adaptations": [
+   "cropped to the region (2830,400)-(3290,1040) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-02",
+  "path": "images/real-006.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Theory math IMG 20220509 121508.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Theory_math_IMG_20220509_121508.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   3120
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   3120
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   520,
+   740
+  ],
+  "kept_bytes": 105800,
+  "sha256": "a7c26ffc49e2a17ce50ff61991919df50997133d4fb07fdc3395c7bad3095822",
+  "adaptations": [
+   "cropped to the region (2830,1050)-(3350,1790) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-02",
+  "path": "images/real-007.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Theory math IMG 20220509 121508.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Theory_math_IMG_20220509_121508.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   3120
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theory_math_IMG_20220509_121508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   3120
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   740,
+   778
+  ],
+  "kept_bytes": 161108,
+  "sha256": "4123d94ac43b9ed263bb1c15cc55f5d5f3089249c6386204e35de4fbc75df460",
+  "adaptations": [
+   "cropped to the region (2830,1780)-(3570,2558) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-03",
+  "path": "images/real-008.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Math IMG 20220524 165943.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Math_IMG_20220524_165943.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Math_IMG_20220524_165943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   2352
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Math_IMG_20220524_165943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   2352
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   910,
+   1020
+  ],
+  "kept_bytes": 199013,
+  "sha256": "38482845aa6a2f4bc12f30221d8f7e554887bd66a27fd7f7ffc16f8035db8c99",
+  "adaptations": [
+   "cropped to the region (1000,1090)-(1910,2110) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-03",
+  "path": "images/real-009.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Math IMG 20220524 165943.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Math_IMG_20220524_165943.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Math_IMG_20220524_165943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   2352
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Math_IMG_20220524_165943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   2352
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   885,
+   1235
+  ],
+  "kept_bytes": 225175,
+  "sha256": "23fc24bc252ea9fe5acbfc789a3561ed05d5d75ecead62277d586fd09065e38d",
+  "adaptations": [
+   "cropped to the region (1900,915)-(2785,2150) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-03",
+  "path": "images/real-010.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Math IMG 20220524 165943.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Math_IMG_20220524_165943.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Math_IMG_20220524_165943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   2352
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Math_IMG_20220524_165943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   2352
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   760,
+   995
+  ],
+  "kept_bytes": 144173,
+  "sha256": "5e4598eeb1fec9c841a37d597bf099ccf23bcb9afdaa3ce2ea376da4f89f2cb7",
+  "adaptations": [
+   "cropped to the region (2745,300)-(3505,1295) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-04",
+  "path": "images/real-011.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Math IMG 20220524 173223.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Math_IMG_20220524_173223.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Math_IMG_20220524_173223.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   2352
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Math_IMG_20220524_173223.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   2352
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1374,
+   1600
+  ],
+  "kept_bytes": 627590,
+  "sha256": "0c4752b0b293037515d2a5da311393a67e0571840454f10eafa8e764ba6e3603",
+  "adaptations": [
+   "cropped to the region (2496,560)-(3990,2300) of the downloaded image",
+   "downscaled to 1374x1600 px",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-05",
+  "path": "images/real-012.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Matematik Tingkatan 5 , Ubahan.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Matematik_Tingkatan_5_,_Ubahan.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Matematik_Tingkatan_5_%2C_Ubahan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Qisyiee",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   3120
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Matematik_Tingkatan_5_%2C_Ubahan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   3120
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   900,
+   1270
+  ],
+  "kept_bytes": 230504,
+  "sha256": "59dc8e8ea43b3fe9fb2d1c261c25dbdbcc90ee84131046fb04505df85d8e33c7",
+  "adaptations": [
+   "cropped to the region (800,1290)-(1700,2560) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-05",
+  "path": "images/real-013.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Matematik Tingkatan 5 , Ubahan.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Matematik_Tingkatan_5_,_Ubahan.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Matematik_Tingkatan_5_%2C_Ubahan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Qisyiee",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   3120
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Matematik_Tingkatan_5_%2C_Ubahan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   3120
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   900,
+   1070
+  ],
+  "kept_bytes": 184049,
+  "sha256": "7dd51fdcb6a601bff1ab42efc2ab73e6a52e7d2c1ad8ee4bc5fda20753cb867c",
+  "adaptations": [
+   "cropped to the region (2250,1180)-(3150,2250) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "flickr-01",
+  "path": "images/real-014.jpg",
+  "kind": "labelled",
+  "source": "openverse",
+  "title": "I'm tired of studying",
+  "source_page": "https://www.flickr.com/photos/24537406@N08/4889430432",
+  "file_url": "https://live.staticflickr.com/4135/4889430432_b9726d878a_b.jpg",
+  "author": "ItalianCasual",
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "original_size": [
+   1024,
+   768
+  ],
+  "openverse_id": "83ba3c9f-8979-4ec2-ae4e-2199c8731746",
+  "licence_verified_on": "Openverse detail record + licence declared on the Flickr photo page",
+  "downloaded_url": "https://live.staticflickr.com/4135/4889430432_b9726d878a_b.jpg",
+  "downloaded_size": [
+   1024,
+   768
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1024,
+   768
+  ],
+  "kept_bytes": 113030,
+  "sha256": "f70eed7fe1b9e8b6c87a170b8a06c122ed6c04c4f67e839775bc5a4bf41d05c7",
+  "adaptations": [
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": true
+ },
+ {
+  "source_id": "commons-03",
+  "path": "images/real-015.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "Math IMG 20220524 165943.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Math_IMG_20220524_165943.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Math_IMG_20220524_165943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Tnadafwork",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   4160,
+   2352
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Math_IMG_20220524_165943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   4160,
+   2352
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   380,
+   390
+  ],
+  "kept_bytes": 35134,
+  "sha256": "887861af71c9f806750fb630b9a6d2d5cdc8e8a29b172f9d2157e566d2486bad",
+  "adaptations": [
+   "cropped to the region (2790,1300)-(3170,1690) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-06",
+  "path": "images/real-016.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "MATHS (linear equation (elimination) find x and y values).jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:MATHS_(linear_equation_(elimination)_find_x_and_y_values).jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/MATHS_%28linear_equation_%28elimination%29_find_x_and_y_values%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Wanikkk",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   3024,
+   4032
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MATHS_%28linear_equation_%28elimination%29_find_x_and_y_values%29.jpg?width=1920",
+  "downloaded_size": [
+   1920,
+   2560
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   400,
+   525
+  ],
+  "kept_bytes": 87706,
+  "sha256": "e12379810c9c9084847171af42004a00a15931970de2b88cf0a6d2cb41b0dd13",
+  "adaptations": [
+   "taken from the host's 1920x2560 px rendition of the 3024x4032 px original",
+   "cropped to the region (700,1100)-(1100,1625) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-06",
+  "path": "images/real-017.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "MATHS (linear equation (elimination) find x and y values).jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:MATHS_(linear_equation_(elimination)_find_x_and_y_values).jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/MATHS_%28linear_equation_%28elimination%29_find_x_and_y_values%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Wanikkk",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   3024,
+   4032
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MATHS_%28linear_equation_%28elimination%29_find_x_and_y_values%29.jpg?width=1920",
+  "downloaded_size": [
+   1920,
+   2560
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   870,
+   640
+  ],
+  "kept_bytes": 177989,
+  "sha256": "b41e0bc52a6195c2eb9ff2ab3c675f38ea97ea8d7a6ccfd8eca28a34ca3004a2",
+  "adaptations": [
+   "taken from the host's 1920x2560 px rendition of the 3024x4032 px original",
+   "cropped to the region (60,1640)-(930,2280) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-07",
+  "path": "images/real-018.jpg",
+  "kind": "labelled",
+  "source": "wikimedia_commons",
+  "title": "MATRIKS TINGKATAN 5 BAB 2.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:MATRIKS_TINGKATAN_5_BAB_2.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/MATRIKS_TINGKATAN_5_BAB_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Amyramhmad",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   960,
+   1280
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/MATRIKS_TINGKATAN_5_BAB_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   960,
+   1280
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   880,
+   275
+  ],
+  "kept_bytes": 37818,
+  "sha256": "06a738fa42136fe90398d482832cd0a12f4c0bc4ead83bcad9167698d87f1cf7",
+  "adaptations": [
+   "cropped to the region (40,355)-(920,630) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "flickr-02",
+  "path": "failures/real-fail-01.jpg",
+  "kind": "failure",
+  "source": "openverse",
+  "title": "2013-02-06 Math",
+  "source_page": "https://www.flickr.com/photos/56041749@N02/8452021940",
+  "file_url": "https://live.staticflickr.com/8228/8452021940_db00e5572c_b.jpg",
+  "author": "mrsdkrebs",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+  "original_size": [
+   768,
+   1024
+  ],
+  "openverse_id": "cf2a9c6a-c22e-4dbc-9625-d40fdb72983b",
+  "licence_verified_on": "Openverse detail record + licence declared on the Flickr photo page",
+  "downloaded_url": "https://live.staticflickr.com/8228/8452021940_db00e5572c_b.jpg",
+  "downloaded_size": [
+   768,
+   1024
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   768,
+   1024
+  ],
+  "kept_bytes": 134373,
+  "sha256": "4700dc1228952c2a1e856f6d6a874388cb08aa8b41b421a46ceae5b7d6a057f0",
+  "adaptations": [
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "flickr-03",
+  "path": "failures/real-fail-02.jpg",
+  "kind": "failure",
+  "source": "openverse",
+  "title": "Homework",
+  "source_page": "https://www.flickr.com/photos/46097950@N02/8385784210",
+  "file_url": "https://live.staticflickr.com/8222/8385784210_7f91779d30_b.jpg",
+  "author": "BarbaraLN",
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "original_size": [
+   1024,
+   768
+  ],
+  "openverse_id": "1967b61e-48da-43a4-94d2-930709e8a149",
+  "licence_verified_on": "Openverse detail record + licence declared on the Flickr photo page",
+  "downloaded_url": "https://live.staticflickr.com/8222/8385784210_7f91779d30_b.jpg",
+  "downloaded_size": [
+   1024,
+   768
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1024,
+   768
+  ],
+  "kept_bytes": 90607,
+  "sha256": "d06a0deb5c8a1951b8072a626199386a9e0f5858cf3a72aa921a076c4fa924e0",
+  "adaptations": [
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": true
+ },
+ {
+  "source_id": "flickr-04",
+  "path": "failures/real-fail-03.jpg",
+  "kind": "failure",
+  "source": "openverse",
+  "title": "Math",
+  "source_page": "https://www.flickr.com/photos/14246531@N04/2797166473",
+  "file_url": "https://live.staticflickr.com/3063/2797166473_a96304de62_b.jpg",
+  "author": "bibendum84",
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "original_size": [
+   1024,
+   682
+  ],
+  "openverse_id": "2c2673f6-9dd5-4fee-b9dc-a1c1a96d8ed4",
+  "licence_verified_on": "Openverse detail record + licence declared on the Flickr photo page",
+  "downloaded_url": "https://live.staticflickr.com/3063/2797166473_a96304de62_b.jpg",
+  "downloaded_size": [
+   1024,
+   682
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1024,
+   682
+  ],
+  "kept_bytes": 81796,
+  "sha256": "eeb4f9da00bf4a46b067de6edc72af9d455799f2a87ba9cd0a1d85f655d6db80",
+  "adaptations": [
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": true
+ },
+ {
+  "source_id": "flickr-05",
+  "path": "failures/real-fail-04.jpg",
+  "kind": "failure",
+  "source": "openverse",
+  "title": "Discussing 'elegant' math equations in IB Theory of Knowledge (ToK) class today. A HL Math student shared this equation she thought was elegant.",
+  "source_page": "https://www.flickr.com/photos/69031678@N00/8161689801",
+  "file_url": "https://live.staticflickr.com/8209/8161689801_0716ac7a44.jpg",
+  "author": "ToGa Wanderings",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+  "original_size": [
+   500,
+   500
+  ],
+  "openverse_id": "780bfe83-7d1d-44c4-bb81-83d3b196cafc",
+  "licence_verified_on": "Openverse detail record + licence declared on the Flickr photo page",
+  "downloaded_url": "https://live.staticflickr.com/8209/8161689801_0716ac7a44.jpg",
+  "downloaded_size": [
+   500,
+   500
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   500,
+   400
+  ],
+  "kept_bytes": 49539,
+  "sha256": "a2cf106419b177df14b259255e9591b319293e6cb7fd85fdd0daed5900879561",
+  "adaptations": [
+   "cropped to the region (0,100)-(500,500) of the downloaded image",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "flickr-06",
+  "path": "failures/real-fail-05.jpg",
+  "kind": "failure",
+  "source": "openverse",
+  "title": "Algebra",
+  "source_page": "https://www.flickr.com/photos/9467714@N03/8506345708",
+  "file_url": "https://live.staticflickr.com/8372/8506345708_4158ee7a78_b.jpg",
+  "author": "albastrica mititica",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+  "original_size": [
+   1024,
+   1024
+  ],
+  "openverse_id": "b3b215bd-40fe-4422-9a8e-6a963276a916",
+  "licence_verified_on": "Openverse detail record + licence declared on the Flickr photo page",
+  "downloaded_url": "https://live.staticflickr.com/8372/8506345708_4158ee7a78_b.jpg",
+  "downloaded_size": [
+   1024,
+   1024
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1024,
+   1024
+  ],
+  "kept_bytes": 285109,
+  "sha256": "2a90646ae659d9fa25b3acd49c4fc7ecf17438fb32739cc6919bae828ef93576",
+  "adaptations": [
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "flickr-07",
+  "path": "failures/real-fail-06.jpg",
+  "kind": "failure",
+  "source": "openverse",
+  "title": "Math Homework",
+  "source_page": "https://www.flickr.com/photos/60588258@N00/4027742399",
+  "file_url": "https://live.staticflickr.com/2489/4027742399_75c92599f6_b.jpg",
+  "author": "steakpinball",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+  "original_size": [
+   1024,
+   768
+  ],
+  "openverse_id": "2bdef773-0e47-4a05-9755-7e7af7bdec6a",
+  "licence_verified_on": "Openverse detail record + licence declared on the Flickr photo page",
+  "downloaded_url": "https://live.staticflickr.com/2489/4027742399_75c92599f6_b.jpg",
+  "downloaded_size": [
+   1024,
+   768
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1024,
+   768
+  ],
+  "kept_bytes": 115599,
+  "sha256": "0576c0f53a8edb7ec8e356ffcf4ab5d5992acda03359ca4c012f4c7ffb631abf",
+  "adaptations": [
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "flickr-08",
+  "path": "failures/real-fail-07.jpg",
+  "kind": "failure",
+  "source": "openverse",
+  "title": "Equation",
+  "source_page": "https://www.flickr.com/photos/53326337@N00/4386380560",
+  "file_url": "https://live.staticflickr.com/4068/4386380560_c65a18d9bc_b.jpg",
+  "author": "quinn.anya",
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "openverse_id": "cfa394d8-ccd7-4e2a-9094-7cc3449cb9c0",
+  "licence_verified_on": "Openverse detail record + licence declared on the Flickr photo page",
+  "downloaded_url": "https://live.staticflickr.com/4068/4386380560_c65a18d9bc_b.jpg",
+  "downloaded_size": [
+   1024,
+   683
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1024,
+   683
+  ],
+  "kept_bytes": 112340,
+  "sha256": "ae486bad5f9e08865fc4287382d2345907325de8b7fafcff49e726213340bf4f",
+  "adaptations": [
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": true
+ },
+ {
+  "source_id": "commons-08",
+  "path": "failures/real-fail-08.jpg",
+  "kind": "failure",
+  "source": "wikimedia_commons",
+  "title": "Algebra Homework and Review.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Algebra_Homework_and_Review.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Algebra_Homework_and_Review.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Kurt Kaiser",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   3456,
+   4608
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Algebra_Homework_and_Review.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   3456,
+   4608
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1200,
+   1600
+  ],
+  "kept_bytes": 436805,
+  "sha256": "00957efc2bf3c96271c6aaf927cfbb8be98da5ffd7360dbe23eda219ee5c6e04",
+  "adaptations": [
+   "downscaled to 1200x1600 px",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-09",
+  "path": "failures/real-fail-09.jpg",
+  "kind": "failure",
+  "source": "wikimedia_commons",
+  "title": "Math01.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Math01.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Math01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MathKnight ✡",
+  "licence": "CC BY 2.5",
+  "licence_url": "https://creativecommons.org/licenses/by/2.5",
+  "original_size": [
+   2560,
+   1920
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Math01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   2560,
+   1920
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1600,
+   1200
+  ],
+  "kept_bytes": 443312,
+  "sha256": "715f6b8c47bda06280235eaefa94391114f68beef8dffb938d29cc0e9cddae49",
+  "adaptations": [
+   "downscaled to 1600x1200 px",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-06",
+  "path": "failures/real-fail-10.jpg",
+  "kind": "failure",
+  "source": "wikimedia_commons",
+  "title": "MATHS (linear equation (elimination) find x and y values).jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:MATHS_(linear_equation_(elimination)_find_x_and_y_values).jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/MATHS_%28linear_equation_%28elimination%29_find_x_and_y_values%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Wanikkk",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "original_size": [
+   3024,
+   4032
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MATHS_%28linear_equation_%28elimination%29_find_x_and_y_values%29.jpg?width=1920",
+  "downloaded_size": [
+   1920,
+   2560
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1200,
+   1600
+  ],
+  "kept_bytes": 563897,
+  "sha256": "536578f78f8008560d51500bf2c25b5b5ec68bbd66be35c316aa882a655abafd",
+  "adaptations": [
+   "taken from the host's 1920x2560 px rendition of the 3024x4032 px original",
+   "downscaled to 1200x1600 px",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": false
+ },
+ {
+  "source_id": "commons-10",
+  "path": "failures/real-fail-11.jpg",
+  "kind": "failure",
+  "source": "wikimedia_commons",
+  "title": "Asjahjbsf.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Asjahjbsf.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Asjahjbsf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Artur Frederico Lagemann",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "original_size": [
+   2392,
+   1988
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asjahjbsf.jpg?width=1920",
+  "downloaded_size": [
+   1920,
+   1596
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1600,
+   1330
+  ],
+  "kept_bytes": 375664,
+  "sha256": "2d82afc7a3938d0952f0e9d577682cc5edf6e28ba9ce0a487cd0e60665855cd5",
+  "adaptations": [
+   "taken from the host's 1920x1596 px rendition of the 2392x1988 px original",
+   "downscaled to 1600x1330 px",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": true
+ },
+ {
+  "source_id": "commons-11",
+  "path": "failures/real-fail-12.jpg",
+  "kind": "failure",
+  "source": "wikimedia_commons",
+  "title": "White board with math.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:White_board_with_math.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/White_board_with_math.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Skullovitch",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "original_size": [
+   1280,
+   720
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/White_board_with_math.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloaded_size": [
+   1280,
+   720
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1280,
+   720
+  ],
+  "kept_bytes": 116078,
+  "sha256": "03c0955a704e0ba19d426b54e85408cc191b45eae829aec82029178eee8d812c",
+  "adaptations": [
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": true
+ },
+ {
+  "source_id": "commons-12",
+  "path": "failures/real-fail-13.jpg",
+  "kind": "failure",
+  "source": "wikimedia_commons",
+  "title": "Calculation paper with the process of math problem.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Calculation_paper_with_the_process_of_math_problem.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Calculation_paper_with_the_process_of_math_problem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Jonathan5566",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "original_size": [
+   4032,
+   3024
+  ],
+  "licence_verified_on": "Commons file page (extmetadata LicenseShortName/LicenseUrl)",
+  "downloaded_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calculation_paper_with_the_process_of_math_problem.jpg?width=1920",
+  "downloaded_size": [
+   1920,
+   1440
+  ],
+  "retrieved": "2026-11-22",
+  "kept_size": [
+   1600,
+   1200
+  ],
+  "kept_bytes": 308210,
+  "sha256": "5c110ee4f04695b52bebe24c1fed7a58eb23ecd8c4fdace33ae3d5b72126618c",
+  "adaptations": [
+   "taken from the host's 1920x1440 px rendition of the 4032x3024 px original",
+   "downscaled to 1600x1200 px",
+   "re-encoded as JPEG (quality 92) with all EXIF/GPS/camera metadata removed"
+  ],
+  "share_alike": true
+ }
+]

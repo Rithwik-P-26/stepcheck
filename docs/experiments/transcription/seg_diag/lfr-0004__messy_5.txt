@@ -1,0 +1,4 @@
+lfr-0004__messy#5  truth 'x=\\frac{1}{12}'
+ top: ground-truth-box crop -> 'x = \\frac{1}{12}'
+ bottom: segmenter crop -> 'x = \\frac{1}{2}'
+ ink_kept 0.799 h_cover 1.0 v_cover 0.635

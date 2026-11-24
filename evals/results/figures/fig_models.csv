@@ -1,0 +1,3 @@
+config,verdict_accuracy,ci_lo,ci_hi,p50_s,n
+llm_only_cot · gemma4:12b (test),0.7708,0.7125,0.8208,11.2181,240
+llm_only_cot · gemma4:12b +think (test),0.1000,0.0333,0.1833,90.0050,60

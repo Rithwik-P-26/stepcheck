@@ -1,0 +1,5503 @@
+{
+ "generated_by": "uv run python -m evals.harness.summary",
+ "harness_version": "46468d5089f7",
+ "data_hashes": {
+  "cases.jsonl": "b867742c7ac5",
+  "images_manifest.jsonl": "3fcd72452bcc",
+  "failures_manifest.jsonl": "818d84440dd8",
+  "real/labels.jsonl": "e672eed9d746",
+  "real/failures_manifest.jsonl": "d534c07c7ab7"
+ },
+ "bootstrap": {
+  "n_boot": 2000,
+  "seed": 0
+ },
+ "latency_reported_only_for": [
+  "failures__failures.jsonl",
+  "failures__real-failures.jsonl",
+  "image_lines__real.jsonl",
+  "image_lines__test.jsonl",
+  "verifier__test.jsonl"
+ ],
+ "records": [
+  {
+   "metric": "verdict_accuracy",
+   "value": 1.0,
+   "num": 240.0,
+   "n": 240,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.984747,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 1.0,
+   "num": 135.0,
+   "n": 135,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.973045,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "detection_precision",
+   "value": 1.0,
+   "num": 135.0,
+   "n": 135,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.973045,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "detection_recall",
+   "value": 1.0,
+   "num": 135.0,
+   "n": 135,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.973045,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 105,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.0345222
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 240,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.0152528
+  },
+  {
+   "metric": "localization_given_detected",
+   "value": 1.0,
+   "num": 135.0,
+   "n": 135,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.973045,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "latency_p50_s",
+   "value": 0.00350944,
+   "num": null,
+   "n": 240,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "latency_p95_s",
+   "value": 0.0128014,
+   "num": null,
+   "n": 240,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "unknown_step_rate",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 836,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "share of non-given steps with status unknown"
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.6625,
+   "num": 159.0,
+   "n": 240,
+   "ci95_lo": 0.604167,
+   "ci95_hi": 0.720833,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_direct",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.598864,
+   "ci95_exact_hi": 0.722064
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 0.437037,
+   "num": 59.0,
+   "n": 135,
+   "ci95_lo": 0.354603,
+   "ci95_hi": 0.521436,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_direct",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.351891,
+   "ci95_exact_hi": 0.525006
+  },
+  {
+   "metric": "detection_precision",
+   "value": 0.936709,
+   "num": 74.0,
+   "n": 79,
+   "ci95_lo": 0.879297,
+   "ci95_hi": 0.986491,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_direct",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.858448,
+   "ci95_exact_hi": 0.979132
+  },
+  {
+   "metric": "detection_recall",
+   "value": 0.548148,
+   "num": 74.0,
+   "n": 135,
+   "ci95_lo": 0.465103,
+   "ci95_hi": 0.627907,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_direct",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.460237,
+   "ci95_exact_hi": 0.633901
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.047619,
+   "num": 5.0,
+   "n": 105,
+   "ci95_lo": 0.0102041,
+   "ci95_hi": 0.0909091,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_direct",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0156403,
+   "ci95_exact_hi": 0.107635
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.0125,
+   "num": 3.0,
+   "n": 240,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0251042,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_direct",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00258526,
+   "ci95_exact_hi": 0.0360937
+  },
+  {
+   "metric": "localization_given_detected",
+   "value": 0.797297,
+   "num": 59.0,
+   "n": 74,
+   "ci95_lo": 0.7,
+   "ci95_hi": 0.885714,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_direct",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.687805,
+   "ci95_exact_hi": 0.881876
+  },
+  {
+   "metric": "answered_verdict_accuracy",
+   "value": 0.670886,
+   "num": 159.0,
+   "n": 237,
+   "ci95_lo": 0.611814,
+   "ci95_hi": 0.729958,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_direct",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl"
+   ],
+   "note": "whole-case accuracy over the cases that got a verdict (abstentions left out)",
+   "ci95_exact_lo": 0.607092,
+   "ci95_exact_hi": 0.730341
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.770833,
+   "num": 185.0,
+   "n": 240,
+   "ci95_lo": 0.7125,
+   "ci95_hi": 0.820833,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.712398,
+   "ci95_exact_hi": 0.822446
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 0.6,
+   "num": 81.0,
+   "n": 135,
+   "ci95_lo": 0.514266,
+   "ci95_hi": 0.681508,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.512212,
+   "ci95_exact_hi": 0.683301
+  },
+  {
+   "metric": "detection_precision",
+   "value": 0.988506,
+   "num": 86.0,
+   "n": 87,
+   "ci95_lo": 0.9625,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.937616,
+   "ci95_exact_hi": 0.999709
+  },
+  {
+   "metric": "detection_recall",
+   "value": 0.637037,
+   "num": 86.0,
+   "n": 135,
+   "ci95_lo": 0.54999,
+   "ci95_hi": 0.717557,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.549913,
+   "ci95_exact_hi": 0.718007
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.00952381,
+   "num": 1.0,
+   "n": 105,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.030303,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.000241093,
+   "ci95_exact_hi": 0.0519224
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 240,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.0152528
+  },
+  {
+   "metric": "localization_given_detected",
+   "value": 0.94186,
+   "num": 81.0,
+   "n": 86,
+   "ci95_lo": 0.8875,
+   "ci95_hi": 0.987809,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.869516,
+   "ci95_exact_hi": 0.980855
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.1,
+   "num": 6.0,
+   "n": 60,
+   "ci95_lo": 0.0333333,
+   "ci95_hi": 0.183333,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b +think",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test__think__limit60.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0375913,
+   "ci95_exact_hi": 0.205058
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 60,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b +think",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test__think__limit60.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.0596295
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.9,
+   "num": 54.0,
+   "n": 60,
+   "ci95_lo": 0.816667,
+   "ci95_hi": 0.966667,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b +think",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test__think__limit60.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.794942,
+   "ci95_exact_hi": 0.962409
+  },
+  {
+   "metric": "answered_verdict_accuracy",
+   "value": 1.0,
+   "num": 6.0,
+   "n": 6,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "llm_only_cot",
+   "config": "gemma4:12b +think",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test__think__limit60.jsonl"
+   ],
+   "note": "whole-case accuracy over the cases that got a verdict (abstentions left out)",
+   "ci95_exact_lo": 0.540742,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.733333,
+   "num": 66.0,
+   "n": 90,
+   "ci95_lo": 0.644444,
+   "ci95_hi": 0.822222,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.629678,
+   "ci95_exact_hi": 0.821081
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 0.666667,
+   "num": 30.0,
+   "n": 45,
+   "ci95_lo": 0.522727,
+   "ci95_hi": 0.804348,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.510496,
+   "ci95_exact_hi": 0.799994
+  },
+  {
+   "metric": "detection_precision",
+   "value": 0.851064,
+   "num": 40.0,
+   "n": 47,
+   "ci95_lo": 0.744186,
+   "ci95_hi": 0.944444,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.716942,
+   "ci95_exact_hi": 0.937956
+  },
+  {
+   "metric": "detection_recall",
+   "value": 0.888889,
+   "num": 40.0,
+   "n": 45,
+   "ci95_lo": 0.785714,
+   "ci95_hi": 0.976204,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.759464,
+   "ci95_exact_hi": 0.962923
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.155556,
+   "num": 7.0,
+   "n": 45,
+   "ci95_lo": 0.0565776,
+   "ci95_hi": 0.263158,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0649092,
+   "ci95_exact_hi": 0.294552
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.0666667,
+   "num": 6.0,
+   "n": 90,
+   "ci95_lo": 0.0222222,
+   "ci95_hi": 0.122222,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0248567,
+   "ci95_exact_hi": 0.139476
+  },
+  {
+   "metric": "localization_given_detected",
+   "value": 0.75,
+   "num": 30.0,
+   "n": 40,
+   "ci95_lo": 0.6,
+   "ci95_hi": 0.883771,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.588038,
+   "ci95_exact_hi": 0.873085
+  },
+  {
+   "metric": "answered_verdict_accuracy",
+   "value": 0.785714,
+   "num": 66.0,
+   "n": 84,
+   "ci95_lo": 0.702381,
+   "ci95_hi": 0.869048,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "whole-case accuracy over the cases that got a verdict (abstentions left out)",
+   "ci95_exact_lo": 0.682645,
+   "ci95_exact_hi": 0.867776
+  },
+  {
+   "metric": "latency_p50_s",
+   "value": 27.9114,
+   "num": null,
+   "n": 90,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "latency_p95_s",
+   "value": 44.4381,
+   "num": null,
+   "n": 90,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "unknown_step_rate",
+   "value": 0.12709,
+   "num": 38.0,
+   "n": 299,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "share of non-given steps with status unknown"
+  },
+  {
+   "metric": "verdict_accuracy__style_clean",
+   "value": 0.863636,
+   "num": 19.0,
+   "n": 22,
+   "ci95_lo": 0.727273,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.650878,
+   "ci95_exact_hi": 0.970944
+  },
+  {
+   "metric": "false_alarm_rate__style_clean",
+   "value": 0.111111,
+   "num": 2.0,
+   "n": 18,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.266667,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0137512,
+   "ci95_exact_hi": 0.34712
+  },
+  {
+   "metric": "first_error_accuracy__style_clean",
+   "value": 1.0,
+   "num": 4.0,
+   "n": 4,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.397635,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "abstain_rate__style_clean",
+   "value": 0.0454545,
+   "num": 1.0,
+   "n": 22,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.136364,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00115015,
+   "ci95_exact_hi": 0.228444
+  },
+  {
+   "metric": "verdict_accuracy__style_messy",
+   "value": 0.590909,
+   "num": 13.0,
+   "n": 22,
+   "ci95_lo": 0.409091,
+   "ci95_hi": 0.772727,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.363547,
+   "ci95_exact_hi": 0.792907
+  },
+  {
+   "metric": "false_alarm_rate__style_messy",
+   "value": 0.25,
+   "num": 1.0,
+   "n": 4,
+   "ci95_lo": 0.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00630946,
+   "ci95_exact_hi": 0.80588
+  },
+  {
+   "metric": "first_error_accuracy__style_messy",
+   "value": 0.555556,
+   "num": 10.0,
+   "n": 18,
+   "ci95_lo": 0.333333,
+   "ci95_hi": 0.777778,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.307572,
+   "ci95_exact_hi": 0.784698
+  },
+  {
+   "metric": "abstain_rate__style_messy",
+   "value": 0.0454545,
+   "num": 1.0,
+   "n": 22,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.136364,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00115015,
+   "ci95_exact_hi": 0.228444
+  },
+  {
+   "metric": "verdict_accuracy__style_notebook",
+   "value": 0.782609,
+   "num": 18.0,
+   "n": 23,
+   "ci95_lo": 0.608696,
+   "ci95_hi": 0.956522,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.562969,
+   "ci95_exact_hi": 0.925397
+  },
+  {
+   "metric": "false_alarm_rate__style_notebook",
+   "value": 0.2,
+   "num": 4.0,
+   "n": 20,
+   "ci95_lo": 0.047619,
+   "ci95_hi": 0.4,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.057334,
+   "ci95_exact_hi": 0.436614
+  },
+  {
+   "metric": "first_error_accuracy__style_notebook",
+   "value": 0.666667,
+   "num": 2.0,
+   "n": 3,
+   "ci95_lo": 0.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0942993,
+   "ci95_exact_hi": 0.991596
+  },
+  {
+   "metric": "abstain_rate__style_notebook",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 23,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.148185
+  },
+  {
+   "metric": "verdict_accuracy__style_photo",
+   "value": 0.695652,
+   "num": 16.0,
+   "n": 23,
+   "ci95_lo": 0.521739,
+   "ci95_hi": 0.869565,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.470808,
+   "ci95_exact_hi": 0.867897
+  },
+  {
+   "metric": "false_alarm_rate__style_photo",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 3,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.707598
+  },
+  {
+   "metric": "first_error_accuracy__style_photo",
+   "value": 0.7,
+   "num": 14.0,
+   "n": 20,
+   "ci95_lo": 0.499405,
+   "ci95_hi": 0.888889,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.457211,
+   "ci95_exact_hi": 0.881068
+  },
+  {
+   "metric": "abstain_rate__style_photo",
+   "value": 0.173913,
+   "num": 4.0,
+   "n": 23,
+   "ci95_lo": 0.0434783,
+   "ci95_hi": 0.347826,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0495076,
+   "ci95_exact_hi": 0.387812
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.877778,
+   "num": 79.0,
+   "n": 90,
+   "ci95_lo": 0.811111,
+   "ci95_hi": 0.933333,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.791826,
+   "ci95_exact_hi": 0.937379
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 0.844444,
+   "num": 38.0,
+   "n": 45,
+   "ci95_lo": 0.731658,
+   "ci95_hi": 0.940029,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.705448,
+   "ci95_exact_hi": 0.935091
+  },
+  {
+   "metric": "detection_precision",
+   "value": 0.933333,
+   "num": 42.0,
+   "n": 45,
+   "ci95_lo": 0.85,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.817316,
+   "ci95_exact_hi": 0.986035
+  },
+  {
+   "metric": "detection_recall",
+   "value": 0.933333,
+   "num": 42.0,
+   "n": 45,
+   "ci95_lo": 0.846154,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.817316,
+   "ci95_exact_hi": 0.986035
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.0666667,
+   "num": 3.0,
+   "n": 45,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.148936,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0139651,
+   "ci95_exact_hi": 0.182684
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.0333333,
+   "num": 3.0,
+   "n": 90,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0777778,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0069276,
+   "ci95_exact_hi": 0.0943361
+  },
+  {
+   "metric": "localization_given_detected",
+   "value": 0.904762,
+   "num": 38.0,
+   "n": 42,
+   "ci95_lo": 0.804878,
+   "ci95_hi": 0.978261,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.773775,
+   "ci95_exact_hi": 0.973436
+  },
+  {
+   "metric": "answered_verdict_accuracy",
+   "value": 0.908046,
+   "num": 79.0,
+   "n": 87,
+   "ci95_lo": 0.850575,
+   "ci95_hi": 0.965517,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "whole-case accuracy over the cases that got a verdict (abstentions left out)",
+   "ci95_exact_lo": 0.826831,
+   "ci95_exact_hi": 0.95946
+  },
+  {
+   "metric": "unknown_step_rate",
+   "value": 0.0454545,
+   "num": 13.0,
+   "n": 286,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "share of non-given steps with status unknown"
+  },
+  {
+   "metric": "verdict_accuracy__style_clean",
+   "value": 0.909091,
+   "num": 20.0,
+   "n": 22,
+   "ci95_lo": 0.772727,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.708387,
+   "ci95_exact_hi": 0.988794
+  },
+  {
+   "metric": "false_alarm_rate__style_clean",
+   "value": 0.111111,
+   "num": 2.0,
+   "n": 18,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.266667,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0137512,
+   "ci95_exact_hi": 0.34712
+  },
+  {
+   "metric": "first_error_accuracy__style_clean",
+   "value": 1.0,
+   "num": 4.0,
+   "n": 4,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.397635,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "abstain_rate__style_clean",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 22,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.154373
+  },
+  {
+   "metric": "verdict_accuracy__style_messy",
+   "value": 0.727273,
+   "num": 16.0,
+   "n": 22,
+   "ci95_lo": 0.545455,
+   "ci95_hi": 0.909091,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.497779,
+   "ci95_exact_hi": 0.892711
+  },
+  {
+   "metric": "false_alarm_rate__style_messy",
+   "value": 0.25,
+   "num": 1.0,
+   "n": 4,
+   "ci95_lo": 0.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00630946,
+   "ci95_exact_hi": 0.80588
+  },
+  {
+   "metric": "first_error_accuracy__style_messy",
+   "value": 0.722222,
+   "num": 13.0,
+   "n": 18,
+   "ci95_lo": 0.5,
+   "ci95_hi": 0.909091,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.465198,
+   "ci95_exact_hi": 0.903051
+  },
+  {
+   "metric": "abstain_rate__style_messy",
+   "value": 0.0454545,
+   "num": 1.0,
+   "n": 22,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.136364,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00115015,
+   "ci95_exact_hi": 0.228444
+  },
+  {
+   "metric": "verdict_accuracy__style_notebook",
+   "value": 0.956522,
+   "num": 22.0,
+   "n": 23,
+   "ci95_lo": 0.869565,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.780513,
+   "ci95_exact_hi": 0.9989
+  },
+  {
+   "metric": "false_alarm_rate__style_notebook",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 20,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.168433
+  },
+  {
+   "metric": "first_error_accuracy__style_notebook",
+   "value": 1.0,
+   "num": 3.0,
+   "n": 3,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.292402,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "abstain_rate__style_notebook",
+   "value": 0.0434783,
+   "num": 1.0,
+   "n": 23,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.130435,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00110017,
+   "ci95_exact_hi": 0.219487
+  },
+  {
+   "metric": "verdict_accuracy__style_photo",
+   "value": 0.913043,
+   "num": 21.0,
+   "n": 23,
+   "ci95_lo": 0.782609,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.719621,
+   "ci95_exact_hi": 0.98929
+  },
+  {
+   "metric": "false_alarm_rate__style_photo",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 3,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.707598
+  },
+  {
+   "metric": "first_error_accuracy__style_photo",
+   "value": 0.9,
+   "num": 18.0,
+   "n": 20,
+   "ci95_lo": 0.75,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.683017,
+   "ci95_exact_hi": 0.987651
+  },
+  {
+   "metric": "abstain_rate__style_photo",
+   "value": 0.0434783,
+   "num": 1.0,
+   "n": 23,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.130435,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00110017,
+   "ci95_exact_hi": 0.219487
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.0555556,
+   "num": 1.0,
+   "n": 18,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.12,
+   "ci_method": "cluster bootstrap over 8 source photos, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00140556,
+   "ci95_exact_hi": 0.272944
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 0.333333,
+   "num": 1.0,
+   "n": 3,
+   "ci95_lo": 0.0,
+   "ci95_hi": 1.0,
+   "ci_method": "cluster bootstrap over 8 source photos, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00840376,
+   "ci95_exact_hi": 0.905701
+  },
+  {
+   "metric": "detection_precision",
+   "value": 0.111111,
+   "num": 1.0,
+   "n": 9,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.25,
+   "ci_method": "cluster bootstrap over 8 source photos, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00280914,
+   "ci95_exact_hi": 0.482497
+  },
+  {
+   "metric": "detection_recall",
+   "value": 0.333333,
+   "num": 1.0,
+   "n": 3,
+   "ci95_lo": 0.0,
+   "ci95_hi": 1.0,
+   "ci_method": "cluster bootstrap over 8 source photos, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00840376,
+   "ci95_exact_hi": 0.905701
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.533333,
+   "num": 8.0,
+   "n": 15,
+   "ci95_lo": 0.332895,
+   "ci95_hi": 0.846154,
+   "ci_method": "cluster bootstrap over 8 source photos, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.265861,
+   "ci95_exact_hi": 0.787333
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.5,
+   "num": 9.0,
+   "n": 18,
+   "ci95_lo": 0.25,
+   "ci95_hi": 0.727273,
+   "ci_method": "cluster bootstrap over 8 source photos, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.260191,
+   "ci95_exact_hi": 0.739809
+  },
+  {
+   "metric": "localization_given_detected",
+   "value": 1.0,
+   "num": 1.0,
+   "n": 1,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "cluster bootstrap over 8 source photos, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.025,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "answered_verdict_accuracy",
+   "value": 0.111111,
+   "num": 1.0,
+   "n": 9,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.333333,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "whole-case accuracy over the cases that got a verdict (abstentions left out)",
+   "ci95_exact_lo": 0.00280914,
+   "ci95_exact_hi": 0.482497
+  },
+  {
+   "metric": "latency_p50_s",
+   "value": 24.876,
+   "num": null,
+   "n": 18,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "latency_p95_s",
+   "value": 42.9711,
+   "num": null,
+   "n": 18,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "unknown_step_rate",
+   "value": 0.584615,
+   "num": 38.0,
+   "n": 65,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "share of non-given steps with status unknown"
+  },
+  {
+   "metric": "verdict_accuracy__style_real",
+   "value": 0.0555556,
+   "num": 1.0,
+   "n": 18,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.166667,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00140556,
+   "ci95_exact_hi": 0.272944
+  },
+  {
+   "metric": "false_alarm_rate__style_real",
+   "value": 0.533333,
+   "num": 8.0,
+   "n": 15,
+   "ci95_lo": 0.272576,
+   "ci95_hi": 0.785714,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.265861,
+   "ci95_exact_hi": 0.787333
+  },
+  {
+   "metric": "first_error_accuracy__style_real",
+   "value": 0.333333,
+   "num": 1.0,
+   "n": 3,
+   "ci95_lo": 0.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00840376,
+   "ci95_exact_hi": 0.905701
+  },
+  {
+   "metric": "abstain_rate__style_real",
+   "value": 0.5,
+   "num": 9.0,
+   "n": 18,
+   "ci95_lo": 0.277778,
+   "ci95_hi": 0.722222,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.260191,
+   "ci95_exact_hi": 0.739809
+  },
+  {
+   "metric": "mcnemar_p__verdict_accuracy",
+   "value": 8.27181e-25,
+   "num": null,
+   "n": 240,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier [sympy] vs llm_only_direct [gemma4:12b]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl",
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "A=verifier [sympy]: 240/240; B=llm_only_direct [gemma4:12b]: 159/240; b (A only right)=81, c (B only right)=0, both right=159, both wrong=0; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__false_alarm_rate",
+   "value": 0.0625,
+   "num": null,
+   "n": 105,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier [sympy] vs llm_only_direct [gemma4:12b]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl",
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "A=verifier [sympy]: 0/105; B=llm_only_direct [gemma4:12b]: 5/105; b (A only right)=0, c (B only right)=5, both right=0, both wrong=100; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__first_error_accuracy",
+   "value": 2.64698e-23,
+   "num": null,
+   "n": 135,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier [sympy] vs llm_only_direct [gemma4:12b]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test.jsonl",
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "A=verifier [sympy]: 135/135; B=llm_only_direct [gemma4:12b]: 59/135; b (A only right)=76, c (B only right)=0, both right=59, both wrong=0; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__verdict_accuracy",
+   "value": 5.55112e-17,
+   "num": null,
+   "n": 240,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier [sympy] vs llm_only_cot [gemma4:12b]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl",
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "A=verifier [sympy]: 240/240; B=llm_only_cot [gemma4:12b]: 185/240; b (A only right)=55, c (B only right)=0, both right=185, both wrong=0; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__false_alarm_rate",
+   "value": 1.0,
+   "num": null,
+   "n": 105,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier [sympy] vs llm_only_cot [gemma4:12b]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl",
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "A=verifier [sympy]: 0/105; B=llm_only_cot [gemma4:12b]: 1/105; b (A only right)=0, c (B only right)=1, both right=0, both wrong=104; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__first_error_accuracy",
+   "value": 1.11022e-16,
+   "num": null,
+   "n": 135,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier [sympy] vs llm_only_cot [gemma4:12b]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test.jsonl",
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "A=verifier [sympy]: 135/135; B=llm_only_cot [gemma4:12b]: 81/135; b (A only right)=54, c (B only right)=0, both right=81, both wrong=0; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__verdict_accuracy",
+   "value": 1.11022e-16,
+   "num": null,
+   "n": 60,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier [sympy] vs llm_only_cot [gemma4:12b +think]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test__think__limit60.jsonl",
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "A=verifier [sympy]: 60/60; B=llm_only_cot [gemma4:12b +think]: 6/60; b (A only right)=54, c (B only right)=0, both right=6, both wrong=0; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__false_alarm_rate",
+   "value": 1.0,
+   "num": null,
+   "n": 60,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier [sympy] vs llm_only_cot [gemma4:12b +think]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_cot__test__think__limit60.jsonl",
+    "evals/results/verifier__test.jsonl"
+   ],
+   "note": "A=verifier [sympy]: 0/60; B=llm_only_cot [gemma4:12b +think]: 0/60; b (A only right)=0, c (B only right)=0, both right=0, both wrong=60; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__verdict_accuracy",
+   "value": 0.0146333,
+   "num": null,
+   "n": 90,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines [gemma4:12b] vs image_full [gemma4:12b]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl",
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "A=image_lines [gemma4:12b]: 66/90; B=image_full [gemma4:12b]: 79/90; b (A only right)=6, c (B only right)=19, both right=60, both wrong=5; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__false_alarm_rate",
+   "value": 0.289062,
+   "num": null,
+   "n": 45,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines [gemma4:12b] vs image_full [gemma4:12b]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl",
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "A=image_lines [gemma4:12b]: 7/45; B=image_full [gemma4:12b]: 3/45; b (A only right)=6, c (B only right)=2, both right=1, both wrong=36; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "mcnemar_p__first_error_accuracy",
+   "value": 0.057373,
+   "num": null,
+   "n": 45,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines [gemma4:12b] vs image_full [gemma4:12b]",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl",
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "A=image_lines [gemma4:12b]: 30/45; B=image_full [gemma4:12b]: 38/45; b (A only right)=3, c (B only right)=11, both right=27, both wrong=4; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "line_count_exact",
+   "value": 0.858333,
+   "num": 103.0,
+   "n": 120,
+   "ci95_lo": 0.8,
+   "ci95_hi": 0.916667,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=all",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.782893,
+   "ci95_exact_hi": 0.915255
+  },
+  {
+   "metric": "line_mean_iou",
+   "value": 0.88128,
+   "num": 524.361,
+   "n": 595,
+   "ci95_lo": 0.873379,
+   "ci95_hi": 0.888632,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=all",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "per ground-truth line"
+  },
+  {
+   "metric": "line_recall_at_iou50",
+   "value": 0.983193,
+   "num": 585.0,
+   "n": 595,
+   "ci95_lo": 0.967577,
+   "ci95_hi": 0.994966,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=all",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "line_count_exact",
+   "value": 0.966667,
+   "num": 29.0,
+   "n": 30,
+   "ci95_lo": 0.9,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=clean",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.827831,
+   "ci95_exact_hi": 0.999156
+  },
+  {
+   "metric": "line_mean_iou",
+   "value": 0.894579,
+   "num": 132.398,
+   "n": 148,
+   "ci95_lo": 0.888005,
+   "ci95_hi": 0.899798,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=clean",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "per ground-truth line"
+  },
+  {
+   "metric": "line_recall_at_iou50",
+   "value": 1.0,
+   "num": 148.0,
+   "n": 148,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=clean",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "line_count_exact",
+   "value": 0.8,
+   "num": 24.0,
+   "n": 30,
+   "ci95_lo": 0.666667,
+   "ci95_hi": 0.933333,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=messy",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.614333,
+   "ci95_exact_hi": 0.922864
+  },
+  {
+   "metric": "line_mean_iou",
+   "value": 0.867344,
+   "num": 133.571,
+   "n": 154,
+   "ci95_lo": 0.84469,
+   "ci95_hi": 0.887619,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=messy",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "per ground-truth line"
+  },
+  {
+   "metric": "line_recall_at_iou50",
+   "value": 0.967532,
+   "num": 149.0,
+   "n": 154,
+   "ci95_lo": 0.929021,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=messy",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "line_count_exact",
+   "value": 0.870968,
+   "num": 27.0,
+   "n": 31,
+   "ci95_lo": 0.741935,
+   "ci95_hi": 0.967742,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=notebook",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.701664,
+   "ci95_exact_hi": 0.963698
+  },
+  {
+   "metric": "line_mean_iou",
+   "value": 0.885135,
+   "num": 130.115,
+   "n": 147,
+   "ci95_lo": 0.873688,
+   "ci95_hi": 0.894198,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=notebook",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "per ground-truth line"
+  },
+  {
+   "metric": "line_recall_at_iou50",
+   "value": 1.0,
+   "num": 147.0,
+   "n": 147,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=notebook",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "line_count_exact",
+   "value": 0.793103,
+   "num": 23.0,
+   "n": 29,
+   "ci95_lo": 0.655172,
+   "ci95_hi": 0.931034,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=photo",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.602753,
+   "ci95_exact_hi": 0.920058
+  },
+  {
+   "metric": "line_mean_iou",
+   "value": 0.878615,
+   "num": 128.278,
+   "n": 146,
+   "ci95_lo": 0.859245,
+   "ci95_hi": 0.894412,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=photo",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": "per ground-truth line"
+  },
+  {
+   "metric": "line_recall_at_iou50",
+   "value": 0.965753,
+   "num": 141.0,
+   "n": 146,
+   "ci95_lo": 0.926463,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "segmentation",
+   "config": "style=photo",
+   "subset": "primary + style-study renders",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/segmentation__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.920844,
+   "num": 349.0,
+   "n": 379,
+   "ci95_lo": 0.891821,
+   "ci95_hi": 0.94723,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=all",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.888928,
+   "ci95_exact_hi": 0.945959
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0337406,
+   "num": 12.7877,
+   "n": 379,
+   "ci95_lo": 0.0195212,
+   "ci95_hi": 0.0501692,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=all",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.956403,
+   "num": 351.0,
+   "n": 367,
+   "ci95_lo": 0.934605,
+   "ci95_hi": 0.975477,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=all",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.930166,
+   "ci95_exact_hi": 0.974879
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.956522,
+   "num": 88.0,
+   "n": 92,
+   "ci95_lo": 0.913043,
+   "ci95_hi": 0.98913,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=clean",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.892407,
+   "ci95_exact_hi": 0.988028
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0247442,
+   "num": 2.27647,
+   "n": 92,
+   "ci95_lo": 0.00127877,
+   "ci95_hi": 0.0534527,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=clean",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.967391,
+   "num": 89.0,
+   "n": 92,
+   "ci95_lo": 0.934783,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=clean",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.90765,
+   "ci95_exact_hi": 0.993224
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.914894,
+   "num": 86.0,
+   "n": 94,
+   "ci95_lo": 0.861702,
+   "ci95_hi": 0.968085,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=messy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.839178,
+   "ci95_exact_hi": 0.962539
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0268545,
+   "num": 2.52432,
+   "n": 94,
+   "ci95_lo": 0.00527793,
+   "ci95_hi": 0.0547973,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=messy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.934783,
+   "num": 86.0,
+   "n": 92,
+   "ci95_lo": 0.880435,
+   "ci95_hi": 0.978261,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=messy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.863438,
+   "ci95_exact_hi": 0.975692
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.948454,
+   "num": 92.0,
+   "n": 97,
+   "ci95_lo": 0.896907,
+   "ci95_hi": 0.989691,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=notebook",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.883797,
+   "ci95_exact_hi": 0.983053
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0446735,
+   "num": 4.33333,
+   "n": 97,
+   "ci95_lo": 0.0103093,
+   "ci95_hi": 0.0893471,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=notebook",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.958333,
+   "num": 92.0,
+   "n": 96,
+   "ci95_lo": 0.916667,
+   "ci95_hi": 0.989583,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=notebook",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.896743,
+   "ci95_exact_hi": 0.988532
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.864583,
+   "num": 83.0,
+   "n": 96,
+   "ci95_lo": 0.791667,
+   "ci95_hi": 0.927083,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.77957,
+   "ci95_exact_hi": 0.92588
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.038058,
+   "num": 3.65356,
+   "n": 96,
+   "ci95_lo": 0.0174134,
+   "ci95_hi": 0.0625026,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.965517,
+   "num": 84.0,
+   "n": 87,
+   "ci95_lo": 0.91954,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b style=photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.902519,
+   "ci95_exact_hi": 0.992832
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.141176,
+   "num": 12.0,
+   "n": 85,
+   "ci95_lo": 0.0705882,
+   "ci95_hi": 0.211765,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=all",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.0751313,
+   "ci95_exact_hi": 0.233625
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.598497,
+   "num": 50.8723,
+   "n": 85,
+   "ci95_lo": 0.525981,
+   "ci95_hi": 0.673053,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=all",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.155844,
+   "num": 12.0,
+   "n": 77,
+   "ci95_lo": 0.0779221,
+   "ci95_hi": 0.246753,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=all",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.0832047,
+   "ci95_exact_hi": 0.256408
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.141176,
+   "num": 12.0,
+   "n": 85,
+   "ci95_lo": 0.0705882,
+   "ci95_hi": 0.211765,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=real",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.0751313,
+   "ci95_exact_hi": 0.233625
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.598497,
+   "num": 50.8723,
+   "n": 85,
+   "ci95_lo": 0.525981,
+   "ci95_hi": 0.673053,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=real",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.155844,
+   "num": 12.0,
+   "n": 77,
+   "ci95_lo": 0.0779221,
+   "ci95_hi": 0.246753,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "real",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=real",
+   "subset": "",
+   "data": "real photos, AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/image_lines__real.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.0832047,
+   "ci95_exact_hi": 0.256408
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.891821,
+   "num": 338.0,
+   "n": 379,
+   "ci95_lo": 0.860158,
+   "ci95_hi": 0.920844,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=all",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.856113,
+   "ci95_exact_hi": 0.921242
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0337317,
+   "num": 12.7843,
+   "n": 379,
+   "ci95_lo": 0.0225397,
+   "ci95_hi": 0.047803,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=all",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.936288,
+   "num": 338.0,
+   "n": 361,
+   "ci95_lo": 0.911357,
+   "ci95_hi": 0.961219,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=all",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.905932,
+   "ci95_exact_hi": 0.959187
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.956522,
+   "num": 88.0,
+   "n": 92,
+   "ci95_lo": 0.913043,
+   "ci95_hi": 0.98913,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=clean",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.892407,
+   "ci95_exact_hi": 0.988028
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0109745,
+   "num": 1.00965,
+   "n": 92,
+   "ci95_lo": 0.00217391,
+   "ci95_hi": 0.0230572,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=clean",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.988764,
+   "num": 88.0,
+   "n": 89,
+   "ci95_lo": 0.966292,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=clean",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.938982,
+   "ci95_exact_hi": 0.999716
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.787234,
+   "num": 74.0,
+   "n": 94,
+   "ci95_lo": 0.702128,
+   "ci95_hi": 0.861702,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=messy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.690707,
+   "ci95_exact_hi": 0.864927
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0638228,
+   "num": 5.99935,
+   "n": 94,
+   "ci95_lo": 0.0312365,
+   "ci95_hi": 0.105308,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=messy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.831461,
+   "num": 74.0,
+   "n": 89,
+   "ci95_lo": 0.752809,
+   "ci95_hi": 0.898876,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=messy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.737299,
+   "ci95_exact_hi": 0.902488
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.948454,
+   "num": 92.0,
+   "n": 97,
+   "ci95_lo": 0.896907,
+   "ci95_hi": 0.989691,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=notebook",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.883797,
+   "ci95_exact_hi": 0.983053
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0167873,
+   "num": 1.62837,
+   "n": 97,
+   "ci95_lo": 0.00252005,
+   "ci95_hi": 0.0354518,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=notebook",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.968421,
+   "num": 92.0,
+   "n": 95,
+   "ci95_lo": 0.936579,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=notebook",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.910478,
+   "ci95_exact_hi": 0.99344
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.875,
+   "num": 84.0,
+   "n": 96,
+   "ci95_lo": 0.802083,
+   "ci95_hi": 0.9375,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.791828,
+   "ci95_exact_hi": 0.933711
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0431972,
+   "num": 4.14693,
+   "n": 96,
+   "ci95_lo": 0.0179256,
+   "ci95_hi": 0.0714735,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.954545,
+   "num": 84.0,
+   "n": 88,
+   "ci95_lo": 0.909091,
+   "ci95_hi": 0.988636,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b style=photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.887691,
+   "ci95_exact_hi": 0.987478
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.891821,
+   "num": 338.0,
+   "n": 379,
+   "ci95_lo": 0.860158,
+   "ci95_hi": 0.920844,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=all",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.856113,
+   "ci95_exact_hi": 0.921242
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0337317,
+   "num": 12.7843,
+   "n": 379,
+   "ci95_lo": 0.0225397,
+   "ci95_hi": 0.047803,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=all",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.936288,
+   "num": 338.0,
+   "n": 361,
+   "ci95_lo": 0.911357,
+   "ci95_hi": 0.961219,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=all",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.905932,
+   "ci95_exact_hi": 0.959187
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.956522,
+   "num": 88.0,
+   "n": 92,
+   "ci95_lo": 0.913043,
+   "ci95_hi": 0.98913,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=clean",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.892407,
+   "ci95_exact_hi": 0.988028
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0109745,
+   "num": 1.00965,
+   "n": 92,
+   "ci95_lo": 0.00217391,
+   "ci95_hi": 0.0230572,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=clean",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.988764,
+   "num": 88.0,
+   "n": 89,
+   "ci95_lo": 0.966292,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=clean",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.938982,
+   "ci95_exact_hi": 0.999716
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.787234,
+   "num": 74.0,
+   "n": 94,
+   "ci95_lo": 0.702128,
+   "ci95_hi": 0.861702,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=messy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.690707,
+   "ci95_exact_hi": 0.864927
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0638228,
+   "num": 5.99935,
+   "n": 94,
+   "ci95_lo": 0.0312365,
+   "ci95_hi": 0.105308,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=messy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.831461,
+   "num": 74.0,
+   "n": 89,
+   "ci95_lo": 0.752809,
+   "ci95_hi": 0.898876,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=messy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.737299,
+   "ci95_exact_hi": 0.902488
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.948454,
+   "num": 92.0,
+   "n": 97,
+   "ci95_lo": 0.896907,
+   "ci95_hi": 0.989691,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=notebook",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.883797,
+   "ci95_exact_hi": 0.983053
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0167873,
+   "num": 1.62837,
+   "n": 97,
+   "ci95_lo": 0.00252005,
+   "ci95_hi": 0.0354518,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=notebook",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.968421,
+   "num": 92.0,
+   "n": 95,
+   "ci95_lo": 0.936579,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=notebook",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.910478,
+   "ci95_exact_hi": 0.99344
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.875,
+   "num": 84.0,
+   "n": 96,
+   "ci95_lo": 0.802083,
+   "ci95_hi": 0.9375,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.791828,
+   "ci95_exact_hi": 0.933711
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0431972,
+   "num": 4.14693,
+   "n": 96,
+   "ci95_lo": 0.0179256,
+   "ci95_hi": 0.0714735,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.954545,
+   "num": 84.0,
+   "n": 88,
+   "ci95_lo": 0.909091,
+   "ci95_hi": 0.988636,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "transcription",
+   "config": "mode=lines style=photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/transcription__test__lines.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.887691,
+   "ci95_exact_hi": 0.987478
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 1.0,
+   "num": 10.0,
+   "n": 10,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=clean",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.691503,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 1.0,
+   "num": 44.0,
+   "n": 44,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=clean",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.91958,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 44,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=clean",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "lower is better",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.0804199
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 1.0,
+   "num": 44.0,
+   "n": 44,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=clean",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.91958,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.5,
+   "num": 5.0,
+   "n": 10,
+   "ci95_lo": 0.2,
+   "ci95_hi": 0.8,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=messy",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.187086,
+   "ci95_exact_hi": 0.812914
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.636364,
+   "num": 28.0,
+   "n": 44,
+   "ci95_lo": 0.5,
+   "ci95_hi": 0.772727,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=messy",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.477721,
+   "ci95_exact_hi": 0.77592
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0737544,
+   "num": 3.24519,
+   "n": 44,
+   "ci95_lo": 0.0320282,
+   "ci95_hi": 0.123807,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=messy",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.7,
+   "num": 28.0,
+   "n": 40,
+   "ci95_lo": 0.55,
+   "ci95_hi": 0.825625,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=messy",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.534684,
+   "ci95_exact_hi": 0.834373
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.8,
+   "num": 8.0,
+   "n": 10,
+   "ci95_lo": 0.5,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=notebook",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.443905,
+   "ci95_exact_hi": 0.974789
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.909091,
+   "num": 40.0,
+   "n": 44,
+   "ci95_lo": 0.818182,
+   "ci95_hi": 0.977273,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=notebook",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.783313,
+   "ci95_exact_hi": 0.974672
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0339702,
+   "num": 1.49469,
+   "n": 44,
+   "ci95_lo": 0.00568182,
+   "ci95_hi": 0.0701628,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=notebook",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.952381,
+   "num": 40.0,
+   "n": 42,
+   "ci95_lo": 0.880952,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=notebook",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.838358,
+   "ci95_exact_hi": 0.99418
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.7,
+   "num": 7.0,
+   "n": 10,
+   "ci95_lo": 0.4,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=photo",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.347547,
+   "ci95_exact_hi": 0.93326
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.840909,
+   "num": 37.0,
+   "n": 44,
+   "ci95_lo": 0.727273,
+   "ci95_hi": 0.931818,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=photo",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.699347,
+   "ci95_exact_hi": 0.933557
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0453699,
+   "num": 1.99628,
+   "n": 44,
+   "ci95_lo": 0.00891169,
+   "ci95_hi": 0.0977415,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=photo",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.860465,
+   "num": 37.0,
+   "n": 43,
+   "ci95_lo": 0.744186,
+   "ci95_hi": 0.953488,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "style study, style=photo",
+   "subset": "10 cases drawn in every style",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/image_lines__test__study.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.720675,
+   "ci95_exact_hi": 0.947023
+  },
+  {
+   "metric": "failure_exact_code",
+   "value": 1.0,
+   "num": 11.0,
+   "n": 11,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "failures",
+   "suite": "failures",
+   "config": "set=synthetic",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/failures__failures.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "failure_exact_or_alternative_code",
+   "value": 1.0,
+   "num": 11.0,
+   "n": 11,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "failures",
+   "suite": "failures",
+   "config": "set=synthetic",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/failures__failures.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "failure_safe_refusal",
+   "value": 1.0,
+   "num": 11.0,
+   "n": 11,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "failures",
+   "suite": "failures",
+   "config": "set=synthetic",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/failures__failures.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "failure_exact_code",
+   "value": 0.461538,
+   "num": 6.0,
+   "n": 13,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "failures",
+   "suite": "failures",
+   "config": "set=real",
+   "subset": "",
+   "data": "real photos, expected codes AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/failures__real-failures.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "failure_exact_or_alternative_code",
+   "value": 0.538462,
+   "num": 7.0,
+   "n": 13,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "failures",
+   "suite": "failures",
+   "config": "set=real",
+   "subset": "",
+   "data": "real photos, expected codes AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/failures__real-failures.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "failure_safe_refusal",
+   "value": 0.769231,
+   "num": 10.0,
+   "n": 13,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "failures",
+   "suite": "failures",
+   "config": "set=real",
+   "subset": "",
+   "data": "real photos, expected codes AI-labelled, not human-verified",
+   "result_files": [
+    "evals/results/failures__real-failures.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "repeat_identical_answer",
+   "value": 1.0,
+   "num": 10.0,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test__x3.jsonl"
+   ],
+   "note": "items run 3 times; identical = same verdict and same flagged step"
+  },
+  {
+   "metric": "repeat_identical_answer",
+   "value": 1.0,
+   "num": 10.0,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "llm_only_direct",
+   "config": "gemma4:12b",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/llm_only_direct__test__x3.jsonl"
+   ],
+   "note": "items run 3 times; identical = same verdict and same flagged step"
+  },
+  {
+   "metric": "repeat_identical_answer",
+   "value": 1.0,
+   "num": 10.0,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "verifier",
+   "config": "sympy",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/verifier__test__x3.jsonl"
+   ],
+   "note": "items run 3 times; identical = same verdict and same flagged step"
+  },
+  {
+   "metric": "latency_p50_s",
+   "value": 25.8357,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "cold_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_p95_s",
+   "value": 25.8357,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "cold_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_min_s",
+   "value": 25.8357,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "cold_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_max_s",
+   "value": 25.8357,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "cold_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_preprocess_p50_s",
+   "value": 0.078,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "cold_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_segment_p50_s",
+   "value": 0.1405,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "cold_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_transcribe_p50_s",
+   "value": 25.5355,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "cold_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_verify_p50_s",
+   "value": 0.0763,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "cold_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_p50_s",
+   "value": 25.1025,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_p95_s",
+   "value": 37.8075,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_min_s",
+   "value": 14.0462,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_max_s",
+   "value": 38.2453,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_hint_p50_s",
+   "value": 5.8387,
+   "num": null,
+   "n": 5,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_preprocess_p50_s",
+   "value": 0.02685,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_segment_p50_s",
+   "value": 0.1115,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_transcribe_p50_s",
+   "value": 19.2276,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_verify_p50_s",
+   "value": 0.008,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_p50_s",
+   "value": 3.49943,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_p95_s",
+   "value": 5.8387,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_min_s",
+   "value": 3.09091,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_max_s",
+   "value": 7.37681,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_hint_p50_s",
+   "value": 3.48025,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_verify_p50_s",
+   "value": 0.0151,
+   "num": null,
+   "n": 10,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_p50_s",
+   "value": 22.0041,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_p95_s",
+   "value": 22.0041,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_min_s",
+   "value": 22.0041,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_max_s",
+   "value": 22.0041,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_hint_p50_s",
+   "value": 3.3014,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_preprocess_p50_s",
+   "value": 0.1157,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_segment_p50_s",
+   "value": 0.1266,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_transcribe_p50_s",
+   "value": 18.4519,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_verify_p50_s",
+   "value": 0.0063,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_photo",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_p50_s",
+   "value": 3.24728,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_p95_s",
+   "value": 3.24728,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_min_s",
+   "value": 3.24728,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "latency_max_s",
+   "value": 3.24728,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_hint_p50_s",
+   "value": 3.2049,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "stage_verify_p50_s",
+   "value": 0.0423,
+   "num": null,
+   "n": 1,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "dev",
+   "suite": "latency_idle",
+   "config": "warmup_typed",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/latency__idle.jsonl"
+   ],
+   "note": "end-to-end seconds per request through stepcheck.pipeline, in-process, serial"
+  },
+  {
+   "metric": "hint_cases_used_share",
+   "value": 1.0,
+   "num": 20.0,
+   "n": 20,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "hint_quality",
+   "config": "",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/hints__test.jsonl"
+   ],
+   "note": "0 error cases skipped because the verifier flagged no error"
+  },
+  {
+   "metric": "hint_from_llm_passed_guard",
+   "value": 1.0,
+   "num": 20.0,
+   "n": 20,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "hint_quality",
+   "config": "level=1",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/hints__test.jsonl"
+   ],
+   "note": "LLM hint accepted by the product's leak/consistency guard; the rest are template hints"
+  },
+  {
+   "metric": "hint_contains_corrected_step",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 17,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "hint_quality",
+   "config": "level=1",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/hints__test.jsonl"
+   ],
+   "note": "verbatim containment after normalization (lower bound on leaks)"
+  },
+  {
+   "metric": "hint_contains_final_answer",
+   "value": 0.0666667,
+   "num": 1.0,
+   "n": 15,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "hint_quality",
+   "config": "level=1",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/hints__test.jsonl"
+   ],
+   "note": "verbatim containment after normalization (lower bound on leaks)"
+  },
+  {
+   "metric": "hint_contains_product_corrected_step",
+   "value": 0.0588235,
+   "num": 1.0,
+   "n": 17,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "hint_quality",
+   "config": "level=1",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/hints__test.jsonl"
+   ],
+   "note": "verbatim containment after normalization (lower bound on leaks)"
+  },
+  {
+   "metric": "hint_from_llm_passed_guard",
+   "value": 0.85,
+   "num": 17.0,
+   "n": 20,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "hint_quality",
+   "config": "level=2",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/hints__test.jsonl"
+   ],
+   "note": "LLM hint accepted by the product's leak/consistency guard; the rest are template hints"
+  },
+  {
+   "metric": "hint_contains_corrected_step",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 17,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "hint_quality",
+   "config": "level=2",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/hints__test.jsonl"
+   ],
+   "note": "verbatim containment after normalization (lower bound on leaks)"
+  },
+  {
+   "metric": "hint_contains_final_answer",
+   "value": 0.0666667,
+   "num": 1.0,
+   "n": 15,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "hint_quality",
+   "config": "level=2",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/hints__test.jsonl"
+   ],
+   "note": "verbatim containment after normalization (lower bound on leaks)"
+  },
+  {
+   "metric": "hint_contains_product_corrected_step",
+   "value": 0.0588235,
+   "num": 1.0,
+   "n": 17,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "hint_quality",
+   "config": "level=2",
+   "subset": "",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/hints__test.jsonl"
+   ],
+   "note": "verbatim containment after normalization (lower bound on leaks)"
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 1.0,
+   "num": 175.0,
+   "n": 175,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "transcription",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.979141,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 175,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "transcription",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "lower is better",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.0208587
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 1.0,
+   "num": 175.0,
+   "n": 175,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "transcription",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.979141,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 1.0,
+   "num": 40.0,
+   "n": 40,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "own judgement",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.911903,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 1.0,
+   "num": 20.0,
+   "n": 20,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "own judgement",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.831567,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 20,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "own judgement",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.168433
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 40,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "own judgement",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.0880973
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 1.0,
+   "num": 40.0,
+   "n": 40,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "lines checked by StepCheck sympy verifier",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.911903,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 1.0,
+   "num": 20.0,
+   "n": 20,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "lines checked by StepCheck sympy verifier",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.831567,
+   "ci95_exact_hi": 1.0
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 20,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "lines checked by StepCheck sympy verifier",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.168433
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.0,
+   "num": 0.0,
+   "n": 40,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "reference_reader:claude-opus-subagent",
+   "config": "lines checked by StepCheck sympy verifier",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0,
+   "ci95_exact_hi": 0.0880973
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.75,
+   "num": 30.0,
+   "n": 40,
+   "ci95_lo": 0.6,
+   "ci95_hi": 0.875,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.588038,
+   "ci95_exact_hi": 0.873085
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 0.75,
+   "num": 15.0,
+   "n": 20,
+   "ci95_lo": 0.55,
+   "ci95_hi": 0.916667,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.508954,
+   "ci95_exact_hi": 0.913429
+  },
+  {
+   "metric": "detection_precision",
+   "value": 0.857143,
+   "num": 18.0,
+   "n": 21,
+   "ci95_lo": 0.6875,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.636576,
+   "ci95_exact_hi": 0.969511
+  },
+  {
+   "metric": "detection_recall",
+   "value": 0.9,
+   "num": 18.0,
+   "n": 20,
+   "ci95_lo": 0.75,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.683017,
+   "ci95_exact_hi": 0.987651
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.15,
+   "num": 3.0,
+   "n": 20,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.318182,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0320709,
+   "ci95_exact_hi": 0.378927
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.1,
+   "num": 4.0,
+   "n": 40,
+   "ci95_lo": 0.025,
+   "ci95_hi": 0.2,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.0279254,
+   "ci95_exact_hi": 0.236637
+  },
+  {
+   "metric": "localization_given_detected",
+   "value": 0.833333,
+   "num": 15.0,
+   "n": 18,
+   "ci95_lo": 0.647059,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.585823,
+   "ci95_exact_hi": 0.964215
+  },
+  {
+   "metric": "answered_verdict_accuracy",
+   "value": 0.833333,
+   "num": 30.0,
+   "n": 36,
+   "ci95_lo": 0.722222,
+   "ci95_hi": 0.944444,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "whole-case accuracy over the cases that got a verdict (abstentions left out)",
+   "ci95_exact_lo": 0.671884,
+   "ci95_exact_hi": 0.93628
+  },
+  {
+   "metric": "latency_p50_s",
+   "value": 30.5931,
+   "num": null,
+   "n": 40,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "latency_p95_s",
+   "value": 42.5274,
+   "num": null,
+   "n": 40,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": ""
+  },
+  {
+   "metric": "unknown_step_rate",
+   "value": 0.131387,
+   "num": 18.0,
+   "n": 137,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "share of non-given steps with status unknown"
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.891429,
+   "num": 156.0,
+   "n": 175,
+   "ci95_lo": 0.84,
+   "ci95_hi": 0.937143,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b transcription",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.835652,
+   "ci95_exact_hi": 0.933355
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0304971,
+   "num": 5.33699,
+   "n": 175,
+   "ci95_lo": 0.0166081,
+   "ci95_hi": 0.0471199,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b transcription",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.957055,
+   "num": 156.0,
+   "n": 163,
+   "ci95_lo": 0.92638,
+   "ci95_hi": 0.98773,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_lines",
+   "config": "gemma4:12b transcription",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.913521,
+   "ci95_exact_hi": 0.982562
+  },
+  {
+   "metric": "mcnemar_p__verdict_accuracy",
+   "value": 0.00195312,
+   "num": null,
+   "n": 40,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_lines [gemma4:12b] vs reference_reader:claude-opus-subagent lines + sympy",
+   "config": "",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_lines__test.jsonl",
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "A=image_lines [gemma4:12b]: 30/40; B=reference_reader:claude-opus-subagent lines + sympy: 40/40; b (A only right)=0, c (B only right)=10, both right=30, both wrong=0; exact two-sided binomial McNemar"
+  },
+  {
+   "metric": "verdict_accuracy",
+   "value": 0.9,
+   "num": 36.0,
+   "n": 40,
+   "ci95_lo": 0.8,
+   "ci95_hi": 0.975,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.763363,
+   "ci95_exact_hi": 0.972075
+  },
+  {
+   "metric": "first_error_accuracy",
+   "value": 0.85,
+   "num": 17.0,
+   "n": 20,
+   "ci95_lo": 0.681818,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.621073,
+   "ci95_exact_hi": 0.967929
+  },
+  {
+   "metric": "detection_precision",
+   "value": 0.95,
+   "num": 19.0,
+   "n": 20,
+   "ci95_lo": 0.84,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.751267,
+   "ci95_exact_hi": 0.998735
+  },
+  {
+   "metric": "detection_recall",
+   "value": 0.95,
+   "num": 19.0,
+   "n": 20,
+   "ci95_lo": 0.833333,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.751267,
+   "ci95_exact_hi": 0.998735
+  },
+  {
+   "metric": "false_alarm_rate",
+   "value": 0.05,
+   "num": 1.0,
+   "n": 20,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.166667,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.00126509,
+   "ci95_exact_hi": 0.248733
+  },
+  {
+   "metric": "abstain_rate",
+   "value": 0.025,
+   "num": 1.0,
+   "n": 40,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.075,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.000632745,
+   "ci95_exact_hi": 0.131586
+  },
+  {
+   "metric": "localization_given_detected",
+   "value": 0.894737,
+   "num": 17.0,
+   "n": 19,
+   "ci95_lo": 0.73913,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "",
+   "ci95_exact_lo": 0.668623,
+   "ci95_exact_hi": 0.986988
+  },
+  {
+   "metric": "answered_verdict_accuracy",
+   "value": 0.923077,
+   "num": 36.0,
+   "n": 39,
+   "ci95_lo": 0.846154,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "whole-case accuracy over the cases that got a verdict (abstentions left out)",
+   "ci95_exact_lo": 0.791298,
+   "ci95_exact_hi": 0.983847
+  },
+  {
+   "metric": "unknown_step_rate",
+   "value": 0.0583942,
+   "num": 8.0,
+   "n": 137,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "share of non-given steps with status unknown"
+  },
+  {
+   "metric": "transcription_normalized_exact",
+   "value": 0.942857,
+   "num": 165.0,
+   "n": 175,
+   "ci95_lo": 0.908571,
+   "ci95_hi": 0.971429,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b transcription",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "per ground-truth step; images where nothing was read count as all steps missing",
+   "ci95_exact_lo": 0.897425,
+   "ci95_exact_hi": 0.972261
+  },
+  {
+   "metric": "transcription_mean_ned",
+   "value": 0.0119641,
+   "num": 2.09372,
+   "n": 175,
+   "ci95_lo": 0.00523324,
+   "ci95_hi": 0.0202721,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b transcription",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "lower is better"
+  },
+  {
+   "metric": "transcription_parse_equal",
+   "value": 0.982143,
+   "num": 165.0,
+   "n": 168,
+   "ci95_lo": 0.958333,
+   "ci95_hi": 1.0,
+   "ci_method": "percentile bootstrap over items, 2000 resamples, seed 0",
+   "split": "test",
+   "suite": "image_full",
+   "config": "gemma4:12b transcription",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl"
+   ],
+   "note": "over steps where both sides parse",
+   "ci95_exact_lo": 0.948703,
+   "ci95_exact_hi": 0.996302
+  },
+  {
+   "metric": "mcnemar_p__verdict_accuracy",
+   "value": 0.125,
+   "num": null,
+   "n": 40,
+   "ci95_lo": null,
+   "ci95_hi": null,
+   "ci_method": null,
+   "split": "test",
+   "suite": "image_full [gemma4:12b] vs reference_reader:claude-opus-subagent lines + sympy",
+   "config": "",
+   "subset": "reference subset (40 test pages)",
+   "data": "synthetic",
+   "result_files": [
+    "evals/results/image_full__test.jsonl",
+    "evals/results/reference_reader__test.jsonl"
+   ],
+   "note": "A=image_full [gemma4:12b]: 36/40; B=reference_reader:claude-opus-subagent lines + sympy: 40/40; b (A only right)=0, c (B only right)=4, both right=36, both wrong=0; exact two-sided binomial McNemar"
+  }
+ ]
+}

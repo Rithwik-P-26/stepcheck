@@ -1,0 +1,52 @@
+# freeze check after the last v2 evaluation run, 2026-11-23T19:18:41Z
+# command: grep -v '^#' evals/results/CODE_FREEZE_v2.txt | shasum -a 256 -c -
+pyproject.toml: OK
+src/stepcheck/__init__.py: OK
+src/stepcheck/__main__.py: OK
+src/stepcheck/api/__init__.py: OK
+src/stepcheck/api/app.py: OK
+src/stepcheck/api/deps.py: OK
+src/stepcheck/api/errors.py: OK
+src/stepcheck/api/middleware.py: OK
+src/stepcheck/api/mock.py: OK
+src/stepcheck/api/routes.py: OK
+src/stepcheck/api/security.py: OK
+src/stepcheck/api/uploads.py: OK
+src/stepcheck/config.py: OK
+src/stepcheck/errors.py: OK
+src/stepcheck/gate.py: OK
+src/stepcheck/hints/__init__.py: OK
+src/stepcheck/hints/guard.py: OK
+src/stepcheck/hints/hint.py: OK
+src/stepcheck/hints/mathx.py: OK
+src/stepcheck/hints/templates.py: OK
+src/stepcheck/mathcore/__init__.py: OK
+src/stepcheck/mathcore/diagnose.py: OK
+src/stepcheck/mathcore/equivalence.py: OK
+src/stepcheck/mathcore/parse.py: OK
+src/stepcheck/mathcore/scope.py: OK
+src/stepcheck/mathcore/types.py: OK
+src/stepcheck/pipeline.py: OK
+src/stepcheck/providers/__init__.py: OK
+src/stepcheck/providers/base.py: OK
+src/stepcheck/providers/fake.py: OK
+src/stepcheck/providers/ollama.py: OK
+src/stepcheck/providers/registry.py: OK
+src/stepcheck/schemas.py: OK
+src/stepcheck/transcribe/__init__.py: OK
+src/stepcheck/transcribe/confidence.py: OK
+src/stepcheck/transcribe/image_prep.py: OK
+src/stepcheck/transcribe/normalize.py: OK
+src/stepcheck/transcribe/prompts.py: OK
+src/stepcheck/transcribe/transcribe.py: OK
+src/stepcheck/vision/__init__.py: OK
+src/stepcheck/vision/calibrate.py: OK
+src/stepcheck/vision/eval_segmentation.py: OK
+src/stepcheck/vision/preprocess.py: OK
+src/stepcheck/vision/quality.py: OK
+src/stepcheck/vision/segment.py: OK
+src/stepcheck/vision/synth.py: OK
+uv.lock: OK
+# exit: 0
+# files under src/ not in the manifest:
+# (end of unlisted list)

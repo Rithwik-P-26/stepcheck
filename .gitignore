@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Local settings and secrets (copy .env.example to .env; never commit .env)
+.env
+.env.*
+!.env.example
+
+# Claude Code local state (session lock, personal settings); not part of the project
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Frontend tooling (the app has no build step; this is only a safeguard)
+node_modules/
+
+# Scratch folders and temporary files
+scratch/
+scratchpad/
+tmp/
+*.tmp
+
+# Model weights and model caches (models come from `ollama pull`, never from the repo)
+.ollama/
+.cache/
+*.gguf
+*.safetensors
+*.bin
+
+# Debug images written by vision tests
+tests/vision/_artifacts/
+
+# design-taste-frontend tooling: headless Chrome profiles and screenshots (small deal/gate JSON files stay tracked).
+# The consistency reports also contain absolute local paths.
+.taste-skill/chrome-*/
+web/.taste-skill/chrome-*/
+web/shots/
+web/.taste-skill/consistency/
+web/.taste-skill/gate/consistency/
+
+# Eval scratch only. Everything in evals/results/ and evals/data/ is evidence and stays tracked.
+evals/.cache/
+# `python -m evals.real.build` downloads full-size originals (with their metadata) here before cropping
+evals/data/real/_incoming/
+# Your own handwriting photos stay outside the repository (docs/OWN_PHOTOS.md); this guards the old
+# suggested location in case photos are put there by mistake.
+evals/data/real/mine/
+
+# owner-only working folders (private guides, the rendered demo video): never published
+.owner-guides/
+demo-video/

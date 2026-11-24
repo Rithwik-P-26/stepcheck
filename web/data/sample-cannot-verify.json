@@ -1,0 +1,54 @@
+{
+ "status": "cannot_verify",
+ "steps": [
+  {
+   "index": 0,
+   "raw": "A train leaves at 3pm going 60 mph...",
+   "latex": "",
+   "status": "given",
+   "relation": null,
+   "method": "",
+   "detail": "",
+   "parse_ok": false,
+   "bbox": null,
+   "confidence": null,
+   "low_confidence": false
+  },
+  {
+   "index": 1,
+   "raw": "d = 60 * t",
+   "latex": "d=60t",
+   "status": "unknown",
+   "relation": null,
+   "method": "",
+   "detail": "Skipped: the line above is words, not math.",
+   "parse_ok": true,
+   "bbox": null,
+   "confidence": null,
+   "low_confidence": false
+  }
+ ],
+ "first_error_index": null,
+ "diagnosis": null,
+ "hint": null,
+ "problem_text": null,
+ "warnings": [],
+ "error": {
+  "code": "unsupported_problem_type",
+  "message": "This looks like a word problem. StepCheck can only check steps written as algebra.",
+  "recoverable": true,
+  "user_action": "Write out the equation you set up, then check the steps from there."
+ },
+ "image": null,
+ "models": [
+  {
+   "role": "vision",
+   "provider": "ollama",
+   "model": "gemma4:12b",
+   "latency_s": 9.4
+  }
+ ],
+ "timings_ms": {
+  "transcribe": 8000.0
+ }
+}

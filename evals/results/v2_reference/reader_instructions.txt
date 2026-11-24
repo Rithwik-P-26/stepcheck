@@ -1,0 +1,10 @@
+Read the 10 image files listed below and transcribe every line of mathematics you can see on each page, top to bottom, one line per entry, as plain LaTeX-ish text (for example 3x^{2}-9x, \frac{a}{b}, \sqrt{x}, \le). If you cannot read a line, write it as [unclear]. Copy exactly what is written: do not solve, correct, simplify or comment on the math, even if a line looks wrong. If a page also has a line of ordinary text (a heading, a name, a problem number), you may include it with "is_math": false.
+
+Rules: only open the 10 image paths given below. Do not open, list or search any other file or folder, do not search the filesystem, and do not run any code. Use the Read tool on each image path to view it.
+
+When done, write your answers with the Write tool as one JSON object to the output path given below, in exactly this shape (keys are the image file names without the folder):
+{
+  "img-xxxxxxxx.jpg": {"lines": [{"text": "2x+3=7", "is_math": true}, {"text": "2x=4", "is_math": true}], "first_wrong": null},
+  ...
+}
+Always set "first_wrong" to null. Then reply with one line: the output path and how many pages you transcribed.

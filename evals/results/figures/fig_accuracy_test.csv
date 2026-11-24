@@ -1,0 +1,18 @@
+metric,config,value,ci_lo,ci_hi,n_den
+Verdict accuracy (all cases),verifier [sympy],1.0000,1.0000,1.0000,240
+Verdict accuracy (all cases),image_full [gemma4:12b],0.8778,0.8111,0.9333,90
+Verdict accuracy (all cases),llm_only_cot [gemma4:12b],0.7708,0.7125,0.8208,240
+Verdict accuracy (all cases),image_lines [gemma4:12b],0.7333,0.6444,0.8222,90
+Verdict accuracy (all cases),llm_only_direct [gemma4:12b],0.6625,0.6042,0.7208,240
+Verdict accuracy (all cases),llm_only_cot [gemma4:12b +think],0.1000,0.0333,0.1833,60
+First-error accuracy (error cases),verifier [sympy],1.0000,1.0000,1.0000,135
+First-error accuracy (error cases),image_full [gemma4:12b],0.8444,0.7317,0.9400,45
+First-error accuracy (error cases),llm_only_cot [gemma4:12b],0.6000,0.5143,0.6815,135
+First-error accuracy (error cases),image_lines [gemma4:12b],0.6667,0.5227,0.8043,45
+First-error accuracy (error cases),llm_only_direct [gemma4:12b],0.4370,0.3546,0.5214,135
+"False-alarm rate (correct cases, lower is better)",verifier [sympy],0.0000,0.0000,0.0000,105
+"False-alarm rate (correct cases, lower is better)",image_full [gemma4:12b],0.0667,0.0000,0.1489,45
+"False-alarm rate (correct cases, lower is better)",llm_only_cot [gemma4:12b],0.0095,0.0000,0.0303,105
+"False-alarm rate (correct cases, lower is better)",image_lines [gemma4:12b],0.1556,0.0566,0.2632,45
+"False-alarm rate (correct cases, lower is better)",llm_only_direct [gemma4:12b],0.0476,0.0102,0.0909,105
+"False-alarm rate (correct cases, lower is better)",llm_only_cot [gemma4:12b +think],0.0000,0.0000,0.0000,60

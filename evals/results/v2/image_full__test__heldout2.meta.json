@@ -1,0 +1,114 @@
+{
+  "suite": "image_full",
+  "split": "test",
+  "command": "uv run python -m evals.harness run --suite image_full --split test --data-dir evals/data/heldout2 --out evals/results/v2/image_full__test__heldout2.jsonl",
+  "dry_run": false,
+  "seed": 0,
+  "limit": null,
+  "limit_order": null,
+  "repeats": 1,
+  "model_override": null,
+  "think": false,
+  "want_hint": false,
+  "mode": "lines",
+  "images": null,
+  "failures_set": null,
+  "case_timeout_s": null,
+  "impl": {
+    "pipeline": "real",
+    "providers": "ollama text=gemma4:12b vision=gemma4:12b"
+  },
+  "settings": {
+    "text_model": "gemma4:12b",
+    "vision_model": "gemma4:12b",
+    "llm_timeout_s": 90.0,
+    "llm_retries": 1,
+    "step_check_timeout_s": 2.0,
+    "max_image_side": 1600
+  },
+  "data_dir": "evals/data/heldout2",
+  "data_hashes": {
+    "cases.jsonl": "1b5b4466d9ee",
+    "images_manifest.jsonl": "adea2fc3e0a0",
+    "failures_manifest.jsonl": null,
+    "real/labels.jsonl": null,
+    "real/failures_manifest.jsonl": null,
+    "stats.json": "e4edcb46e411",
+    "image_files": "8c16086ecf79"
+  },
+  "harness_version": "620bc13f287c",
+  "python": "3.13.14",
+  "platform": "Darwin arm64",
+  "tuning_flags_on_heldout": false,
+  "sessions": [
+    {
+      "started": "2026-11-23T17:31:17+00:00",
+      "argv": "uv run python -m evals.harness run --suite image_full --split test --data-dir evals/data/heldout2 --out evals/results/v2/image_full__test__heldout2.jsonl",
+      "items": 90,
+      "model_checked": "gemma4:12b",
+      "done": 90,
+      "skipped_existing": 0,
+      "outcomes": {
+        "outcome=true_negative": 37,
+        "outcome=false_alarm": 2,
+        "outcome=exact": 42,
+        "outcome=early": 1,
+        "outcome=abstain": 6,
+        "outcome=missed": 1,
+        "outcome=late": 1
+      },
+      "finished": "2026-11-23T17:54:46+00:00"
+    }
+  ],
+  "results_version": "v2",
+  "data_tag": "heldout2",
+  "selection": {
+    "limit_order": "all",
+    "limit": null,
+    "n_items": 90,
+    "keys_sha256_12": "288d020d1f75",
+    "n_with_mistake": 46,
+    "n_correct": 44,
+    "by_style": {
+      "clean": 22,
+      "messy": 23,
+      "notebook": 23,
+      "photo": 22
+    },
+    "by_style_and_label": {
+      "clean": {
+        "correct": 11,
+        "with_mistake": 11
+      },
+      "messy": {
+        "correct": 11,
+        "with_mistake": 12
+      },
+      "notebook": {
+        "correct": 11,
+        "with_mistake": 12
+      },
+      "photo": {
+        "correct": 11,
+        "with_mistake": 11
+      }
+    },
+    "by_category": {
+      "arithmetic": 6,
+      "combine_like_terms": 6,
+      "expand": 6,
+      "exponent_rules": 6,
+      "factoring": 6,
+      "linear_both_sides": 6,
+      "linear_fractions": 6,
+      "linear_inequality": 6,
+      "linear_one_step": 6,
+      "linear_parentheses": 6,
+      "linear_two_step": 6,
+      "quadratic_factoring": 6,
+      "quadratic_formula": 6,
+      "radicals": 6,
+      "rational_expressions": 6
+    }
+  }
+}

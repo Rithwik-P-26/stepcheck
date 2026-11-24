@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Results dev page</title>
+  <meta name="description" content="Developer page that renders the StepCheck results view from the test fixtures.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../css/results.css">
+  <style>
+    :root { color-scheme: light dark; --dev-bg: #eceae4; --dev-ink: #1c2029; --dev-line: #d5d2ca; --dev-panel: #f6f5f1; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --dev-bg: #0c0e11; --dev-ink: #e8eaee; --dev-line: #2c313a; --dev-panel: #121418; } }
+    :root[data-theme="dark"] { color-scheme: dark; --dev-bg: #0c0e11; --dev-ink: #e8eaee; --dev-line: #2c313a; --dev-panel: #121418; }
+    :root[data-theme="light"] { color-scheme: light; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { background: var(--dev-bg); color: var(--dev-ink); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .dev-bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center;
+               padding: 10px 16px; background: var(--dev-panel); border-bottom: 1px solid var(--dev-line); }
+    .dev-bar label { display: inline-flex; gap: 6px; align-items: center; }
+    .dev-bar select, .dev-bar button { font: inherit; padding: 4px 8px; min-height: 32px; }
+    .dev-stage { padding: 24px 16px 48px; }
+    .dev-frame { margin-inline: auto; background: var(--bg, var(--dev-panel)); padding: 24px; border: 1px solid var(--dev-line); border-radius: 12px; }
+    .dev-frame[data-w="375"] { padding: 16px; }
+    .dev-log { margin: 16px auto 0; max-width: 1440px; font: 12px/1.5 ui-monospace, Menlo, monospace; white-space: pre-wrap;
+               background: var(--dev-panel); border: 1px solid var(--dev-line); border-radius: 8px; padding: 12px; min-height: 48px; }
+  </style>
+</head>
+<body>
+  <div class="dev-bar" role="toolbar" aria-label="Dev controls">
+    <label>Fixture
+      <select id="dev-fixture">
+        <option value="error_photo">error_found (photo)</option>
+        <option value="correct_typed">verified_correct (typed)</option>
+        <option value="cannot_verify_word_problem">cannot_verify (word problem)</option>
+        <option value="unreadable_blurry">unreadable (blurry)</option>
+      </select>
+    </label>
+    <label>Theme
+      <select id="dev-theme"><option value="">auto</option><option value="light">light</option><option value="dark">dark</option></select>
+    </label>
+    <label>Frame width
+      <select id="dev-width">
+        <option value="">fluid</option><option value="375">375</option><option value="520">520 (hero frame)</option>
+        <option value="768">768</option><option value="1100">1100</option><option value="1440">1440</option>
+      </select>
+    </label>
+    <label><input type="checkbox" id="dev-kit"> page CSS (web/assets + app.css)</label>
+    <button type="button" id="dev-rerender">Re-render</button>
+  </div>
+  <main class="dev-stage">
+    <div class="dev-frame" id="dev-frame"><div id="results"></div></div>
+    <pre class="dev-log" id="dev-log" aria-live="polite"></pre>
+  </main>
+  <script type="module" src="./harness.js"></script>
+</body>
+</html>

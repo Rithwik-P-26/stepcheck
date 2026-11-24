@@ -1,0 +1,32 @@
+suite=llm_only_direct split=test items=30 out=evals/results/v2/llm_only_direct__test__heldout2__limit10__x3.jsonl impl={'providers': 'ollama text=gemma4:12b vision=gemma4:12b'}
+[ 1/30] llm_only_direct exr-0020#r0  outcome=missed    2.11s
+[ 2/30] llm_only_direct clt-0013#r0  outcome=false_alarm    1.76s
+[ 3/30] llm_only_direct rad-0020#r0  outcome=exact    1.75s
+[ 4/30] llm_only_direct ls1-0008#r0  outcome=true_negative    1.65s
+[ 5/30] llm_only_direct lpa-0016#r0  outcome=missed    1.69s
+[ 6/30] llm_only_direct ls2-0016#r0  outcome=late    1.74s
+[ 7/30] llm_only_direct rat-0014#r0  outcome=true_negative    1.66s
+[ 8/30] llm_only_direct ari-0023#r0  outcome=missed    1.69s
+[ 9/30] llm_only_direct qfa-0014#r0  outcome=true_negative    1.73s
+[10/30] llm_only_direct lbs-0015#r0  outcome=missed    1.73s
+[11/30] llm_only_direct exr-0020#r1  outcome=missed    1.68s
+[12/30] llm_only_direct clt-0013#r1  outcome=false_alarm    1.77s
+[13/30] llm_only_direct rad-0020#r1  outcome=exact    1.73s
+[14/30] llm_only_direct ls1-0008#r1  outcome=true_negative    1.66s
+[15/30] llm_only_direct lpa-0016#r1  outcome=missed    1.69s
+[16/30] llm_only_direct ls2-0016#r1  outcome=late    1.74s
+[17/30] llm_only_direct rat-0014#r1  outcome=true_negative    1.68s
+[18/30] llm_only_direct ari-0023#r1  outcome=missed    1.70s
+[19/30] llm_only_direct qfa-0014#r1  outcome=true_negative    0.78s
+[20/30] llm_only_direct lbs-0015#r1  outcome=missed    2.36s
+[21/30] llm_only_direct exr-0020#r2  outcome=missed    1.68s
+[22/30] llm_only_direct clt-0013#r2  outcome=false_alarm    1.78s
+[23/30] llm_only_direct rad-0020#r2  outcome=exact    1.74s
+[24/30] llm_only_direct ls1-0008#r2  outcome=true_negative    1.68s
+[25/30] llm_only_direct lpa-0016#r2  outcome=missed    1.72s
+[26/30] llm_only_direct ls2-0016#r2  outcome=late    1.76s
+[27/30] llm_only_direct rat-0014#r2  outcome=true_negative    1.69s
+[28/30] llm_only_direct ari-0023#r2  outcome=missed    1.87s
+[29/30] llm_only_direct qfa-0014#r2  outcome=true_negative    0.88s
+[30/30] llm_only_direct lbs-0015#r2  outcome=missed    1.93s
+done: 30 new rows, 0 already present -> evals/results/v2/llm_only_direct__test__heldout2__limit10__x3.jsonl

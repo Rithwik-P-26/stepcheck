@@ -1,0 +1,8 @@
+{"id": "kalam-page0", "path": "docs/experiments/transcription/smoke/kalam/page0.png", "truth": ["2(x+3)=14", "2x+3=14", "2x=11", "x=\\frac{11}{2}"], "trap_index": 1}
+{"id": "kalam-page1", "path": "docs/experiments/transcription/smoke/kalam/page1.png", "truth": ["5-2x>9", "x>-2"], "trap_index": 1}
+{"id": "kalam-page2", "path": "docs/experiments/transcription/smoke/kalam/page2.png", "truth": ["x^{2}-5x+6=0", "(x-2)(x-3)=0", "x=2 \\text{ or } x=3"], "trap_index": null}
+{"id": "kalam-page3", "path": "docs/experiments/transcription/smoke/kalam/page3.png", "truth": ["x^{3}\\cdot x^{2}=x^{6}", "4+3\\cdot 2=14", "\\frac{1}{2}+\\frac{1}{3}=\\frac{2}{5}"], "trap_index": 0}
+{"id": "indieflower-page0", "path": "docs/experiments/transcription/smoke/indieflower/page0.png", "truth": ["2(x+3)=14", "2x+3=14", "2x=11", "x=\\frac{11}{2}"], "trap_index": 1}
+{"id": "indieflower-page1", "path": "docs/experiments/transcription/smoke/indieflower/page1.png", "truth": ["5-2x>9", "x>-2"], "trap_index": 1}
+{"id": "indieflower-page2", "path": "docs/experiments/transcription/smoke/indieflower/page2.png", "truth": ["x^{2}-5x+6=0", "(x-2)(x-3)=0", "x=2 \\text{ or } x=3"], "trap_index": null}
+{"id": "indieflower-page3", "path": "docs/experiments/transcription/smoke/indieflower/page3.png", "truth": ["x^{3}\\cdot x^{2}=x^{6}", "4+3\\cdot 2=14", "\\frac{1}{2}+\\frac{1}{3}=\\frac{2}{5}"], "trap_index": 0}

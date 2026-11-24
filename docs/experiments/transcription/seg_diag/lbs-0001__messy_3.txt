@@ -1,0 +1,4 @@
+lbs-0001__messy#3  truth '5x=-10'
+ top: ground-truth-box crop -> '5x = -10'
+ bottom: segmenter crop -> '6x = -10'
+ ink_kept 0.735 h_cover 1.0 v_cover 1.0

@@ -1,0 +1,67 @@
+2026-11-23T11:43:32Z === run_all.sh start (pid 46600) ===
+2026-11-23T11:43:32Z battery: -InternalBattery-0 (id=7602275)	77%; discharging; 3:17 remaining present: true
+2026-11-23T11:43:32Z START a_verifier: uv run python -m evals.harness run --suite verifier --split test --data-dir evals/data/heldout2 --out evals/results/v2/verifier__test__heldout2.jsonl --resume
+2026-11-23T11:43:32Z a_verifier pid 46629
+2026-11-23T11:44:32Z END a_verifier exit=0
+2026-11-23T11:44:32Z battery: -InternalBattery-0 (id=7602275)	77%; discharging; 3:27 remaining present: true
+2026-11-23T11:44:32Z START b_segmentation: uv run python -m evals.harness run --suite segmentation --split test --data-dir evals/data/heldout2 --out evals/results/v2/segmentation__test__heldout2.jsonl --resume
+2026-11-23T11:44:32Z b_segmentation pid 47089
+2026-11-23T11:45:32Z END b_segmentation exit=0
+2026-11-23T11:45:32Z battery: -InternalBattery-0 (id=7602275)	76%; discharging; 3:27 remaining present: true
+2026-11-23T11:45:32Z START c_image_lines: uv run python -m evals.harness run --suite image_lines --split test --data-dir evals/data/heldout2 --out evals/results/v2/image_lines__test__heldout2.jsonl --resume
+2026-11-23T11:45:32Z c_image_lines pid 47576
+2026-11-23T12:48:34Z END c_image_lines exit=0
+2026-11-23T12:48:34Z battery: -InternalBattery-0 (id=7602275)	42%; discharging; 1:56 remaining present: true
+2026-11-23T12:48:34Z START e1_failures_synth: uv run python -m evals.harness run --suite failures --out evals/results/v2/failures__failures.jsonl --resume
+2026-11-23T12:48:34Z e1_failures_synth pid 72360
+2026-11-23T12:52:53Z END e1_failures_synth exit=0
+2026-11-23T12:52:54Z battery: -InternalBattery-0 (id=7602275)	41%; discharging; 2:34 remaining present: true
+2026-11-23T12:52:54Z START e2_failures_real: uv run python -m evals.harness run --suite failures --failures-set real --out evals/results/v2/failures__real-failures.jsonl --resume
+2026-11-23T12:52:54Z e2_failures_real pid 73229
+2026-11-23T17:24:15Z === run_all.sh start (pid 1669) ===
+2026-11-23T17:24:15Z skip a_verifier (already done)
+2026-11-23T17:24:15Z skip b_segmentation (already done)
+2026-11-23T17:24:15Z skip c_image_lines (already done)
+2026-11-23T17:24:15Z skip e1_failures_synth (already done)
+2026-11-23T17:24:15Z battery: -InternalBattery-0 (id=7602275)	45%; charging; 1:31 remaining present: true
+2026-11-23T17:24:15Z START e2_failures_real: uv run python -m evals.harness run --suite failures --failures-set real --out evals/results/v2/failures__real-failures.jsonl --resume
+2026-11-23T17:24:15Z e2_failures_real pid 1714
+2026-11-23T17:30:15Z END e2_failures_real exit=0
+2026-11-23T17:30:15Z battery: -InternalBattery-0 (id=7602275)	50%; charging; 1:58 remaining present: true
+2026-11-23T17:30:15Z START e3_failures_inject: uv run python -m evals.harness run --suite failures --inject-faults --out evals/results/v2/failures_injected__failures.jsonl --resume
+2026-11-23T17:30:15Z e3_failures_inject pid 2884
+2026-11-23T17:31:15Z END e3_failures_inject exit=0
+2026-11-23T17:31:15Z battery: -InternalBattery-0 (id=7602275)	52%; charging; 1:29 remaining present: true
+2026-11-23T17:31:15Z START d_image_full: uv run python -m evals.harness run --suite image_full --split test --data-dir evals/data/heldout2 --out evals/results/v2/image_full__test__heldout2.jsonl --resume
+2026-11-23T17:31:15Z d_image_full pid 2999
+2026-11-23T17:55:16Z END d_image_full exit=0
+2026-11-23T17:55:16Z battery: -InternalBattery-0 (id=7602275)	75%; charging; 0:58 remaining present: true
+2026-11-23T17:55:16Z START f1_llm_direct: uv run python -m evals.harness run --suite llm_only_direct --split test --data-dir evals/data/heldout2 --out evals/results/v2/llm_only_direct__test__heldout2.jsonl --resume
+2026-11-23T17:55:16Z f1_llm_direct pid 4422
+2026-11-23T18:06:16Z END f1_llm_direct exit=0
+2026-11-23T18:06:16Z battery: -InternalBattery-0 (id=7602275)	80%; AC attached; not charging present: true
+2026-11-23T18:06:16Z START f2_llm_cot: uv run python -m evals.harness run --suite llm_only_cot --split test --data-dir evals/data/heldout2 --out evals/results/v2/llm_only_cot__test__heldout2.jsonl --resume
+2026-11-23T18:06:16Z f2_llm_cot pid 4822
+2026-11-23T18:47:18Z END f2_llm_cot exit=0
+2026-11-23T18:47:18Z battery: -InternalBattery-0 (id=7602275)	80%; AC attached; not charging present: true
+2026-11-23T18:47:18Z START g_hints: uv run python -m evals.harness.hint_quality --split test --data-dir evals/data/heldout2 --n 20 --order round-robin --out evals/results/v2/hints__test__heldout2.jsonl
+2026-11-23T18:47:18Z g_hints pid 5543
+2026-11-23T18:52:18Z END g_hints exit=0
+2026-11-23T18:52:18Z battery: -InternalBattery-0 (id=7602275)	80%; AC attached; not charging present: true
+2026-11-23T18:52:18Z START h1_rep_verifier: uv run python -m evals.harness run --suite verifier --split test --data-dir evals/data/heldout2 --limit 10 --repeats 3 --out evals/results/v2/verifier__test__heldout2__limit10__x3.jsonl --resume
+2026-11-23T18:52:18Z h1_rep_verifier pid 5654
+2026-11-23T18:53:18Z END h1_rep_verifier exit=0
+2026-11-23T18:53:18Z battery: -InternalBattery-0 (id=7602275)	80%; AC attached; not charging present: true
+2026-11-23T18:53:18Z START h2_rep_llm_direct: uv run python -m evals.harness run --suite llm_only_direct --split test --data-dir evals/data/heldout2 --limit 10 --repeats 3 --out evals/results/v2/llm_only_direct__test__heldout2__limit10__x3.jsonl --resume
+2026-11-23T18:53:18Z h2_rep_llm_direct pid 5691
+2026-11-23T18:54:18Z END h2_rep_llm_direct exit=0
+2026-11-23T18:54:18Z battery: -InternalBattery-0 (id=7602275)	80%; AC attached; not charging present: true
+2026-11-23T18:54:18Z START h3_rep_image_lines: uv run python -m evals.harness run --suite image_lines --split test --data-dir evals/data/heldout2 --limit 10 --repeats 3 --out evals/results/v2/image_lines__test__heldout2__limit10__x3.jsonl --resume
+2026-11-23T18:54:18Z h3_rep_image_lines pid 5764
+2026-11-23T19:10:19Z END h3_rep_image_lines exit=0
+2026-11-23T19:10:19Z battery: -InternalBattery-0 (id=7602275)	80%; AC attached; not charging present: true
+2026-11-23T19:10:19Z START i_image_lines_real: uv run python -m evals.harness run --suite image_lines --split real --out evals/results/v2/image_lines__real.jsonl --resume
+2026-11-23T19:10:19Z i_image_lines_real pid 6051
+2026-11-23T19:18:19Z END i_image_lines_real exit=0
+[?2026h[?25l[1G⠙ [K[?25h[?2026l[?25l[?2026h[?25l[1G[K[?25h[?2026l[2K[1G[?25h2026-11-23T19:18:20Z ollama stop gemma4:12b; /api/ps: {"models":[]}
+2026-11-23T19:18:20Z === run_all.sh done ===

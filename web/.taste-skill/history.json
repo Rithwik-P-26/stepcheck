@@ -1,0 +1,20 @@
+{
+ "palettes": [
+  "forest-pale-lime"
+ ],
+ "types": [
+  "funnel"
+ ],
+ "dealt": [
+  "funnel",
+  "host",
+  "gabarito"
+ ],
+ "moments": [
+  {
+   "id": "letters-assemble",
+   "at": "2026-11-22T06:58:24.468Z",
+   "seed": "63dbb2ec"
+  }
+ ]
+}

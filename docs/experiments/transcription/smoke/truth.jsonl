@@ -1,0 +1,32 @@
+{"id": "kalam-00", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/00.png", "truth": "2(x+3)=14", "is_math": true, "note": ""}
+{"id": "kalam-01", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/01.png", "truth": "2x+3=14", "is_math": true, "note": "trap: distribution error after 2(x+3)=14"}
+{"id": "kalam-02", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/02.png", "truth": "2x=11", "is_math": true, "note": ""}
+{"id": "kalam-03", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/03.png", "truth": "x=\\frac{11}{2}", "is_math": true, "note": ""}
+{"id": "kalam-04", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/04.png", "truth": "3x-7=2x+5", "is_math": true, "note": ""}
+{"id": "kalam-05", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/05.png", "truth": "x^{2}-5x+6=0", "is_math": true, "note": ""}
+{"id": "kalam-06", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/06.png", "truth": "(x-2)(x-3)=0", "is_math": true, "note": ""}
+{"id": "kalam-07", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/07.png", "truth": "x=2 \\text{ or } x=3", "is_math": true, "note": ""}
+{"id": "kalam-08", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/08.png", "truth": "\\frac{x+1}{2}=\\frac{3}{4}", "is_math": true, "note": ""}
+{"id": "kalam-09", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/09.png", "truth": "5-2x>9", "is_math": true, "note": ""}
+{"id": "kalam-10", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/10.png", "truth": "x>-2", "is_math": true, "note": "trap: inequality direction not flipped"}
+{"id": "kalam-11", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/11.png", "truth": "Solve for x", "is_math": false, "note": "non-math"}
+{"id": "kalam-12", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/12.png", "truth": "\\sqrt{x+4}=3", "is_math": true, "note": ""}
+{"id": "kalam-13", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/13.png", "truth": "x^{3}\\cdot x^{2}=x^{6}", "is_math": true, "note": "trap: exponent rule"}
+{"id": "kalam-14", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/14.png", "truth": "4+3\\cdot 2=14", "is_math": true, "note": "trap: order of operations"}
+{"id": "kalam-15", "font": "kalam", "path": "docs/experiments/transcription/smoke/kalam/15.png", "truth": "\\frac{1}{2}+\\frac{1}{3}=\\frac{2}{5}", "is_math": true, "note": "trap: fraction addition"}
+{"id": "indieflower-00", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/00.png", "truth": "2(x+3)=14", "is_math": true, "note": ""}
+{"id": "indieflower-01", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/01.png", "truth": "2x+3=14", "is_math": true, "note": "trap: distribution error after 2(x+3)=14"}
+{"id": "indieflower-02", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/02.png", "truth": "2x=11", "is_math": true, "note": ""}
+{"id": "indieflower-03", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/03.png", "truth": "x=\\frac{11}{2}", "is_math": true, "note": ""}
+{"id": "indieflower-04", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/04.png", "truth": "3x-7=2x+5", "is_math": true, "note": ""}
+{"id": "indieflower-05", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/05.png", "truth": "x^{2}-5x+6=0", "is_math": true, "note": ""}
+{"id": "indieflower-06", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/06.png", "truth": "(x-2)(x-3)=0", "is_math": true, "note": ""}
+{"id": "indieflower-07", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/07.png", "truth": "x=2 \\text{ or } x=3", "is_math": true, "note": ""}
+{"id": "indieflower-08", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/08.png", "truth": "\\frac{x+1}{2}=\\frac{3}{4}", "is_math": true, "note": ""}
+{"id": "indieflower-09", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/09.png", "truth": "5-2x>9", "is_math": true, "note": ""}
+{"id": "indieflower-10", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/10.png", "truth": "x>-2", "is_math": true, "note": "trap: inequality direction not flipped"}
+{"id": "indieflower-11", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/11.png", "truth": "Solve for x", "is_math": false, "note": "non-math"}
+{"id": "indieflower-12", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/12.png", "truth": "\\sqrt{x+4}=3", "is_math": true, "note": ""}
+{"id": "indieflower-13", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/13.png", "truth": "x^{3}\\cdot x^{2}=x^{6}", "is_math": true, "note": "trap: exponent rule"}
+{"id": "indieflower-14", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/14.png", "truth": "4+3\\cdot 2=14", "is_math": true, "note": "trap: order of operations"}
+{"id": "indieflower-15", "font": "indieflower", "path": "docs/experiments/transcription/smoke/indieflower/15.png", "truth": "\\frac{1}{2}+\\frac{1}{3}=\\frac{2}{5}", "is_math": true, "note": "trap: fraction addition"}

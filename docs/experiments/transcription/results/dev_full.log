@@ -1,0 +1,149 @@
+[1/75] 13.8s page ari-0003__clean: 5 truth lines, 5 predicted 
+[2/75] 11.6s page ari-0004__notebook: 4 truth lines, 4 predicted 
+[3/75] 9.3s page ari-0005__clean: 4 truth lines, 4 predicted 
+[4/75] 10.1s page ari-0005__messy: 4 truth lines, 4 predicted 
+[5/75] 11.3s page ari-0005__notebook: 4 truth lines, 4 predicted 
+[6/75] 10.2s page ari-0005__photo: 4 truth lines, 4 predicted 
+[7/75] 11.0s page clt-0000__clean: 3 truth lines, 3 predicted 
+[8/75] 10.2s page clt-0000__messy: 3 truth lines, 3 predicted 
+[9/75] 10.6s page clt-0000__notebook: 3 truth lines, 3 predicted 
+[10/75] 11.7s page clt-0000__photo: 3 truth lines, 3 predicted 
+[11/75] 15.5s page clt-0002__notebook: 4 truth lines, 4 predicted 
+[12/75] 17.4s page clt-0004__photo: 5 truth lines, 5 predicted 
+[13/75] 12.5s page exp-0000__clean: 4 truth lines, 4 predicted 
+[14/75] 12.3s page exp-0000__messy: 4 truth lines, 4 predicted 
+[15/75] 12.8s page exp-0000__notebook: 4 truth lines, 4 predicted 
+[16/75] 14.0s page exp-0000__photo: 4 truth lines, 4 predicted 
+[17/75] 10.7s page exp-0004__notebook: 3 truth lines, 3 predicted 
+[18/75] 13.3s page exp-0007__clean: 4 truth lines, 4 predicted 
+[19/75] 12.3s page exr-0001__clean: 4 truth lines, 4 predicted 
+[20/75] 12.0s page exr-0003__clean: 3 truth lines, 3 predicted 
+[21/75] 12.7s page exr-0003__messy: 3 truth lines, 3 predicted 
+[22/75] 13.1s page exr-0003__notebook: 3 truth lines, 3 predicted 
+[23/75] 12.9s page exr-0003__photo: 3 truth lines, 3 predicted 
+[24/75] 11.2s page exr-0005__photo: 3 truth lines, 3 predicted 
+[25/75] 11.4s page fac-0000__notebook: 3 truth lines, 3 predicted 
+[26/75] 12.3s page fac-0004__clean: 3 truth lines, 3 predicted 
+[27/75] 11.9s page fac-0004__messy: 3 truth lines, 3 predicted 
+[28/75] 13.6s page fac-0004__notebook: 3 truth lines, 3 predicted 
+[29/75] 11.5s page fac-0004__photo: 3 truth lines, 3 predicted 
+[30/75] 8.5s page fac-0007__clean: 3 truth lines, 3 predicted 
+[31/75] 10.6s page ineq-0000__clean: 3 truth lines, 3 predicted 
+[32/75] 9.9s page ineq-0000__messy: 3 truth lines, 3 predicted 
+[33/75] 10.9s page ineq-0000__notebook: 3 truth lines, 3 predicted 
+[34/75] 10.6s page ineq-0000__photo: 3 truth lines, 3 predicted 
+[35/75] 10.0s page ineq-0001__clean: 4 truth lines, 4 predicted 
+[36/75] 14.4s page ineq-0004__messy: 5 truth lines, 5 predicted 
+[37/75] 14.8s page lbs-0001__clean: 5 truth lines, 5 predicted 
+[38/75] 15.1s page lbs-0001__messy: 5 truth lines, 5 predicted 
+[39/75] 14.7s page lbs-0001__notebook: 5 truth lines, 5 predicted 
+[40/75] 15.8s page lbs-0001__photo: 5 truth lines, 5 predicted 
+[41/75] 19.4s page lbs-0003__notebook: 6 truth lines, 6 predicted 
+[42/75] 18.4s page lbs-0005__photo: 5 truth lines, 5 predicted 
+[43/75] 20.6s page lfr-0003__clean: 5 truth lines, 5 predicted 
+[44/75] 19.4s page lfr-0004__messy: 6 truth lines, 6 predicted 
+[45/75] 16.9s page lfr-0007__clean: 6 truth lines, 6 predicted 
+[46/75] 17.2s page lfr-0007__messy: 6 truth lines, 6 predicted 
+[47/75] 16.6s page lfr-0007__notebook: 6 truth lines, 6 predicted 
+[48/75] 17.6s page lfr-0007__photo: 6 truth lines, 6 predicted 
+[49/75] 13.9s page lpa-0002__clean: 5 truth lines, 5 predicted 
+[50/75] 13.9s page lpa-0002__messy: 5 truth lines, 5 predicted 
+[51/75] 13.9s page lpa-0002__notebook: 5 truth lines, 5 predicted 
+[52/75] 14.6s page lpa-0002__photo: 5 truth lines, 5 predicted 
+[53/75] 15.3s page lpa-0003__notebook: 5 truth lines, 5 predicted 
+[54/75] 15.3s page lpa-0006__photo: 5 truth lines, 5 predicted 
+[55/75] 10.9s page ls1-0001__photo: 3 truth lines, 3 predicted 
+[56/75] 12.0s page ls1-0004__clean: 3 truth lines, 3 predicted 
+[57/75] 17.6s page ls1-0007__clean: 4 truth lines, 4 predicted 
+[58/75] 18.1s page ls1-0007__messy: 4 truth lines, 4 predicted 
+[59/75] 18.2s page ls1-0007__notebook: 4 truth lines, 4 predicted 
+[60/75] 18.9s page ls1-0007__photo: 4 truth lines, 4 predicted 
+[61/75] 19.6s page ls2-0000__messy: 5 truth lines, 5 predicted 
+[62/75] 15.1s page ls2-0005__clean: 4 truth lines, 4 predicted 
+[63/75] 14.4s page ls2-0007__notebook: 4 truth lines, 4 predicted 
+[64/75] 18.4s page qfa-0000__clean: 5 truth lines, 5 predicted 
+[65/75] 15.9s page qfa-0002__photo: 4 truth lines, 4 predicted 
+[66/75] 22.1s page qfa-0007__messy: 5 truth lines, 5 predicted 
+[67/75] 114.2s page qfo-0003__photo: 6 truth lines, 6 predicted 
+[68/75] 21.5s page qfo-0005__clean: 5 truth lines, 5 predicted 
+[69/75] 180.0s page qfo-0007__notebook: 5 truth lines, 0 predicted model_timeout
+[70/75] 11.6s page rad-0000__notebook: 3 truth lines, 3 predicted 
+[71/75] 20.2s page rad-0001__messy: 5 truth lines, 5 predicted 
+[72/75] 15.0s page rad-0007__photo: 3 truth lines, 3 predicted 
+[73/75] 26.3s page rat-0003__notebook: 5 truth lines, 7 predicted 
+[74/75] 14.6s page rat-0004__messy: 3 truth lines, 3 predicted 
+[75/75] 13.9s page rat-0005__clean: 3 truth lines, 3 predicted 
+dev_all_v3_strike_h300: n=310 exact=0.932 verifier-equal=0.932 NED=0.016 latency mean=5.16s median=5.03s, trap lines verbatim 31/35, non-math flagged 63/63, math lines marked non-math 0
+  by style: clean 81/85=0.95; messy 56/69=0.81; notebook 81/82=0.99; photo 71/74=0.96
+  trap lines misread as a CORRECT step (autocorrection): 0 of 4 misread trap lines
+  by category: arithmetic 24/25=0.96; combine_like_terms 21/21=1.00; expand 22/23=0.96; exponent_rules 17/19=0.89; factoring 17/18=0.94; linear_both_sides 29/31=0.94; linear_fractions 34/35=0.97; linear_inequality 17/21=0.81; linear_one_step 22/22=1.00; linear_parentheses 28/30=0.93; linear_two_step 11/13=0.85; quadratic_factoring 13/14=0.93; quadratic_formula 15/16=0.94; radicals 9/11=0.82; rational_expressions 10/11=0.91
+  struck-through lines: 3/6=0.50
+  reliability: [0.30,0.50) n=9 acc=0.00; [0.50,0.70) n=2 acc=0.00; [0.85,1.00) n=299 acc=0.97
+  flagging wrong reads: <0.35: flags 9, recall 0.43, precision 1.00; <0.5: flags 9, recall 0.43, precision 1.00; <0.6: flags 11, recall 0.52, precision 1.00; <0.75: flags 11, recall 0.52, precision 1.00; <0.88: flags 11, recall 0.52, precision 1.00
+dev_full: n=310 exact=0.884 verifier-equal=0.894 NED=0.046 latency mean=4.32s median=3.50s, trap lines verbatim 28/35, math lines marked non-math 5
+  by style: clean 81/85=0.95; messy 51/69=0.74; notebook 73/82=0.89; photo 69/74=0.93
+  trap lines misread as a CORRECT step (autocorrection): 3 of 7 misread trap lines ('x=32'->'x=30'; 'x=32'->'x=30'; 'x=1'->'x=2')
+  by category: arithmetic 24/25=0.96; combine_like_terms 21/21=1.00; expand 21/23=0.91; exponent_rules 16/19=0.84; factoring 17/18=0.94; linear_both_sides 30/31=0.97; linear_fractions 33/35=0.94; linear_inequality 11/21=0.52; linear_one_step 22/22=1.00; linear_parentheses 30/30=1.00; linear_two_step 12/13=0.92; quadratic_factoring 13/14=0.93; quadratic_formula 8/16=0.50; radicals 8/11=0.73; rational_expressions 8/11=0.73
+  reliability: [0.00,0.30) n=5 acc=0.00; [0.30,0.50) n=10 acc=0.00; [0.70,0.85) n=295 acc=0.93
+  flagging wrong reads: <0.35: flags 15, recall 0.42, precision 1.00; <0.5: flags 15, recall 0.42, precision 1.00; <0.6: flags 15, recall 0.42, precision 1.00; <0.75: flags 310, recall 1.00, precision 0.12; <0.88: flags 310, recall 1.00, precision 0.12
+dev_rest_v3_strike_h300: n=210 exact=0.933 verifier-equal=0.933 NED=0.019 latency mean=5.14s median=4.93s, trap lines verbatim 21/25, non-math flagged 44/44, math lines marked non-math 0
+  by style: clean 59/63=0.94; messy 29/36=0.81; notebook 60/61=0.98; photo 48/50=0.96
+  trap lines misread as a CORRECT step (autocorrection): 0 of 4 misread trap lines
+  by category: arithmetic 15/16=0.94; combine_like_terms 17/17=1.00; expand 15/15=1.00; exponent_rules 14/16=0.88; factoring 11/12=0.92; linear_both_sides 21/21=1.00; linear_fractions 28/29=0.97; linear_inequality 13/17=0.76; linear_one_step 19/19=1.00; linear_parentheses 19/20=0.95; linear_two_step 3/4=0.75; quadratic_factoring 9/10=0.90; quadratic_formula 5/5=1.00; radicals 5/6=0.83; rational_expressions 2/3=0.67
+  struck-through lines: 1/2=0.50
+  reliability: [0.30,0.50) n=6 acc=0.00; [0.50,0.70) n=1 acc=0.00; [0.85,1.00) n=203 acc=0.97
+  flagging wrong reads: <0.35: flags 6, recall 0.43, precision 1.00; <0.5: flags 6, recall 0.43, precision 1.00; <0.6: flags 7, recall 0.50, precision 1.00; <0.75: flags 7, recall 0.50, precision 1.00; <0.88: flags 7, recall 0.50, precision 1.00
+screen_v1_asis: n=100 exact=0.890 verifier-equal=0.890 NED=0.021 latency mean=5.82s median=5.66s, trap lines verbatim 10/10, non-math flagged 19/19, math lines marked non-math 0
+  by style: clean 22/22=1.00; messy 22/33=0.67; notebook 21/21=1.00; photo 24/24=1.00
+  trap lines misread as a CORRECT step (autocorrection): 0 of 0 misread trap lines
+  by category: arithmetic 9/9=1.00; combine_like_terms 4/4=1.00; expand 6/8=0.75; exponent_rules 3/3=1.00; factoring 6/6=1.00; linear_both_sides 7/10=0.70; linear_fractions 6/6=1.00; linear_inequality 4/4=1.00; linear_one_step 3/3=1.00; linear_parentheses 7/10=0.70; linear_two_step 7/9=0.78; quadratic_factoring 4/4=1.00; quadratic_formula 11/11=1.00; radicals 4/5=0.80; rational_expressions 8/8=1.00
+  struck-through lines: 1/4=0.25
+  reliability: [0.30,0.50) n=2 acc=0.00; [0.50,0.70) n=3 acc=0.00; [0.85,1.00) n=95 acc=0.94
+  flagging wrong reads: <0.35: flags 2, recall 0.18, precision 1.00; <0.5: flags 2, recall 0.18, precision 1.00; <0.6: flags 5, recall 0.45, precision 1.00; <0.75: flags 5, recall 0.45, precision 1.00; <0.88: flags 5, recall 0.45, precision 1.00
+screen_v1_h300: n=100 exact=0.920 verifier-equal=0.920 NED=0.013 latency mean=5.82s median=5.77s, trap lines verbatim 10/10, non-math flagged 19/19, math lines marked non-math 0
+  by style: clean 22/22=1.00; messy 26/33=0.79; notebook 21/21=1.00; photo 23/24=0.96
+  trap lines misread as a CORRECT step (autocorrection): 0 of 0 misread trap lines
+  by category: arithmetic 9/9=1.00; combine_like_terms 4/4=1.00; expand 6/8=0.75; exponent_rules 3/3=1.00; factoring 6/6=1.00; linear_both_sides 8/10=0.80; linear_fractions 6/6=1.00; linear_inequality 4/4=1.00; linear_one_step 3/3=1.00; linear_parentheses 9/10=0.90; linear_two_step 8/9=0.89; quadratic_factoring 4/4=1.00; quadratic_formula 10/11=0.91; radicals 4/5=0.80; rational_expressions 8/8=1.00
+  struck-through lines: 1/4=0.25
+  reliability: [0.30,0.50) n=4 acc=0.00; [0.50,0.70) n=1 acc=0.00; [0.85,1.00) n=95 acc=0.97
+  flagging wrong reads: <0.35: flags 4, recall 0.50, precision 1.00; <0.5: flags 4, recall 0.50, precision 1.00; <0.6: flags 5, recall 0.62, precision 1.00; <0.75: flags 5, recall 0.62, precision 1.00; <0.88: flags 5, recall 0.62, precision 1.00
+screen_v2_fewshot_h300: n=100 exact=0.910 verifier-equal=0.910 NED=0.025 latency mean=6.59s median=5.84s, trap lines verbatim 10/10, non-math flagged 19/19, math lines marked non-math 0
+  by style: clean 22/22=1.00; messy 25/33=0.76; notebook 21/21=1.00; photo 23/24=0.96
+  trap lines misread as a CORRECT step (autocorrection): 0 of 0 misread trap lines
+  by category: arithmetic 9/9=1.00; combine_like_terms 4/4=1.00; expand 6/8=0.75; exponent_rules 3/3=1.00; factoring 6/6=1.00; linear_both_sides 8/10=0.80; linear_fractions 6/6=1.00; linear_inequality 4/4=1.00; linear_one_step 3/3=1.00; linear_parentheses 9/10=0.90; linear_two_step 8/9=0.89; quadratic_factoring 4/4=1.00; quadratic_formula 10/11=0.91; radicals 3/5=0.60; rational_expressions 8/8=1.00
+  struck-through lines: 1/4=0.25
+  reliability: [0.30,0.50) n=3 acc=0.00; [0.50,0.70) n=1 acc=0.00; [0.85,1.00) n=96 acc=0.95
+  flagging wrong reads: <0.35: flags 3, recall 0.33, precision 1.00; <0.5: flags 3, recall 0.33, precision 1.00; <0.6: flags 4, recall 0.44, precision 1.00; <0.75: flags 4, recall 0.44, precision 1.00; <0.88: flags 4, recall 0.44, precision 1.00
+screen_v3_strike_h300: n=100 exact=0.930 verifier-equal=0.930 NED=0.011 latency mean=5.20s median=5.14s, trap lines verbatim 10/10, non-math flagged 19/19, math lines marked non-math 0
+  by style: clean 22/22=1.00; messy 27/33=0.82; notebook 21/21=1.00; photo 23/24=0.96
+  trap lines misread as a CORRECT step (autocorrection): 0 of 0 misread trap lines
+  by category: arithmetic 9/9=1.00; combine_like_terms 4/4=1.00; expand 7/8=0.88; exponent_rules 3/3=1.00; factoring 6/6=1.00; linear_both_sides 8/10=0.80; linear_fractions 6/6=1.00; linear_inequality 4/4=1.00; linear_one_step 3/3=1.00; linear_parentheses 9/10=0.90; linear_two_step 8/9=0.89; quadratic_factoring 4/4=1.00; quadratic_formula 10/11=0.91; radicals 4/5=0.80; rational_expressions 8/8=1.00
+  struck-through lines: 2/4=0.50
+  reliability: [0.30,0.50) n=3 acc=0.00; [0.50,0.70) n=1 acc=0.00; [0.85,1.00) n=96 acc=0.97
+  flagging wrong reads: <0.35: flags 3, recall 0.43, precision 1.00; <0.5: flags 3, recall 0.43, precision 1.00; <0.6: flags 4, recall 0.57, precision 1.00; <0.75: flags 4, recall 0.57, precision 1.00; <0.88: flags 4, recall 0.57, precision 1.00
+smoke_full: n=24 exact=0.958 verifier-equal=0.958 NED=0.042 latency mean=2.15s median=2.12s, trap lines verbatim 6/6, math lines marked non-math 1
+  trap lines misread as a CORRECT step (autocorrection): 0 of 0 misread trap lines
+  reliability: [0.00,0.30) n=1 acc=0.00; [0.30,0.50) n=2 acc=1.00; [0.70,0.85) n=21 acc=1.00
+  flagging wrong reads: <0.35: flags 1, recall 1.00, precision 1.00; <0.5: flags 3, recall 1.00, precision 0.33; <0.6: flags 3, recall 1.00, precision 0.33; <0.75: flags 24, recall 1.00, precision 0.04; <0.88: flags 24, recall 1.00, precision 0.04
+smoke_v1_asis: n=30 exact=0.867 verifier-equal=0.867 NED=0.034 latency mean=3.42s median=3.38s, trap lines verbatim 7/10, non-math flagged 2/2, math lines marked non-math 0
+  trap lines misread as a CORRECT step (autocorrection): 0 of 0 misread trap lines
+  reliability: [0.30,0.50) n=3 acc=0.00; [0.50,0.70) n=1 acc=0.00; [0.85,1.00) n=26 acc=1.00
+  flagging wrong reads: <0.35: flags 3, recall 0.75, precision 1.00; <0.5: flags 3, recall 0.75, precision 1.00; <0.6: flags 4, recall 1.00, precision 1.00; <0.75: flags 4, recall 1.00, precision 1.00; <0.88: flags 4, recall 1.00, precision 1.00
+smoke_v1_h300: n=30 exact=0.933 verifier-equal=0.933 NED=0.012 latency mean=3.30s median=3.20s, trap lines verbatim 9/10, non-math flagged 2/2, math lines marked non-math 0
+  trap lines misread as a CORRECT step (autocorrection): 0 of 0 misread trap lines
+  reliability: [0.30,0.50) n=1 acc=0.00; [0.50,0.70) n=1 acc=0.00; [0.85,1.00) n=28 acc=1.00
+  flagging wrong reads: <0.35: flags 1, recall 0.50, precision 1.00; <0.5: flags 1, recall 0.50, precision 1.00; <0.6: flags 2, recall 1.00, precision 1.00; <0.75: flags 2, recall 1.00, precision 1.00; <0.88: flags 2, recall 1.00, precision 1.00
+strike_v1_h300: n=6 exact=0.333 verifier-equal=0.333 NED=0.082 latency mean=5.47s median=5.60s, trap lines verbatim 1/1, math lines marked non-math 0
+  by style: messy 2/6=0.33
+  trap lines misread as a CORRECT step (autocorrection): 0 of 0 misread trap lines
+  by category: expand 0/1=0.00; exponent_rules 1/1=1.00; linear_both_sides 0/1=0.00; linear_inequality 1/1=1.00; quadratic_factoring 0/1=0.00; radicals 0/1=0.00
+  struck-through lines: 2/6=0.33
+  reliability: [0.30,0.50) n=2 acc=0.00; [0.50,0.70) n=1 acc=0.00; [0.85,1.00) n=3 acc=0.67
+  flagging wrong reads: <0.35: flags 2, recall 0.50, precision 1.00; <0.5: flags 2, recall 0.50, precision 1.00; <0.6: flags 3, recall 0.75, precision 1.00; <0.75: flags 3, recall 0.75, precision 1.00; <0.88: flags 3, recall 0.75, precision 1.00
+strike_v3_strike_h300: n=6 exact=0.500 verifier-equal=0.500 NED=0.064 latency mean=5.28s median=5.33s, trap lines verbatim 1/1, math lines marked non-math 0
+  by style: messy 3/6=0.50
+  trap lines misread as a CORRECT step (autocorrection): 0 of 0 misread trap lines
+  by category: expand 1/1=1.00; exponent_rules 1/1=1.00; linear_both_sides 0/1=0.00; linear_inequality 1/1=1.00; quadratic_factoring 0/1=0.00; radicals 0/1=0.00
+  struck-through lines: 3/6=0.50
+  reliability: [0.30,0.50) n=2 acc=0.00; [0.50,0.70) n=1 acc=0.00; [0.85,1.00) n=3 acc=1.00
+  flagging wrong reads: <0.35: flags 2, recall 0.67, precision 1.00; <0.5: flags 2, recall 0.67, precision 1.00; <0.6: flags 3, recall 1.00, precision 1.00; <0.75: flags 3, recall 1.00, precision 1.00; <0.88: flags 3, recall 1.00, precision 1.00

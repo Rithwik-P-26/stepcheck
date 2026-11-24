@@ -1,0 +1,7 @@
+config,p50_s,p95_s,n
+verifier [sympy],0.0035,0.0128,240
+llm_only_direct [gemma4:12b],3.8740,4.2930,240
+llm_only_cot [gemma4:12b],11.2181,22.1683,240
+image_full [gemma4:12b],15.6631,33.4832,90
+image_lines [gemma4:12b],27.9114,44.4381,90
+llm_only_cot [gemma4:12b +think],90.0050,90.0080,60

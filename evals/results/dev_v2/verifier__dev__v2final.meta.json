@@ -1,0 +1,83 @@
+{
+  "suite": "verifier",
+  "split": "dev",
+  "command": "uv run python -m evals.harness run --suite verifier --split dev --out evals/results/dev_v2/verifier__dev__v2final.jsonl",
+  "dry_run": false,
+  "seed": 0,
+  "limit": null,
+  "limit_order": null,
+  "repeats": 1,
+  "model_override": null,
+  "think": false,
+  "want_hint": false,
+  "mode": "lines",
+  "images": null,
+  "failures_set": null,
+  "case_timeout_s": null,
+  "impl": {
+    "pipeline": "real",
+    "providers": "ollama text=gemma4:12b vision=gemma4:12b"
+  },
+  "settings": {
+    "text_model": "gemma4:12b",
+    "vision_model": "gemma4:12b",
+    "llm_timeout_s": 90.0,
+    "llm_retries": 1,
+    "step_check_timeout_s": 2.0,
+    "max_image_side": 1600
+  },
+  "data_dir": "evals/data",
+  "data_hashes": {
+    "cases.jsonl": "b867742c7ac5",
+    "images_manifest.jsonl": "3fcd72452bcc",
+    "failures_manifest.jsonl": "818d84440dd8",
+    "real/labels.jsonl": "e672eed9d746",
+    "real/failures_manifest.jsonl": "d534c07c7ab7"
+  },
+  "harness_version": "620bc13f287c",
+  "python": "3.13.14",
+  "platform": "Darwin arm64",
+  "tuning_flags_on_heldout": false,
+  "sessions": [
+    {
+      "started": "2026-11-23T11:17:31+00:00",
+      "argv": "uv run python -m evals.harness run --suite verifier --split dev --out evals/results/dev_v2/verifier__dev__v2final.jsonl",
+      "items": 120,
+      "model_checked": "",
+      "done": 120,
+      "skipped_existing": 0,
+      "outcomes": {
+        "outcome=true_negative": 60,
+        "outcome=exact": 60
+      },
+      "finished": "2026-11-23T11:17:32+00:00"
+    }
+  ],
+  "results_version": "v2",
+  "data_tag": null,
+  "selection": {
+    "limit_order": "all",
+    "limit": null,
+    "n_items": 120,
+    "keys_sha256_12": "bf749098088f",
+    "n_with_mistake": 60,
+    "n_correct": 60,
+    "by_category": {
+      "arithmetic": 8,
+      "combine_like_terms": 8,
+      "expand": 8,
+      "exponent_rules": 8,
+      "factoring": 8,
+      "linear_both_sides": 8,
+      "linear_fractions": 8,
+      "linear_inequality": 8,
+      "linear_one_step": 8,
+      "linear_parentheses": 8,
+      "linear_two_step": 8,
+      "quadratic_factoring": 8,
+      "quadratic_formula": 8,
+      "radicals": 8,
+      "rational_expressions": 8
+    }
+  }
+}

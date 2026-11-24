@@ -1,0 +1,9 @@
+# gemma4:31b-cloud availability check, 2026-11-22 (one request, not repeated)
+# Command (one one-line text prompt through the local Ollama server):
+#   curl -s -m 60 http://127.0.0.1:11434/api/generate \
+#     -d '{"model":"gemma4:31b-cloud","prompt":"Reply with the single word: ok","stream":false,"think":false,"options":{"temperature":0}}'
+# Response (request reference id removed):
+HTTP 402
+{"error":"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans"}
+# Outcome: not available without payment or sign-up. Not tried again; no account created, nothing paid.
+# No comparison arm was run with this model.

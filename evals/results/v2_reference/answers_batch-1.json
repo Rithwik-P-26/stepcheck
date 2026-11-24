@@ -1,0 +1,70 @@
+{
+  "img-05f0910d.jpg": {"lines": [
+    {"text": "HW 6 #1", "is_math": false},
+    {"text": "\\sqrt{20}+2\\sqrt{125}", "is_math": true},
+    {"text": "2\\sqrt{5}+10\\sqrt{5}", "is_math": true},
+    {"text": "12\\sqrt{5}", "is_math": true}
+  ], "first_wrong": null},
+  "img-8a40bb35.jpg": {"lines": [
+    {"text": "Evaluate:", "is_math": false},
+    {"text": "11+2\\cdot(4-3)^{2}", "is_math": true},
+    {"text": "11+2\\cdot1^{2}", "is_math": true},
+    {"text": "11+2\\cdot1", "is_math": true},
+    {"text": "11+2", "is_math": true},
+    {"text": "13", "is_math": true}
+  ], "first_wrong": null},
+  "img-14a3acca.jpg": {"lines": [
+    {"text": "Name: Chris Date: 12/8", "is_math": false},
+    {"text": "8+5x=38", "is_math": true},
+    {"text": "5x=38-8", "is_math": true},
+    {"text": "5x=30", "is_math": true},
+    {"text": "x=\\frac{30}{5}", "is_math": true},
+    {"text": "x=6", "is_math": true}
+  ], "first_wrong": null},
+  "img-629e25d7.jpg": {"lines": [
+    {"text": "x^{2}+2x-24=0", "is_math": true},
+    {"text": "(x-4)(x+6)=0", "is_math": true},
+    {"text": "x-4=0 or x+6=0", "is_math": true},
+    {"text": "x=4 or x=-6", "is_math": true}
+  ], "first_wrong": null},
+  "img-631c0976.jpg": {"lines": [
+    {"text": "Simplify:", "is_math": false},
+    {"text": "\\sqrt{5}+2\\sqrt{40}", "is_math": true},
+    {"text": "\\sqrt{5}+2\\sqrt{4\\cdot10}", "is_math": true},
+    {"text": "\\sqrt{5}+4\\sqrt{10}", "is_math": true},
+    {"text": "5\\sqrt{50}", "is_math": true}
+  ], "first_wrong": null},
+  "img-6836a57f.jpg": {"lines": [
+    {"text": "Factor completely", "is_math": false},
+    {"text": "3x^{2}+27x+42", "is_math": true},
+    {"text": "3(x^{2}+9x+14)", "is_math": true},
+    {"text": "3(x+2)(x+7)", "is_math": true}
+  ], "first_wrong": null},
+  "img-19811a64.jpg": {"lines": [
+    {"text": "Expand and simplify", "is_math": false},
+    {"text": "(x-4)^{2}-3(2x+3)", "is_math": true},
+    {"text": "x^{2}-4x-4x+16-6x-9", "is_math": true},
+    {"text": "x^{2}-14x+7", "is_math": true}
+  ], "first_wrong": null},
+  "img-a252864a.jpg": {"lines": [
+    {"text": "Ex 21b)", "is_math": false},
+    {"text": "simplify", "is_math": false},
+    {"text": "\\frac{2x^{2}+14x+24}{x^{2}+9x+20}", "is_math": true},
+    {"text": "\\frac{2(x+4)(x-3)}{(x+4)(x+5)}", "is_math": true},
+    {"text": "\\frac{2(x-3)}{x+5}", "is_math": true},
+    {"text": "\\frac{2x-6}{x+5}", "is_math": true}
+  ], "first_wrong": null},
+  "img-f9b4a789.jpg": {"lines": [
+    {"text": "solve for x", "is_math": false},
+    {"text": "x^{2}-11x=-24", "is_math": true},
+    {"text": "x^{2}-11x+24=0", "is_math": true},
+    {"text": "(x-8)(x-3)=0", "is_math": true},
+    {"text": "x=8", "is_math": true}
+  ], "first_wrong": null},
+  "img-fe596851.jpg": {"lines": [
+    {"text": "Ex 24b)", "is_math": false},
+    {"text": "x-11=-5", "is_math": true},
+    {"text": "x-11+11=-5+11", "is_math": true},
+    {"text": "x=6", "is_math": true}
+  ], "first_wrong": null}
+}

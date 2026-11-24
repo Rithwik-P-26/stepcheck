@@ -1,0 +1,4 @@
+qfo-0003__photo#4  truth 'x=\\frac{8\\pm 4\\sqrt{2}}{2}'
+ top: ground-truth-box crop -> 'x = \\frac{8 \\pm 4\\sqrt{2}}{2}'
+ bottom: segmenter crop -> 'v = \\frac{8 \\pm 4\\sqrt{2}}{}'
+ ink_kept 0.75 h_cover 0.994 v_cover 0.648

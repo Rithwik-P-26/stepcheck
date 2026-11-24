@@ -1,0 +1,71 @@
+{
+  "img-4f03db7e.jpg": {"lines": [
+    {"text": "\\text{Simplify:}", "is_math": false},
+    {"text": "\\frac{3}{4}+\\frac{11}{8}", "is_math": true},
+    {"text": "\\frac{6}{8}+\\frac{11}{8}", "is_math": true},
+    {"text": "\\frac{17}{8}", "is_math": true}
+  ], "first_wrong": null},
+  "img-6e924eef.jpg": {"lines": [
+    {"text": "4(x+2)<-5x-46", "is_math": true},
+    {"text": "4x+8<-5x-46", "is_math": true},
+    {"text": "4x+5x<-46-8", "is_math": true},
+    {"text": "9x<-54", "is_math": true},
+    {"text": "x<\\frac{-54}{9}", "is_math": true},
+    {"text": "x<-6", "is_math": true}
+  ], "first_wrong": null},
+  "img-885a9074.jpg": {"lines": [
+    {"text": "\\text{HW 3 \\#19}", "is_math": false},
+    {"text": "-7x^{2}-x^{2}-9-8x+4x+6x^{2}", "is_math": true},
+    {"text": "-7x^{2}-x^{2}+6x^{2}-9-8x+4x", "is_math": true},
+    {"text": "-2x^{2}-9-8x+4x", "is_math": true},
+    {"text": "-2x^{2}-9-4x", "is_math": true}
+  ], "first_wrong": null},
+  "img-736691a4.jpg": {"lines": [
+    {"text": "\\text{Solve the inequality}", "is_math": false},
+    {"text": "-4x+7\\le -5", "is_math": true},
+    {"text": "-4x\\le -5-7", "is_math": true},
+    {"text": "-4x\\le -12", "is_math": true},
+    {"text": "x\\le 3", "is_math": true}
+  ], "first_wrong": 4},
+  "img-b498c398.jpg": {"lines": [
+    {"text": "\\text{Name: Ana Date: 6/9}", "is_math": false},
+    {"text": "3x(2x+7)-2(x-1)", "is_math": true},
+    {"text": "6x^{2}+21x-2(x-1)", "is_math": true},
+    {"text": "6x^{2}+21x-2x+2", "is_math": true},
+    {"text": "6x^{2}+19x+2", "is_math": true}
+  ], "first_wrong": null},
+  "img-b901acfd.jpg": {"lines": [
+    {"text": "\\text{Solve for } x", "is_math": false},
+    {"text": "\\frac{x}{2}+\\frac{x}{3}=5", "is_math": true},
+    {"text": "2x+2x=30", "is_math": true},
+    {"text": "4x=30", "is_math": true},
+    {"text": "x=\\frac{30}{4}", "is_math": true},
+    {"text": "x=\\frac{15}{2}", "is_math": true}
+  ], "first_wrong": 2},
+  "img-d348a510.jpg": {"lines": [
+    {"text": "\\text{Evaluate:}", "is_math": false},
+    {"text": "4^{2}-3\\cdot(1-3)^{3}\\div 3", "is_math": true},
+    {"text": "4^{2}-3\\cdot(-2)^{3}\\div 3", "is_math": true},
+    {"text": "16-3\\cdot(-8)\\div 3", "is_math": true},
+    {"text": "16-(-24)\\div 3", "is_math": true},
+    {"text": "16-8", "is_math": true},
+    {"text": "8", "is_math": true}
+  ], "first_wrong": 5},
+  "img-d627bf97.jpg": {"lines": [
+    {"text": "(x+2)^{2}-3(3x+4)", "is_math": true},
+    {"text": "x^{2}+2x+2x+4-9x+4", "is_math": true},
+    {"text": "x^{2}-5x+8", "is_math": true}
+  ], "first_wrong": 1},
+  "img-e2d0a7ea.jpg": {"lines": [
+    {"text": "\\frac{4x^{7}}{2x^{2}}", "is_math": true},
+    {"text": "\\frac{4}{2}x^{7-2}", "is_math": true},
+    {"text": "4x^{5}", "is_math": true}
+  ], "first_wrong": 2},
+  "img-efbe7e0e.jpg": {"lines": [
+    {"text": "-4(x-6)=4x-32", "is_math": true},
+    {"text": "-4x+24=4x-32", "is_math": true},
+    {"text": "-4x-4x=-32-24", "is_math": true},
+    {"text": "-8x=-56", "is_math": true},
+    {"text": "x=7", "is_math": true}
+  ], "first_wrong": null}
+}

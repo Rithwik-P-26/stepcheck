@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "software",
+ "category": "math homework checker",
+ "primary": "Check my work",
+ "rounds": 3,
+ "start": "2026-11-23T17:49:46.962Z",
+ "by": "gate.mjs --start"
+}

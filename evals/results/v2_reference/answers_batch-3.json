@@ -1,0 +1,77 @@
+{
+  "img-0fb16f52.jpg": {"lines": [
+    {"text": "Name: Ana Date: 5/7", "is_math": false},
+    {"text": "simplify", "is_math": false},
+    {"text": "3\\sqrt{294}", "is_math": true},
+    {"text": "3\\sqrt{49\\cdot 6}", "is_math": true},
+    {"text": "3\\cdot 7\\sqrt{6}", "is_math": true},
+    {"text": "21\\sqrt{6}", "is_math": true}
+  ], "first_wrong": null},
+  "img-06cca818.jpg": {"lines": [
+    {"text": "Find x", "is_math": false},
+    {"text": "9=-3x+15", "is_math": true},
+    {"text": "9-3x=15", "is_math": true},
+    {"text": "-3x=15-9", "is_math": true},
+    {"text": "-3x=6", "is_math": true},
+    {"text": "x=-2", "is_math": true}
+  ], "first_wrong": null},
+  "img-1ca31587.jpg": {"lines": [
+    {"text": "Name: Maya K. Date: 10/3", "is_math": false},
+    {"text": "3x^{2}=18x-15", "is_math": true},
+    {"text": "3x^{2}-18x+15=0", "is_math": true},
+    {"text": "x=\\frac{-(-18)\\pm\\sqrt{(-18)^{2}-4(3)(15)}}{2(3)}", "is_math": true},
+    {"text": "x=\\frac{18\\pm\\sqrt{144}}{6}", "is_math": true},
+    {"text": "x=\\frac{18\\pm 12}{6}", "is_math": true},
+    {"text": "x=5 or x=1", "is_math": true}
+  ], "first_wrong": null},
+  "img-5f35be2d.jpg": {"lines": [
+    {"text": "Solve by factoring", "is_math": false},
+    {"text": "x^{2}-x-42=0", "is_math": true},
+    {"text": "(x+6)(x+7)=0", "is_math": true},
+    {"text": "x=-6 or x=-7", "is_math": true}
+  ], "first_wrong": null},
+  "img-9ec51703.jpg": {"lines": [
+    {"text": "Combine like terms", "is_math": false},
+    {"text": "6x^{2}+1-7y-4x^{2}-4x-1", "is_math": true},
+    {"text": "6x^{2}-4x^{2}+1-1-7y", "is_math": true},
+    {"text": "2x^{2}+1-1-7y", "is_math": true},
+    {"text": "2x^{2}-7y", "is_math": true}
+  ], "first_wrong": null},
+  "img-4486bd40.jpg": {"lines": [
+    {"text": "HW 7 #10", "is_math": false},
+    {"text": "3x=x+12", "is_math": true},
+    {"text": "3x=x+12-x", "is_math": true},
+    {"text": "3x=12", "is_math": true},
+    {"text": "x=4", "is_math": true}
+  ], "first_wrong": null},
+  "img-9803fed5.jpg": {"lines": [
+    {"text": "Simplify", "is_math": false},
+    {"text": "\\frac{x^{4}}{x^{2}}", "is_math": true},
+    {"text": "x^{4+2}", "is_math": true},
+    {"text": "x^{6}", "is_math": true}
+  ], "first_wrong": null},
+  "img-c22c5531.jpg": {"lines": [
+    {"text": "Name: Riya Date: 4/22", "is_math": false},
+    {"text": "(-2x^{5})^{2}\\cdot x^{3}", "is_math": true},
+    {"text": "-4x^{10}\\cdot x^{3}", "is_math": true},
+    {"text": "-4x^{13}", "is_math": true}
+  ], "first_wrong": null},
+  "img-cc3406f1.jpg": {"lines": [
+    {"text": "Name ____ Date ____", "is_math": false},
+    {"text": "Solve for x:", "is_math": false},
+    {"text": "\\frac{x}{4}+\\frac{x}{5}=36", "is_math": true},
+    {"text": "5x+4x=720", "is_math": true},
+    {"text": "9x=720", "is_math": true},
+    {"text": "x=\\frac{720}{9}", "is_math": true},
+    {"text": "x=82", "is_math": true}
+  ], "first_wrong": null},
+  "img-fbc8b44c.jpg": {"lines": [
+    {"text": "13)", "is_math": false},
+    {"text": "\\frac{4x}{6}+1=13", "is_math": true},
+    {"text": "4x+6=78", "is_math": true},
+    {"text": "4x=78-6", "is_math": true},
+    {"text": "4x=72", "is_math": true},
+    {"text": "\\frac{4x}{4}=\\frac{72}{4}", "is_math": true},
+    {"text": "x=18", "is_math": true}
+  ], "first_wrong": null}
+}

@@ -1,0 +1,5 @@
+# PYTHONPATH=. uv run python evals/results/dev_smoke/think_probe.py  (run 2026-11-22, dev case ari-0000, one call)
+gave up at 400s
+elapsed 400.1s think_chunks 2991 content_chunks 0 first_content_at None done_reason None eval_count None eval_s 0.0
+
+[exited with code 0]

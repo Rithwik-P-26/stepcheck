@@ -1,0 +1,32 @@
+suite=verifier split=test items=30 out=evals/results/v2/verifier__test__heldout2__limit10__x3.jsonl impl={'pipeline': 'real', 'providers': 'ollama text=gemma4:12b vision=gemma4:12b'}
+[ 1/30] verifier exr-0020#r0  outcome=exact    0.05s
+[ 2/30] verifier clt-0013#r0  outcome=true_negative    0.00s
+[ 3/30] verifier rad-0020#r0  outcome=exact    0.00s
+[ 4/30] verifier ls1-0008#r0  outcome=true_negative    0.00s
+[ 5/30] verifier lpa-0016#r0  outcome=exact    0.01s
+[ 6/30] verifier ls2-0016#r0  outcome=exact    0.01s
+[ 7/30] verifier rat-0014#r0  outcome=true_negative    0.00s
+[ 8/30] verifier ari-0023#r0  outcome=exact    0.00s
+[ 9/30] verifier qfa-0014#r0  outcome=true_negative    0.00s
+[10/30] verifier lbs-0015#r0  outcome=exact    0.00s
+[11/30] verifier exr-0020#r1  outcome=exact    0.00s
+[12/30] verifier clt-0013#r1  outcome=true_negative    0.00s
+[13/30] verifier rad-0020#r1  outcome=exact    0.00s
+[14/30] verifier ls1-0008#r1  outcome=true_negative    0.00s
+[15/30] verifier lpa-0016#r1  outcome=exact    0.01s
+[16/30] verifier ls2-0016#r1  outcome=exact    0.00s
+[17/30] verifier rat-0014#r1  outcome=true_negative    0.00s
+[18/30] verifier ari-0023#r1  outcome=exact    0.00s
+[19/30] verifier qfa-0014#r1  outcome=true_negative    0.00s
+[20/30] verifier lbs-0015#r1  outcome=exact    0.00s
+[21/30] verifier exr-0020#r2  outcome=exact    0.00s
+[22/30] verifier clt-0013#r2  outcome=true_negative    0.00s
+[23/30] verifier rad-0020#r2  outcome=exact    0.00s
+[24/30] verifier ls1-0008#r2  outcome=true_negative    0.00s
+[25/30] verifier lpa-0016#r2  outcome=exact    0.00s
+[26/30] verifier ls2-0016#r2  outcome=exact    0.00s
+[27/30] verifier rat-0014#r2  outcome=true_negative    0.00s
+[28/30] verifier ari-0023#r2  outcome=exact    0.00s
+[29/30] verifier qfa-0014#r2  outcome=true_negative    0.00s
+[30/30] verifier lbs-0015#r2  outcome=exact    0.00s
+done: 30 new rows, 0 already present -> evals/results/v2/verifier__test__heldout2__limit10__x3.jsonl

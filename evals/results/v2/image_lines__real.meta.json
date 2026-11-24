@@ -1,0 +1,89 @@
+{
+  "suite": "image_lines",
+  "split": "real",
+  "command": "uv run python -m evals.harness run --suite image_lines --split real --out evals/results/v2/image_lines__real.jsonl",
+  "dry_run": false,
+  "seed": 0,
+  "limit": null,
+  "limit_order": null,
+  "repeats": 1,
+  "model_override": null,
+  "think": false,
+  "want_hint": false,
+  "mode": "lines",
+  "images": null,
+  "failures_set": null,
+  "case_timeout_s": null,
+  "impl": {
+    "pipeline": "real",
+    "providers": "ollama text=gemma4:12b vision=gemma4:12b"
+  },
+  "settings": {
+    "text_model": "gemma4:12b",
+    "vision_model": "gemma4:12b",
+    "llm_timeout_s": 90.0,
+    "llm_retries": 1,
+    "step_check_timeout_s": 2.0,
+    "max_image_side": 1600
+  },
+  "data_dir": "evals/data",
+  "data_hashes": {
+    "cases.jsonl": "b867742c7ac5",
+    "images_manifest.jsonl": "3fcd72452bcc",
+    "failures_manifest.jsonl": "818d84440dd8",
+    "real/labels.jsonl": "e672eed9d746",
+    "real/failures_manifest.jsonl": "d534c07c7ab7"
+  },
+  "harness_version": "620bc13f287c",
+  "python": "3.13.14",
+  "platform": "Darwin arm64",
+  "tuning_flags_on_heldout": false,
+  "sessions": [
+    {
+      "started": "2026-11-23T19:10:20+00:00",
+      "argv": "uv run python -m evals.harness run --suite image_lines --split real --out evals/results/v2/image_lines__real.jsonl",
+      "items": 18,
+      "model_checked": "gemma4:12b",
+      "done": 18,
+      "skipped_existing": 0,
+      "outcomes": {
+        "outcome=abstain": 16,
+        "outcome=exact": 1,
+        "outcome=true_negative": 1
+      },
+      "finished": "2026-11-23T19:17:39+00:00"
+    }
+  ],
+  "results_version": "v2",
+  "data_tag": null,
+  "selection": {
+    "limit_order": "all",
+    "limit": null,
+    "n_items": 18,
+    "keys_sha256_12": "90f2bd4f2fa9",
+    "n_with_mistake": 3,
+    "n_correct": 15,
+    "by_style": {
+      "real": 18
+    },
+    "by_style_and_label": {
+      "real": {
+        "correct": 15,
+        "with_mistake": 3
+      }
+    },
+    "by_category": {
+      "arithmetic": 6,
+      "combine_like_terms": 1,
+      "expand": 2,
+      "linear_fractions": 1,
+      "linear_one_step": 1,
+      "linear_parentheses": 1,
+      "linear_two_step": 1,
+      "quadratic_formula": 1,
+      "quadratic_rearrange": 1,
+      "quadratic_square_root": 1,
+      "rational_expressions": 2
+    }
+  }
+}

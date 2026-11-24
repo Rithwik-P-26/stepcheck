@@ -1,0 +1,20 @@
+suite=image_lines split=real items=18 out=evals/results/v2/image_lines__real.jsonl impl={'pipeline': 'real', 'providers': 'ollama text=gemma4:12b vision=gemma4:12b'}
+[ 1/18] image_lines real-001__real  outcome=abstain   16.91s
+[ 2/18] image_lines real-002__real  outcome=abstain    2.87s
+[ 3/18] image_lines real-003__real  outcome=abstain   18.16s
+[ 4/18] image_lines real-004__real  outcome=exact   39.99s
+[ 5/18] image_lines real-005__real  outcome=abstain   25.16s
+[ 6/18] image_lines real-006__real  outcome=abstain   29.05s
+[ 7/18] image_lines real-007__real  outcome=abstain    7.35s
+[ 8/18] image_lines real-008__real  outcome=abstain   59.28s
+[ 9/18] image_lines real-009__real  outcome=abstain   23.11s
+[10/18] image_lines real-010__real  outcome=abstain   20.41s
+[11/18] image_lines real-011__real  outcome=abstain   40.88s
+[12/18] image_lines real-012__real  outcome=abstain   21.18s
+[13/18] image_lines real-013__real  outcome=abstain   13.97s
+[14/18] image_lines real-014__real  outcome=abstain   14.08s
+[15/18] image_lines real-015__real  outcome=abstain   28.39s
+[16/18] image_lines real-016__real  outcome=abstain   28.46s
+[17/18] image_lines real-017__real  outcome=abstain   26.65s
+[18/18] image_lines real-018__real  outcome=true_negative   21.88s
+done: 18 new rows, 0 already present -> evals/results/v2/image_lines__real.jsonl

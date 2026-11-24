@@ -1,0 +1,1 @@
+KaTeX 0.19.1 (MIT), from `npm pack katex`. Files: dist/katex.min.js, dist/katex.min.css (woff/ttf font sources removed, woff2 only), dist/fonts/*.woff2, LICENSE. No other changes.

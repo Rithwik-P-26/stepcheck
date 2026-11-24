@@ -1,0 +1,4 @@
+[
+  { "check": "scroll-reveal", "target": "h2#hints-h", "reason": "the dealt letters-assemble moment inside its own section#hints[data-moment]: SKILL.md lists scroll-reveal as expected only there; the words are live text, it is scrubbed to the scroll and rests whole under reduced motion" },
+  { "check": "cut-text", "target": "span.dg-cap__l", "reason": "kit diagram.js (compact tier under 480px) places each caption under its 40px icon tile by design at 1024 and 390; the caption is fully visible and nothing clips it (checked in the 1024 and 390 crops)" }
+]

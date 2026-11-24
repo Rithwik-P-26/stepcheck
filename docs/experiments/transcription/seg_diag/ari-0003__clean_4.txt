@@ -1,0 +1,4 @@
+ari-0003__clean#4  truth '59'
+ top: ground-truth-box crop -> '59'
+ bottom: segmenter crop -> '5q'
+ ink_kept 0.808 h_cover 1.0 v_cover 1.0

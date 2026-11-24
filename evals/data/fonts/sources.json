@@ -1,0 +1,20 @@
+{
+  "note": "Free handwriting fonts used ONLY to synthesize SYNTHETIC handwritten pages for evaluation. Each font was downloaded with curl from the google/fonts GitHub repository (branch main) together with its OFL.txt, which was read before use: all are SIL Open Font License 1.1. Downloaded 2026-11-22.",
+  "repo": "https://github.com/google/fonts",
+  "fonts": [
+    {"name": "caveat", "file": "caveat/Caveat-wght.ttf", "licence": "caveat/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/caveat/Caveat%5Bwght%5D.ttf", "copyright": "Copyright 2014 The Caveat Project Authors", "pool": "main"},
+    {"name": "patrickhand", "file": "patrickhand/PatrickHand-Regular.ttf", "licence": "patrickhand/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/patrickhand/PatrickHand-Regular.ttf", "copyright": "Copyright (c) 2010-2012 Patrick Wagesreiter", "pool": "main"},
+    {"name": "kalam", "file": "kalam/Kalam-Regular.ttf", "licence": "kalam/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/Kalam-Regular.ttf", "copyright": "Copyright (c) 2014, Indian Type Foundry", "pool": "main"},
+    {"name": "shadowsintolight", "file": "shadowsintolight/ShadowsIntoLight.ttf", "licence": "shadowsintolight/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/shadowsintolight/ShadowsIntoLight.ttf", "copyright": "Copyright (c) 2010, Kimberly Geswein", "pool": "main"},
+    {"name": "indieflower", "file": "indieflower/IndieFlower-Regular.ttf", "licence": "indieflower/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/indieflower/IndieFlower-Regular.ttf", "copyright": "Copyright 2010 The Indie Flower Authors", "pool": "main"},
+    {"name": "nanumpenscript", "file": "nanumpenscript/NanumPenScript-Regular.ttf", "licence": "nanumpenscript/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/nanumpenscript/NanumPenScript-Regular.ttf", "copyright": "Copyright (c) 2010, NHN Corporation", "pool": "main"},
+    {"name": "gaegu", "file": "gaegu/Gaegu-Regular.ttf", "licence": "gaegu/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/gaegu/Gaegu-Regular.ttf", "copyright": "Copyright 2018 The Gaegu Project Authors", "pool": "main"},
+    {"name": "architectsdaughter", "file": "architectsdaughter/ArchitectsDaughter-Regular.ttf", "licence": "architectsdaughter/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/architectsdaughter/ArchitectsDaughter-Regular.ttf", "copyright": "Copyright (c) 2010, Kimberly Geswein", "pool": "main"},
+    {"name": "handlee", "file": "handlee/Handlee-Regular.ttf", "licence": "handlee/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/handlee/Handlee-Regular.ttf", "copyright": "Copyright (c) 2011, Joe Prince, Vissol Ltd.", "pool": "main"},
+    {"name": "coveredbyyourgrace", "file": "coveredbyyourgrace/CoveredByYourGrace.ttf", "licence": "coveredbyyourgrace/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/coveredbyyourgrace/CoveredByYourGrace.ttf", "copyright": "Copyright (c) 2010, Kimberly Geswein", "pool": "main"},
+    {"name": "reeniebeanie", "file": "reeniebeanie/ReenieBeanie.ttf", "licence": "reeniebeanie/OFL.txt", "licence_id": "OFL-1.1", "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/reeniebeanie/ReenieBeanie.ttf", "copyright": "Copyright (c) 2010, James Grieshaber", "pool": "scrawl"}
+  ],
+  "rejected": [
+    {"name": "gochihand", "reason": "lowercase letters are drawn as small capitals (x looks like X), which would make ground-truth transcription ambiguous; deleted"}
+  ]
+}

@@ -1,0 +1,4 @@
+ls1-0004__clean#1  truth '\\frac{x}{7}=-7'
+ top: ground-truth-box crop -> '\\frac{x}{7}=-7'
+ bottom: segmenter crop -> '\\frac{x}{5}=-7'
+ ink_kept 0.77 h_cover 1.0 v_cover 1.0

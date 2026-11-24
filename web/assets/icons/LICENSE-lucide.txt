@@ -1,0 +1,26 @@
+The interface icons in this folder (ui-camera.svg, ui-file-lock.svg, ui-graduation-cap.svg, ui-image.svg,
+ui-laptop.svg, ui-lightbulb.svg) are Lucide icons (https://lucide.dev, https://github.com/lucide-icons/lucide),
+taken from the @iconify-json/lucide 1.2.100 package, under the ISC License below.
+
+ollama.svg and python.svg are from gilbarbara/logos (https://github.com/gilbarbara/logos, commit d6960edc1b73),
+whose drawings are released under CC0 1.0. The Ollama and Python names and logos remain trademarks of their owners
+and are used here only to name the software StepCheck runs on.
+
+---
+
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright
+(c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.

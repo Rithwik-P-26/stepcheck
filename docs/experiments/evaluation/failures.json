@@ -1,0 +1,462 @@
+[
+ {
+  "key": "fac-0011__notebook",
+  "what": "false alarm: a binder hole-punch in the page margin is cropped as a line (crop 0) and read as \\frac{1}{2}; that phantom line becomes the 'problem', so the real first line is flagged as wrong",
+  "category": "factoring",
+  "gold_first_error": null,
+  "gold_error_type": null,
+  "gold_page_lines": [
+   "x^2-5x-14",
+   "x^2+2x-7x-14",
+   "x(x+2)-7(x+2)",
+   "(x-7)(x+2)"
+  ],
+  "gold_steps": [
+   "x^2-5x-14",
+   "x^2+2x-7x-14",
+   "x(x+2)-7(x+2)",
+   "(x-7)(x+2)"
+  ],
+  "image_lines": {
+   "outcome": "false_alarm",
+   "read": [
+    "\\frac{1}{2}",
+    "x^{2}-5x-14",
+    "x^{2}+2x-7x-14",
+    "x(x+2)-7(x+2)",
+    "(x-7)(x+2)"
+   ],
+   "step_statuses": [
+    "given",
+    "error",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "status": "error_found",
+   "error_code": null,
+   "flagged_gt_step": 0
+  },
+  "image_full": {
+   "outcome": "true_negative",
+   "read": [
+    "x^{2}-5x-14",
+    "x^{2}+2x-7x-14",
+    "x(x+2)-7(x+2)",
+    "(x-7)(x+2)"
+   ],
+   "status": "verified_correct"
+  },
+  "segmentation": {
+   "n_pred": 6,
+   "n_gold": 4,
+   "ious": [
+    0.912,
+    0.925,
+    0.908,
+    0.912
+   ]
+  },
+  "evidence_image": "docs/experiments/evaluation/fac-0011__notebook.jpg (synthetic page; red boxes = StepCheck's line crops, numbered)",
+  "source_files": [
+   "evals/results/image_lines__test.jsonl",
+   "evals/results/image_full__test.jsonl",
+   "evals/results/segmentation__test.jsonl"
+  ]
+ },
+ {
+  "key": "rat-0014__clean",
+  "what": "false alarm + segmentation failure: the stacked fraction (x+2)/(x+6) is cut into two crops",
+  "category": "rational_expressions",
+  "gold_first_error": null,
+  "gold_error_type": null,
+  "gold_page_lines": [
+   "\\frac{x^2+7x+10}{x^2+11x+30}",
+   "\\frac{(x+2)(x+5)}{(x+5)(x+6)}",
+   "\\frac{x+2}{x+6}"
+  ],
+  "gold_steps": [
+   "\\frac{x^2+7x+10}{x^2+11x+30}",
+   "\\frac{(x+2)(x+5)}{(x+5)(x+6)}",
+   "\\frac{x+2}{x+6}"
+  ],
+  "image_lines": {
+   "outcome": "false_alarm",
+   "read": [
+    "\\frac{x^2+7x+10}{x^2+11x+30}",
+    "\\frac{(x+2)(x+5)}{(x+5)(x+6)}",
+    "x+2",
+    "\\frac{x+6}{}"
+   ],
+   "step_statuses": [
+    "given",
+    "ok",
+    "error",
+    "unknown"
+   ],
+   "status": "error_found",
+   "error_code": null,
+   "flagged_gt_step": 1
+  },
+  "image_full": {
+   "outcome": "true_negative",
+   "read": [
+    "\\frac{x^{2}+7x+10}{x^{2}+11x+30}",
+    "\\frac{(x+2)(x+5)}{(x+5)(x+6)}",
+    "\\frac{x+2}{x+6}"
+   ],
+   "status": "verified_correct"
+  },
+  "segmentation": {
+   "n_pred": 4,
+   "n_gold": 3,
+   "ious": [
+    0.873,
+    0.88,
+    0.568
+   ]
+  },
+  "evidence_image": "docs/experiments/evaluation/rat-0014__clean.jpg (synthetic page; red boxes = StepCheck's line crops, numbered)",
+  "source_files": [
+   "evals/results/image_lines__test.jsonl",
+   "evals/results/image_full__test.jsonl",
+   "evals/results/segmentation__test.jsonl"
+  ]
+ },
+ {
+  "key": "exr-0009__messy",
+  "what": "false alarm: exponent x^{7-5} read as x^{7}-5 (also in whole-image mode)",
+  "category": "exponent_rules",
+  "gold_first_error": null,
+  "gold_error_type": null,
+  "gold_page_lines": [
+   "\\frac{15x^7}{3x^5}",
+   "\\frac{15}{3}x^{7-5}",
+   "5x^2"
+  ],
+  "gold_steps": [
+   "\\frac{15x^7}{3x^5}",
+   "\\frac{15}{3}x^{7-5}",
+   "5x^2"
+  ],
+  "image_lines": {
+   "outcome": "false_alarm",
+   "read": [
+    "\\frac{15x^7}{3x^5}",
+    "\\frac{15}{3}x^{7}-5",
+    "5x^{2}"
+   ],
+   "step_statuses": [
+    "given",
+    "error",
+    "error"
+   ],
+   "status": "error_found",
+   "error_code": null,
+   "flagged_gt_step": 1
+  },
+  "image_full": {
+   "outcome": "false_alarm",
+   "read": [
+    "\\frac{15x^7}{3x^5}",
+    "\\frac{15}{3}x^{2-5}",
+    "5x^2"
+   ],
+   "status": "error_found"
+  },
+  "segmentation": {
+   "n_pred": 3,
+   "n_gold": 3,
+   "ious": [
+    0.855,
+    0.9,
+    0.901
+   ]
+  },
+  "evidence_image": "docs/experiments/evaluation/exr-0009__messy.jpg (synthetic page; red boxes = StepCheck's line crops, numbered)",
+  "source_files": [
+   "evals/results/image_lines__test.jsonl",
+   "evals/results/image_full__test.jsonl",
+   "evals/results/segmentation__test.jsonl"
+  ]
+ },
+ {
+  "key": "lfr-0023__photo",
+  "what": "missed error: the wrong last line x=21 is read as x \\approx 21, becomes 'unknown', and the page is reported verified_correct",
+  "category": "linear_fractions",
+  "gold_first_error": 5,
+  "gold_error_type": "arithmetic_error",
+  "gold_page_lines": [
+   "Find x",
+   "\\frac{x-3}{4}=\\frac{x-1}{5}",
+   "20 \\cdot \\frac{x-3}{4}=20 \\cdot \\frac{x-1}{5}",
+   "5(x-3)=4(x-1)",
+   "5x-15=4x-4",
+   "5x-4x=-4+15",
+   "x=21"
+  ],
+  "gold_steps": [
+   "\\frac{x-3}{4}=\\frac{x-1}{5}",
+   "20 \\cdot \\frac{x-3}{4}=20 \\cdot \\frac{x-1}{5}",
+   "5(x-3)=4(x-1)",
+   "5x-15=4x-4",
+   "5x-4x=-4+15",
+   "x=21"
+  ],
+  "image_lines": {
+   "outcome": "missed",
+   "read": [
+    "\\frac{x-3}{4}=\\frac{x-1}{5}",
+    "20 \\cdot \\frac{x-3}{4} = 20 \\cdot \\frac{x-1}{5}",
+    "5(x-3)=4(x-1)",
+    "5x-15=4x-4",
+    "5x - 4x = -4 + 15",
+    "x \\approx 21"
+   ],
+   "step_statuses": [
+    "given",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "unknown"
+   ],
+   "status": "verified_correct",
+   "error_code": null,
+   "flagged_gt_step": null
+  },
+  "image_full": {
+   "outcome": "exact",
+   "read": [
+    "\\frac{x-3}{4} = \\frac{x-1}{5}",
+    "20 \\cdot \\frac{x-3}{4} = 20 \\cdot \\frac{x-1}{5}",
+    "5(x-3) = 4(x-1)",
+    "5x-15 = 4x-4",
+    "5x-4x = -4+15",
+    "x=21"
+   ],
+   "status": "error_found"
+  },
+  "segmentation": {
+   "n_pred": 7,
+   "n_gold": 7,
+   "ious": [
+    0.884,
+    0.9,
+    0.914,
+    0.916,
+    0.919,
+    0.927,
+    0.865
+   ]
+  },
+  "evidence_image": "docs/experiments/evaluation/lfr-0023__photo.jpg (synthetic page; red boxes = StepCheck's line crops, numbered)",
+  "source_files": [
+   "evals/results/image_lines__test.jsonl",
+   "evals/results/image_full__test.jsonl",
+   "evals/results/segmentation__test.jsonl"
+  ]
+ },
+ {
+  "key": "ari-0011__clean",
+  "what": "abstain on an in-scope page: the division sign is read as ':' and the page is refused as an unsupported problem type",
+  "category": "arithmetic",
+  "gold_first_error": null,
+  "gold_error_type": null,
+  "gold_page_lines": [
+   "6)",
+   "(7-3)^2 \\div 2+10",
+   "4^2 \\div 2+10",
+   "16 \\div 2+10",
+   "8+10",
+   "18"
+  ],
+  "gold_steps": [
+   "(7-3)^2 \\div 2+10",
+   "4^2 \\div 2+10",
+   "16 \\div 2+10",
+   "8+10",
+   "18"
+  ],
+  "image_lines": {
+   "outcome": "abstain",
+   "read": [
+    "(7-3)^{2} : 2+10",
+    "4^{2} : 2 + 10",
+    "16 \\div 2+10",
+    "8+10",
+    "18"
+   ],
+   "step_statuses": [
+    "given",
+    "unknown",
+    "unknown",
+    "unknown",
+    "unknown"
+   ],
+   "status": "cannot_verify",
+   "error_code": "unsupported_problem_type",
+   "flagged_gt_step": null
+  },
+  "image_full": {
+   "outcome": "true_negative",
+   "read": [
+    "(7-3)^{2} \\div 2+10",
+    "4^{2} \\div 2+10",
+    "16 \\div 2+10",
+    "8+10",
+    "18"
+   ],
+   "status": "verified_correct"
+  },
+  "segmentation": {
+   "n_pred": 6,
+   "n_gold": 6,
+   "ious": [
+    0.83,
+    0.91,
+    0.899,
+    0.909,
+    0.877,
+    0.848
+   ]
+  },
+  "evidence_image": "docs/experiments/evaluation/ari-0011__clean.jpg (synthetic page; red boxes = StepCheck's line crops, numbered)",
+  "source_files": [
+   "evals/results/image_lines__test.jsonl",
+   "evals/results/image_full__test.jsonl",
+   "evals/results/segmentation__test.jsonl"
+  ]
+ },
+ {
+  "key": "ari-0020__photo",
+  "what": "misread line: 2+12\\cdot 2 read as 2+12=2, that step becomes 'unknown' and the error is flagged one step late",
+  "category": "arithmetic",
+  "gold_first_error": 1,
+  "gold_error_type": "exponent_rule",
+  "gold_page_lines": [
+   "Name: Sam   Date: 1/1",
+   "2+4^3 \\cdot 2",
+   "2+12 \\cdot 2",
+   "2+24",
+   "26"
+  ],
+  "gold_steps": [
+   "2+4^3 \\cdot 2",
+   "2+12 \\cdot 2",
+   "2+24",
+   "26"
+  ],
+  "image_lines": {
+   "outcome": "late",
+   "read": [
+    "2+4^{3} \\cdot 2",
+    "2+12=2",
+    "2+24",
+    "26"
+   ],
+   "step_statuses": [
+    "given",
+    "unknown",
+    "error",
+    "ok"
+   ],
+   "status": "error_found",
+   "error_code": null,
+   "flagged_gt_step": 2
+  },
+  "image_full": {
+   "outcome": "exact",
+   "read": [
+    "2+4^{3} \\cdot 2",
+    "2+16 \\cdot 2",
+    "2+24",
+    "26"
+   ],
+   "status": "error_found"
+  },
+  "segmentation": {
+   "n_pred": 4,
+   "n_gold": 5,
+   "ious": [
+    0.0,
+    0.888,
+    0.93,
+    0.441,
+    0.873
+   ]
+  },
+  "evidence_image": "docs/experiments/evaluation/ari-0020__photo.jpg (synthetic page; red boxes = StepCheck's line crops, numbered)",
+  "source_files": [
+   "evals/results/image_lines__test.jsonl",
+   "evals/results/image_full__test.jsonl",
+   "evals/results/segmentation__test.jsonl"
+  ]
+ },
+ {
+  "key": "lpa-0021",
+  "what": "LLM-only (reasoning first) misses a one-sided operation: its own check says '2: Subtracted 48 from both sides, correct'",
+  "suite": "llm_only_cot",
+  "category": "linear_parentheses",
+  "gold_first_error": 2,
+  "gold_error_type": "one_side_only",
+  "steps": [
+   "0: 6(4x+8)=144",
+   "1: 24x+48=144",
+   "2: 24x+48-48=144",
+   "3: 24x=144",
+   "4: x=6"
+  ],
+  "model_answer": "{\"reasoning\": \"1: Distributed 6 to (4x+8), correct. 2: Subtracted 48 from both sides, correct. 3: Simplified 144/24 to 6, correct.\", \"first_error_index\": null}",
+  "outcome": "missed",
+  "source_files": [
+   "evals/results/llm_only_cot__test.jsonl"
+  ]
+ },
+ {
+  "key": "exp-0010",
+  "what": "LLM-only (reasoning first) false alarm on a correct FOIL expansion of (x-3)^2",
+  "suite": "llm_only_cot",
+  "category": "expand",
+  "gold_first_error": null,
+  "gold_error_type": null,
+  "steps": [
+   "0: (x-3)^2+4(x+9)",
+   "1: x^2-3x-3x+9+4(x+9)",
+   "2: x^2-3x-3x+9+4x+36",
+   "3: x^2-2x+45"
+  ],
+  "model_answer": "{\"reasoning\": \"1: Expanded (x-3)^2 to x^2-6x+9 (Wait, the student wrote -3x, which is incorrect), 2: Combined -3x and 4x to get x, 3: Combined 9 and 36 to get 45.\", \"first_error_index\": 1}",
+  "outcome": "false_alarm",
+  "source_files": [
+   "evals/results/llm_only_cot__test.jsonl"
+  ]
+ },
+ {
+  "key": "real-fail-10",
+  "what": "real photo (system of two equations, expected 'unsupported') got a confident error_found verdict",
+  "suite": "failures (real set)",
+  "image": "evals/data/real/failures/real-fail-10.jpg (real third-party photo; not copied here)",
+  "expected_code": "unsupported_problem_type",
+  "got_status": "error_found",
+  "step_statuses": [
+   "given",
+   "error",
+   "error",
+   "error",
+   "unknown",
+   "error",
+   "error",
+   "unknown",
+   "unknown",
+   "error",
+   "error",
+   "unknown",
+   "error"
+  ],
+  "label_note": "expected code AI-labelled, not human-verified",
+  "source_files": [
+   "evals/results/failures__real-failures.jsonl"
+  ]
+ }
+]

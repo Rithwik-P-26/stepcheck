@@ -1,0 +1,13 @@
+suite=failures split=n/a items=11 out=evals/results/v2/failures__failures.jsonl impl={'pipeline': 'real', 'providers': 'ollama text=gemma4:12b vision=gemma4:12b'}
+[ 1/11] failures blank_ruled  outcome=pass    0.43s
+[ 2/11] failures blank_white  outcome=pass    0.06s
+[ 3/11] failures blurry_heavy  outcome=pass    0.03s
+[ 4/11] failures corrupt_header  outcome=pass    0.00s
+[ 5/11] failures doodles  outcome=pass   26.84s
+[ 6/11] failures not_an_image  outcome=pass    0.00s
+[ 7/11] failures texture_desk  outcome=pass    0.08s
+[ 8/11] failures tiny_120x90  outcome=pass    0.02s
+[ 9/11] failures truncated  outcome=pass    0.00s
+[10/11] failures very_dark  outcome=pass    0.03s
+[11/11] failures word_problem  outcome=pass   43.10s
+done: 11 new rows, 0 already present -> evals/results/v2/failures__failures.jsonl

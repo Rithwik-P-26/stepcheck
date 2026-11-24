@@ -1,0 +1,78 @@
+{
+  "img-0c3f6608.jpg": {"lines": [
+    {"text": "\\text{Solve:}", "is_math": false},
+    {"text": "5x+15=-5x+55", "is_math": true},
+    {"text": "5x+5x=55-15", "is_math": true},
+    {"text": "10x=40", "is_math": true},
+    {"text": "\\frac{10x}{10}=\\frac{40}{10}", "is_math": true},
+    {"text": "x=4", "is_math": true}
+  ], "first_wrong": null},
+  "img-2c5ef806.jpg": {"lines": [
+    {"text": "\\text{Factor completely}", "is_math": false},
+    {"text": "2x^{2}+7x+6", "is_math": true},
+    {"text": "2x^{2}+3x+4x+6", "is_math": true},
+    {"text": "x(2x+3)+2(2x+3)", "is_math": true},
+    {"text": "(x-2)(2x+3)", "is_math": true}
+  ], "first_wrong": 4},
+  "img-3d89f22e.jpg": {"lines": [
+    {"text": "\\text{Name: Kai Date: 3/13}", "is_math": false},
+    {"text": "(x-3)^{2}+4(x+9)", "is_math": true},
+    {"text": "x^{2}-3x-3x+9+4(x+9)", "is_math": true},
+    {"text": "x^{2}-3x-3x+9+4x+36", "is_math": true},
+    {"text": "x^{2}-2x+45", "is_math": true}
+  ], "first_wrong": null},
+  "img-6e03380e.jpg": {"lines": [
+    {"text": "\\#4", "is_math": false},
+    {"text": "4(x+5)=0", "is_math": true},
+    {"text": "4x+5=0", "is_math": true},
+    {"text": "4x=-5", "is_math": true},
+    {"text": "\\frac{4x}{4}=\\frac{-5}{4}", "is_math": true},
+    {"text": "x=-\\frac{5}{4}", "is_math": true}
+  ], "first_wrong": 2},
+  "img-8f73986d.jpg": {"lines": [
+    {"text": "6)", "is_math": false},
+    {"text": "(7-3)^{2}\\div 2+10", "is_math": true},
+    {"text": "4^{2}\\div 2+10", "is_math": true},
+    {"text": "16\\div 2+10", "is_math": true},
+    {"text": "8+10", "is_math": true},
+    {"text": "18", "is_math": true}
+  ], "first_wrong": null},
+  "img-88c5c883.jpg": {"lines": [
+    {"text": "\\text{Name: Lee Date: 12/27}", "is_math": false},
+    {"text": "2x^{2}+8x-4=0", "is_math": true},
+    {"text": "x=\\frac{-8\\pm\\sqrt{8^{2}-4(2)(-4)}}{2(2)}", "is_math": true},
+    {"text": "x=\\frac{-8\\pm\\sqrt{96}}{4}", "is_math": true},
+    {"text": "x=\\frac{-8\\pm 4\\sqrt{6}}{4}", "is_math": true},
+    {"text": "x=-2\\pm\\sqrt{6}", "is_math": true}
+  ], "first_wrong": null},
+  "img-94e1249f.jpg": {"lines": [
+    {"text": "\\text{Q3.}", "is_math": false},
+    {"text": "\\text{simplify:}", "is_math": false},
+    {"text": "(8-1)^{2}\\div 7+12", "is_math": true},
+    {"text": "7^{2}\\div 7+12", "is_math": true},
+    {"text": "14\\div 7+12", "is_math": true},
+    {"text": "2+12", "is_math": true},
+    {"text": "14", "is_math": true}
+  ], "first_wrong": 4},
+  "img-970ad5f6.jpg": {"lines": [
+    {"text": "\\text{Solve for } x", "is_math": false},
+    {"text": "\\frac{x+5}{2}-\\frac{x-5}{4}=2", "is_math": true},
+    {"text": "2(x+5)-(x-5)=8", "is_math": true},
+    {"text": "2x+5-x+5=8", "is_math": true},
+    {"text": "x+10=8", "is_math": true},
+    {"text": "x=8-10", "is_math": true},
+    {"text": "x=-2", "is_math": true}
+  ], "first_wrong": 3},
+  "img-a6de82fb.jpg": {"lines": [
+    {"text": "2x^{2}+4x-70", "is_math": true},
+    {"text": "2(x^{2}+2x-35)", "is_math": true},
+    {"text": "2(x-5)(x+7)", "is_math": true}
+  ], "first_wrong": null},
+  "img-e396a348.jpg": {"lines": [
+    {"text": "\\text{Name: Ana Date: 6/7}", "is_math": false},
+    {"text": "\\text{Expand and simplify}", "is_math": false},
+    {"text": "x(3x-8)-4(3x-9)", "is_math": true},
+    {"text": "3x^{2}-8-12x+36", "is_math": true},
+    {"text": "3x^{2}-12x+28", "is_math": true}
+  ], "first_wrong": 3}
+}

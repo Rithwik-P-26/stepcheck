@@ -1,0 +1,130 @@
+{
+  "_about": "HAND transcriptions of the out-of-scope real failure photos (evals/data/real/failures), written by the robustness fixer from the images, NOT model output: the saved failure rows (evals/results/failures__real-failures.jsonl) store only step statuses, no reads, and this agent makes no model calls. They are plausible line-by-line reads (math lines in LaTeX, as the vision model writes them; is_math false for prose), used to exercise mathcore.scope. Development data (tuned-on). Expected labels are AI-written, not human-verified.",
+  "pages": [
+    {
+      "id": "real-fail-09",
+      "expected": "out",
+      "what": "two chalkboards of algebraic-topology notes (Hebrew text, diagrams)",
+      "lines": [
+        {"text": "f: W \\times \\{0\\} \\to X", "is_math": true},
+        {"text": "p \\circ f = F|_{W \\times \\{0\\}}", "is_math": true},
+        {"text": "G: W \\times I \\to X", "is_math": true},
+        {"text": "p \\circ G = F", "is_math": true},
+        {"text": "p(x_0) = \\gamma(0)", "is_math": true},
+        {"text": "\\tilde{\\gamma}(0) = x_0", "is_math": true}
+      ]
+    },
+    {
+      "id": "real-fail-09-sparse",
+      "expected": "out",
+      "what": "the same board if only three short math reads survive (v1 kept 3 lines, 2 of them parseable)",
+      "lines": [
+        {"text": "p \\circ G = F", "is_math": true},
+        {"text": "F = G", "is_math": true},
+        {"text": "X = Y", "is_math": true}
+      ]
+    },
+    {
+      "id": "real-fail-10",
+      "expected": "out",
+      "what": "system of two linear equations solved by elimination",
+      "lines": [
+        {"text": "Soalan: 2x + 3y = 6 cari nilai x dan y", "is_math": false},
+        {"text": "2x + 3y = 6", "is_math": true},
+        {"text": "4x - 6y = -4", "is_math": true},
+        {"text": "4x + 6y = 12", "is_math": true},
+        {"text": "4x - 6y = -4", "is_math": true},
+        {"text": "6y + (-6y) = 12 - (-4)", "is_math": true},
+        {"text": "12y = 16", "is_math": true},
+        {"text": "y = \\frac{16}{12}", "is_math": true},
+        {"text": "y = \\frac{4}{3}", "is_math": true},
+        {"text": "4x + 6(\\frac{4}{3}) = 12", "is_math": true},
+        {"text": "4x + 8 = 12", "is_math": true},
+        {"text": "4x = 12 - 8", "is_math": true},
+        {"text": "x = 1", "is_math": true}
+      ]
+    },
+    {
+      "id": "real-fail-10-braces",
+      "expected": "out",
+      "what": "the same page with the brace pair read as one cases environment (cleaned text + transcriber note)",
+      "lines": [
+        {"text": "4x + 6y = 12 4x - 6y = -4", "is_math": true, "notes": "removed LaTeX environment; model saw 2 lines in one crop; joined them"},
+        {"text": "8x = 8", "is_math": true},
+        {"text": "x = 1", "is_math": true}
+      ]
+    },
+    {
+      "id": "real-fail-12",
+      "expected": "out",
+      "what": "whiteboard with one circled number sentence 1+1=3-1 and a scribbled number",
+      "lines": [
+        {"text": "1+1=3-1", "is_math": true},
+        {"text": "50000", "is_math": true},
+        {"text": "6", "is_math": true},
+        {"text": "6", "is_math": true}
+      ]
+    },
+    {
+      "id": "real-fail-13",
+      "expected": "out",
+      "what": "scratch paper with vector / triangle geometry and two small systems",
+      "lines": [
+        {"text": "\\triangle ABC \\vec{AB} = (-4, 3) \\vec{BC} = (9, 9)", "is_math": true},
+        {"text": "18 + 9\\sqrt{2}", "is_math": true},
+        {"text": "3y = 21 y = 7", "is_math": true},
+        {"text": "6x + 5y = -15 2x - 5y = -5", "is_math": true},
+        {"text": "6x + 8y = 6 3x + 4y = 3", "is_math": true},
+        {"text": "|\\vec{AB}| = |\\vec{CD}|", "is_math": true},
+        {"text": "x - 0 = 1 - 3 - 7", "is_math": true},
+        {"text": "x = 10", "is_math": true},
+        {"text": "5 = -2x - 5y", "is_math": true},
+        {"text": "3 = 3x + 4y", "is_math": true},
+        {"text": "x = 5", "is_math": true},
+        {"text": "y = -3", "is_math": true}
+      ]
+    },
+    {
+      "id": "real-fail-07",
+      "expected": "out",
+      "what": "a single line y = mx + b (expected code too_few_steps)",
+      "lines": [{"text": "y = mx + b", "is_math": true}]
+    },
+    {
+      "id": "real-fail-02",
+      "expected": "out",
+      "what": "whiteboard with text only (expected no_math_found)",
+      "lines": [
+        {"text": "Homework: Read.", "is_math": false},
+        {"text": "Do something nice for", "is_math": false},
+        {"text": "your family.", "is_math": false}
+      ]
+    },
+    {
+      "id": "real-fail-01",
+      "expected": "out",
+      "what": "handwritten word problem",
+      "lines": [
+        {"text": "Today's problem:", "is_math": false},
+        {"text": "Four times the sum of", "is_math": false},
+        {"text": "five consecutive", "is_math": false},
+        {"text": "integers equals", "is_math": false},
+        {"text": "0", "is_math": true}
+      ]
+    },
+    {
+      "id": "real-fail-08",
+      "expected": "out",
+      "what": "calculus homework (relative maximum from g'(x) = 0)",
+      "lines": [
+        {"text": "g'(x) = 0", "is_math": true},
+        {"text": "4x^3 - 5x^4 = 0", "is_math": true},
+        {"text": "x^3(4 - 5x) = 0", "is_math": true},
+        {"text": "x = \\frac{4}{5}", "is_math": true},
+        {"text": "g(x) = x^6 - 3x^5", "is_math": true},
+        {"text": "6x^5 - 15x^4 = 0", "is_math": true},
+        {"text": "f(x) = \\cos(\\frac{11x}{2})", "is_math": true}
+      ]
+    }
+  ]
+}

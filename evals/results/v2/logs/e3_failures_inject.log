@@ -1,0 +1,17 @@
+suite=failures_injected split=n/a items=8 out=evals/results/v2/failures_injected__failures.jsonl impl={'pipeline': 'real', 'providers': 'ollama text=gemma4:12b vision=gemma4:12b'}
+[1/8] failures_injected vision_unavailable  passed=True    0.21s
+WARNING stepcheck.transcribe.transcribe: line 0 not transcribed: model_timeout: [injected] timeout
+WARNING stepcheck.transcribe.transcribe: line 1 not transcribed: model_timeout: [injected] timeout
+[2/8] failures_injected vision_timeout  passed=True    0.15s
+WARNING stepcheck.transcribe.transcribe: line 0 not transcribed: model_bad_output: The AI model's answer wasn't in the format StepCheck needs.
+WARNING stepcheck.transcribe.transcribe: line 1 not transcribed: model_bad_output: The AI model's answer wasn't in the format StepCheck needs.
+WARNING stepcheck.transcribe.transcribe: line 2 not transcribed: model_bad_output: The AI model's answer wasn't in the format StepCheck needs.
+WARNING stepcheck.transcribe.transcribe: line 3 not transcribed: model_bad_output: The AI model's answer wasn't in the format StepCheck needs.
+WARNING stepcheck.transcribe.transcribe: line 4 not transcribed: model_bad_output: The AI model's answer wasn't in the format StepCheck needs.
+[3/8] failures_injected vision_bad_output  passed=True    0.16s
+[4/8] failures_injected vision_one_line_fails  passed=True    0.16s
+[5/8] failures_injected hint_unavailable  passed=True    0.05s
+[6/8] failures_injected hint_timeout  passed=True    0.01s
+[7/8] failures_injected hint_bad_output  passed=True    0.00s
+[8/8] failures_injected hint_leaks_answer  passed=True    0.00s
+done: 8 new rows, 0 already present -> evals/results/v2/failures_injected__failures.jsonl

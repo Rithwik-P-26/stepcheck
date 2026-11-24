@@ -1,0 +1,8 @@
+{"ts": "2026-11-23T08:53:54+00:00", "out": "evals/results/dev_v2/image_lines__dev__v1.jsonl", "tag": "v1", "live_calls": 229, "live_model_s": 1259.7, "run_wall_s": 1273.2}
+{"ts": "2026-11-23T09:00:39+00:00", "out": "evals/results/dev_v2/image_lines__dev__v2sr-crop.jsonl", "tag": "v2sr-crop", "live_calls": 47, "live_model_s": 272.8, "run_wall_s": 285.0}
+{"ts": "2026-11-23T09:12:00+00:00", "out": "evals/results/dev_v2/image_lines__dev__v2sr-page.jsonl", "tag": "v2sr-page", "live_calls": 22, "live_model_s": 300.3, "run_wall_s": 492.0}
+{"ts": "2026-11-23T10:10:15+00:00", "out": "evals/results/dev_v2/image_lines__test__v2sr-page.jsonl", "tag": "v2sr-page", "live_calls": 146, "live_model_s": 855.6, "run_wall_s": 863.2}
+{"ts": "2026-11-23T10:27:50+00:00", "out": "evals/results/dev_v2/image_lines__test__v2sr-page.jsonl", "tag": "v2sr-page", "live_calls": 176, "live_model_s": 1010.6, "run_wall_s": 1019.1}
+{"ts": "2026-11-23T10:50:47+00:00", "out": "evals/results/dev_v2/image_lines__test__v2sr-page.jsonl", "tag": "v2sr-page", "live_calls": 163, "live_model_s": 1208.2, "run_wall_s": 1261.5}
+{"ts": "2026-11-23T11:03:47+00:00", "out": "evals/results/dev_v2/image_lines__real__v2sr-page.jsonl", "tag": "v2sr-page", "live_calls": 92, "live_model_s": 636.5, "run_wall_s": 640.8}
+{"ts": "2026-11-23T11:13:06+00:00", "out": "evals/results/dev_v2/failures__real-failures__v2sr-page.jsonl", "tag": "v2sr-page", "live_calls": 70, "live_model_s": 552.9, "run_wall_s": 556.9}

@@ -1,0 +1,92 @@
+{
+  "suite": "image_lines",
+  "split": "dev",
+  "command": "uv run python -m evals.harness run --suite image_lines --split dev --limit 3 --limit-order stratified --data-dir evals/data/heldout2 --out evals/results/v2/dev_smoke/image_lines__dev__heldout2__limit3.jsonl",
+  "dry_run": false,
+  "seed": 0,
+  "limit": 3,
+  "limit_order": "stratified",
+  "repeats": 1,
+  "model_override": null,
+  "think": false,
+  "want_hint": false,
+  "mode": "lines",
+  "images": null,
+  "failures_set": null,
+  "case_timeout_s": null,
+  "impl": {
+    "pipeline": "real",
+    "providers": "ollama text=gemma4:12b vision=gemma4:12b"
+  },
+  "settings": {
+    "text_model": "gemma4:12b",
+    "vision_model": "gemma4:12b",
+    "llm_timeout_s": 90.0,
+    "llm_retries": 1,
+    "step_check_timeout_s": 2.0,
+    "max_image_side": 1600
+  },
+  "data_dir": "evals/data/heldout2",
+  "data_hashes": {
+    "cases.jsonl": "1b5b4466d9ee",
+    "images_manifest.jsonl": "adea2fc3e0a0",
+    "failures_manifest.jsonl": null,
+    "real/labels.jsonl": null,
+    "real/failures_manifest.jsonl": null,
+    "stats.json": "e4edcb46e411",
+    "image_files": "8c16086ecf79"
+  },
+  "harness_version": "620bc13f287c",
+  "python": "3.13.14",
+  "platform": "Darwin arm64",
+  "tuning_flags_on_heldout": false,
+  "sessions": [
+    {
+      "started": "2026-11-23T11:40:03+00:00",
+      "argv": "uv run python -m evals.harness run --suite image_lines --split dev --limit 3 --limit-order stratified --data-dir evals/data/heldout2 --out evals/results/v2/dev_smoke/image_lines__dev__heldout2__limit3.jsonl",
+      "items": 3,
+      "model_checked": "gemma4:12b",
+      "done": 3,
+      "skipped_existing": 0,
+      "outcomes": {
+        "outcome=exact": 2,
+        "outcome=true_negative": 1
+      },
+      "finished": "2026-11-23T11:41:27+00:00"
+    }
+  ],
+  "results_version": "v2",
+  "data_tag": "heldout2",
+  "selection": {
+    "limit_order": "stratified",
+    "limit": 3,
+    "n_items": 3,
+    "keys_sha256_12": "d2b846a639f0",
+    "n_with_mistake": 2,
+    "n_correct": 1,
+    "by_style": {
+      "clean": 1,
+      "notebook": 1,
+      "photo": 1
+    },
+    "by_style_and_label": {
+      "clean": {
+        "correct": 1,
+        "with_mistake": 0
+      },
+      "notebook": {
+        "correct": 0,
+        "with_mistake": 1
+      },
+      "photo": {
+        "correct": 0,
+        "with_mistake": 1
+      }
+    },
+    "by_category": {
+      "expand": 1,
+      "factoring": 1,
+      "linear_fractions": 1
+    }
+  }
+}

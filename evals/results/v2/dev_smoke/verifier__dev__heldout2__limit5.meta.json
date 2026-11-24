@@ -1,0 +1,75 @@
+{
+  "suite": "verifier",
+  "split": "dev",
+  "command": "uv run python -m evals.harness run --suite verifier --split dev --limit 5 --limit-order stratified --data-dir evals/data/heldout2 --out evals/results/v2/dev_smoke/verifier__dev__heldout2__limit5.jsonl",
+  "dry_run": false,
+  "seed": 0,
+  "limit": 5,
+  "limit_order": "stratified",
+  "repeats": 1,
+  "model_override": null,
+  "think": false,
+  "want_hint": false,
+  "mode": "lines",
+  "images": null,
+  "failures_set": null,
+  "case_timeout_s": null,
+  "impl": {
+    "pipeline": "real",
+    "providers": "ollama text=gemma4:12b vision=gemma4:12b"
+  },
+  "settings": {
+    "text_model": "gemma4:12b",
+    "vision_model": "gemma4:12b",
+    "llm_timeout_s": 90.0,
+    "llm_retries": 1,
+    "step_check_timeout_s": 2.0,
+    "max_image_side": 1600
+  },
+  "data_dir": "evals/data/heldout2",
+  "data_hashes": {
+    "cases.jsonl": "1b5b4466d9ee",
+    "images_manifest.jsonl": "adea2fc3e0a0",
+    "failures_manifest.jsonl": null,
+    "real/labels.jsonl": null,
+    "real/failures_manifest.jsonl": null,
+    "stats.json": "e4edcb46e411",
+    "image_files": "8c16086ecf79"
+  },
+  "harness_version": "620bc13f287c",
+  "python": "3.13.14",
+  "platform": "Darwin arm64",
+  "tuning_flags_on_heldout": false,
+  "sessions": [
+    {
+      "started": "2026-11-23T11:39:48+00:00",
+      "argv": "uv run python -m evals.harness run --suite verifier --split dev --limit 5 --limit-order stratified --data-dir evals/data/heldout2 --out evals/results/v2/dev_smoke/verifier__dev__heldout2__limit5.jsonl",
+      "items": 5,
+      "model_checked": "",
+      "done": 5,
+      "skipped_existing": 0,
+      "outcomes": {
+        "outcome=true_negative": 3,
+        "outcome=exact": 2
+      },
+      "finished": "2026-11-23T11:39:49+00:00"
+    }
+  ],
+  "results_version": "v2",
+  "data_tag": "heldout2",
+  "selection": {
+    "limit_order": "stratified",
+    "limit": 5,
+    "n_items": 5,
+    "keys_sha256_12": "d4c5f675d7b9",
+    "n_with_mistake": 2,
+    "n_correct": 3,
+    "by_category": {
+      "combine_like_terms": 1,
+      "linear_fractions": 1,
+      "linear_parentheses": 1,
+      "radicals": 1,
+      "rational_expressions": 1
+    }
+  }
+}
