@@ -53,11 +53,9 @@ Prerequisites: macOS or Linux, [uv](https://docs.astral.sh/uv/) (installs the ri
 [Ollama](https://ollama.com). About 8 GB of free disk for the model. Developed and tested on an Apple Silicon Mac
 with 24 GB RAM; other setups are untested. Step-by-step install and troubleshooting: [docs/SETUP.md](docs/SETUP.md).
 
-**[OWNER: TODO(submission) replace `<repo-url>` below with the public GitHub URL.]**
-
 ```sh
 # 1. get the code
-git clone <repo-url> stepcheck && cd stepcheck
+git clone https://github.com/Rithwik-P-26/stepcheck.git stepcheck && cd stepcheck
 
 # 2. install the local model (about 7.6 GB) and make sure Ollama is running
 ollama pull gemma4:12b

@@ -46,7 +46,7 @@ ollama pull gemma4:12b
 ## 3. Install StepCheck
 
 ```sh
-git clone <repo-url> stepcheck && cd stepcheck
+git clone https://github.com/Rithwik-P-26/stepcheck.git stepcheck && cd stepcheck
 uv sync
 ```
 

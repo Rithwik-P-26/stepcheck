@@ -183,7 +183,7 @@ VO: "It covers one- and two-variable algebra, not word problems, geometry or cal
 can run the model. Photos take about 40 seconds. It's free, offline, and the code and full evaluation are on
 GitHub."
 
-LABEL: "[OWNER: GitHub URL]"
+LABEL: "github.com/Rithwik-P-26/stepcheck"
 
 (If you are over 4:00, cut the phone layout and shorten 1:45-2:15. Never cut 2:15-2:55: it carries R3 and the honest
 limit.)

@@ -17,10 +17,10 @@ press Submit by Nov 29, 00:00 local (Nov 28, 20:00 UTC) to keep a 3-hour buffer 
 | 5 | One or two sentences on what you personally decided, wrote or reviewed | `ANSWERS.md:106` (Q2 "Who did what") |
 | 6 | After ticking `evals/data/real/REVIEW.md`: replace the sentence with "checked by the owner on <date>, N labels corrected" | `ANSWERS.md:277` (Q3 "What the numbers do not show") |
 | 7 | The A4 human check: one specific AI contribution, how you checked it, what you found, keep/change/reject and why (from `A4_HUMAN_REVIEW.md`) | `ANSWERS.md:300` (Q3 "The human check") |
-| 8 | The public GitHub URL | `ANSWERS.md:312` (Q4 Access) |
+| 8 | ~~The public GitHub URL~~ DONE 2026-11-24: `https://github.com/Rithwik-P-26/stepcheck` (the repo must be made public before submitting) | `ANSWERS.md:312` (Q4 Access) |
 | 9 | Keep only the "what is next" plans you actually intend | `ANSWERS.md:416` (Q5) |
 | 10 | The one specific thing you checked, and what you found and decided, in a few spoken words | `VIDEO_SCRIPT.md:174-175` (3:15-3:35) |
-| 11 | GitHub URL as the closing label | `VIDEO_SCRIPT.md:186` (3:35) |
+| 11 | ~~GitHub URL as the closing label~~ DONE 2026-11-24 (script text only; the video itself says "link in the description") | `VIDEO_SCRIPT.md:186` (3:35) |
 | 12 | The exact Claude model name(s) shown in your Claude Code session (`/model` or `/status`) | `AI_DISCLOSURE.md:38` |
 | 13 | What you actually reviewed (from `A4_HUMAN_REVIEW.md`); say so where you did not review | `AI_DISCLOSURE.md:88` |
 | 14 | That you reviewed and edited the submission drafts, once you have | `AI_DISCLOSURE.md:94` |

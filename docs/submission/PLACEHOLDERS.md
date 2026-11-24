@@ -82,10 +82,10 @@ per-style notes, the live sample-photo run in `docs/devlog/pipeline.md`.
 | ANSWERS.md | Q2 "Who did what" | what you personally decided, wrote or reviewed |
 | ANSWERS.md | Q3 A3 | REVIEW.md status sentence after ticking |
 | ANSWERS.md | Q3 "The human check" | the A4 summary from `A4_HUMAN_REVIEW.md` |
-| ANSWERS.md | Q4 Access | the public GitHub URL |
+| ANSWERS.md | Q4 Access | DONE: the GitHub URL is filled in (repo still private; make it public before submitting) |
 | ANSWERS.md | Q5 "What is next" | keep only plans you actually intend |
 | VIDEO_SCRIPT.md | 3:15-3:35 | the one specific thing you checked and what you decided |
-| VIDEO_SCRIPT.md | 3:35 | GitHub URL label |
+| VIDEO_SCRIPT.md | 3:35 | DONE: GitHub URL label filled in |
 | AI_DISCLOSURE.md | (b) | exact Claude model name(s) from your session |
 | AI_DISCLOSURE.md | (b) "Checked by the owner" | what you actually reviewed |
 | AI_DISCLOSURE.md | (b) "Submission text" | that you reviewed and edited these drafts |

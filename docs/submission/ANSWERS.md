@@ -15,7 +15,7 @@ How to use this file:
   full list with line numbers is in `OWNER_TODO.md`.
 - Every number has its source in brackets, for the lead's check. Before pasting into Devpost, either keep the source
   tags (judges like them) or move them into a "Sources" line at the end of each answer.
-- Repo links: write them as `<repo-url>/blob/main/<path>` once the public GitHub URL exists.
+- Repo links: write them as `https://github.com/Rithwik-P-26/stepcheck/blob/main/<path>` (the repo URL is final; it must be public before submitting).
 
 ---
 
@@ -309,7 +309,7 @@ generic.]
 **Rubric coverage: R1 (main flow), R2 (two ordinary cases, a repeat, a demanding case), D1-D4 (design),
 V3 (requirements).**
 
-**Access.** Public repo: [OWNER: GitHub URL]. No hosted version (it runs on the student's own computer by design).
+**Access.** Public repo: https://github.com/Rithwik-P-26/stepcheck. No hosted version (it runs on the student's own computer by design).
 
 - Needs: macOS or Linux, about 8 GB free disk, Ollama, `uv`. Tested only on an Apple Silicon laptop with 24 GB.
 - Internet: only for the one-time download. No account, no key, no cost.
