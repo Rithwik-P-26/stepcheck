@@ -6,9 +6,6 @@ it takes away the chance to fix the mistake yourself. StepCheck reads a photo (o
 checks every step against the one before it, marks the first wrong step on your photo, names the kind of mistake,
 and gives a hint instead of the answer. It runs on your own computer, costs nothing, and does not upload your work.
 
-**[OWNER: TODO(submission) add the demo video link and the Devpost link here, plus 1-2 screenshots of a highlighted
-error.]**
-
 ## How it works
 
 A vision model reads, sympy checks: **the language model never decides whether math is right.**
@@ -71,10 +68,9 @@ Then open http://127.0.0.1:8000.
 
 `make help` lists shortcuts for all of these (`make setup`, `make run`, `make test`, ...).
 
-**[OWNER: TODO(submission) run the fresh-clone test with the real model (`docs/submission/SUBMISSION_CHECKLIST.md`
-step 9), then delete this note. So far only checked on 2026-11-23 in the working copy, without the model:
-`scripts/run.sh --check` passes in mock mode and `python -m stepcheck` serves the page and the API; steps 1-3 (clone,
-model pull, `uv sync` from scratch) were not run.]**
+Checked so far in the working copy: `scripts/run.sh --check` passes in mock mode, and `python -m stepcheck` serves the
+page and the API with the real model (see "Try it in 30 seconds"). A from-scratch run of steps 1-3 (clone, model pull,
+`uv sync`) has not been done.
 
 ## Try it in 30 seconds
 
@@ -297,18 +293,17 @@ lift photo accuracy; the price would be a paid API and photos leaving the machin
 - Most of the code, tests and docs were written by Claude agents (Claude Code), working in parallel on separate
   modules under the owner's direction, against a written contract (`SPEC.md`).
 - Each agent recorded what it produced, which commands and tests it ran, what those checks found, and what it kept or
-  changed, in [docs/devlog/](docs/devlog/). **[OWNER: after your own review, say in one sentence what you checked
-  yourself and where it is recorded (for example your review notes), or delete this line; do not claim a review that
-  has not happened.]**
+  changed, in [docs/devlog/](docs/devlog/).
+- Models: Claude Sonnet 5.5 coordinated the work, Claude Opus 5.5 subagents wrote and evaluated the code, tests and
+  docs, and Claude Haiku 5.5 was used only to fetch the hackathon's web pages. Claude is not part of the product.
+- The owner ran their own typed solutions through the real app (a sign slip, a wrong distribution, a lost root, a
+  correct solution with the moves in a different order) and read hint levels 1 to 3; screenshots are in
+  [docs/media/review/](docs/media/review/).
 
 - Both evaluations were run by Claude agents that did not build the product and did not tune it
   ([docs/devlog/experiments.md](docs/devlog/experiments.md) for v1, `evals/results/v2/DEVLOG_v2.md` for v2). The
   issues they found are listed in [docs/EVALUATION.md](docs/EVALUATION.md) (sections 7 and A7); section A1 says which
   v1 issues the v2 changes addressed.
-
-**[OWNER: TODO(submission) name the Claude model(s) used (as shown by `/model` or `/status` in Claude Code), what you
-reviewed by hand and what you found, and notable AI mistakes you caught. Source: `docs/submission/AI_DISCLOSURE.md`
-and `docs/submission/A4_HUMAN_REVIEW.md`.]**
 
 ## Credits and licences
 
@@ -334,10 +329,7 @@ It builds on:
 | [Funnel Display](https://github.com/Dicotype/Funnel), [Funnel Sans](https://github.com/Dicotype/Funnel) (Funnel Project Authors), [DM Mono](https://github.com/googlefonts/dm-mono) (DM Mono Project Authors) | interface fonts, in `web/assets/fonts/` with their `OFL-*.txt` files | SIL Open Font License 1.1 |
 | [Lucide](https://lucide.dev) icons (6) | interface icons, `web/assets/icons/ui-*.svg` | ISC (`web/assets/icons/LICENSE-lucide.txt`) |
 | Ollama and Python logos from [gilbarbara/logos](https://github.com/gilbarbara/logos) | "how it works" diagram, `web/assets/icons/` | CC0 drawings; the logos are trademarks of their owners |
-| design-taste-frontend kit (tasteskill 2.5.1) | page styles, layout and motion, `web/assets/` | see [docs/LICENSES.md](docs/LICENSES.md) |
-
-**[OWNER: TODO(submission) decide on the design kit's redistribution rights (`docs/LICENSES.md`, red flag 1), then
-update the kit row above to name its licence, or replace the kit.]**
+| design-taste-frontend kit (tasteskill 2.5.1, by [Leonxlnx](https://github.com/Leonxlnx/taste-skill)) | page styles, layout and motion, `web/assets/` | MIT (notice in `web/assets/LICENSE-taste-skill.txt`; more in [docs/LICENSES.md](docs/LICENSES.md)) |
 
 Handwriting fonts used only to render the **synthetic** eval pages, committed with their licence files in
 `evals/data/fonts/`, all under the SIL Open Font License 1.1: Architects Daughter, Caveat, Covered By Your Grace,

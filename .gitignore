@@ -76,3 +76,6 @@ evals/data/real/mine/
 # owner-only working folders (private guides, the rendered demo video): never published
 .owner-guides/
 demo-video/
+
+# Submission drafts and owner notes: kept locally, not published
+docs/submission/
